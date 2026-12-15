@@ -1,0 +1,49 @@
+--- /home/socadmin/csa_work/libjpeg-turbo-2.0.1/wrbmp.c	2018-11-12 19:20:28.000000000 +0000
++++ /home/socadmin/csa_work/tmp_src_synthetic/wrbmp.c	2026-12-12 12:24:23.811976095 +0000
+@@ -558,4 +558,46 @@
+   return (djpeg_dest_ptr)dest;
+ }
+ 
++
++/* === [SYNTHETIC BENCHMARK INJECTION FOR CSA BOUNDARY TESTING (5 CASES)] === */
++/* Case A: Intra-function 1-byte OOB write via constant index */
++void wrbmp_syn_case_a(unsigned char cond) {
++  unsigned char small_buf[1];
++  small_buf[0] = cond;
++  small_buf[1] = 0xAA; /* Known intra-function OOB write */
++}
++
++/* Case B1: Intra-TU direct 2-function OOB write within wrbmp.c */
++static void wrbmp_syn_b1_callee(unsigned char *ptr, int offset) {
++  ptr[offset] = 0xB1; /* Known intra-TU direct 2-function OOB write */
++}
++
++void wrbmp_syn_case_b1(void) {
++  unsigned char small_buf[1];
++  small_buf[0] = 0x01;
++  wrbmp_syn_b1_callee(small_buf, 1);
++}
++
++/* Case B2: Intra-TU indirect callback (volatile ptr) OOB write within wrbmp.c */
++static void wrbmp_syn_b2_callee(unsigned char *ptr, int offset) {
++  ptr[offset] = 0xB2; /* Invoked inside same TU via volatile pointer */
++}
++
++void wrbmp_syn_case_b2(void) {
++  unsigned char small_buf[1];
++  small_buf[0] = 0x02;
++  void (*volatile cb)(unsigned char *, int) = wrbmp_syn_b2_callee;
++  cb(small_buf, 1);
++}
++
++/* Case C1 (callee in wrbmp.c): Cross-TU direct call OOB write */
++void wrbmp_syn_c1_callee(unsigned char *ptr, int offset) {
++  ptr[offset] = 0xC1; /* Invoked directly from djpeg.c across TU boundary */
++}
++
++/* Case C2 (callee in wrbmp.c): Cross-TU + indirect callback OOB write */
++void wrbmp_syn_c2_callee(unsigned char *ptr, int offset) {
++  ptr[offset] = 0xC2; /* Invoked from djpeg.c via volatile function pointer */
++}
++
+ #endif /* BMP_SUPPORTED */

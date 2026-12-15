@@ -1,0 +1,315 @@
+=== SMOKE TEST & CTEST (build_unified) ===
+Timestamp: 2026-12-06T15:57:25+00:00
+--- djpeg -version ---
+libjpeg-turbo version 2.0.1 (build 20261206)
+--- djpeg -bmp -colors 256 smoke test ---
+Smoke exit code: 0
+--- ctest ---
+Internal ctest changing into directory: /home/socadmin/csa_work/build_unified
+Test project /home/socadmin/csa_work/build_unified
+        Start   1: tjunittest-shared
+  1/151 Test   #1: tjunittest-shared .................................   Passed   12.55 sec
+        Start   2: tjunittest-shared-alloc
+  2/151 Test   #2: tjunittest-shared-alloc ...........................   Passed   14.48 sec
+        Start   3: tjunittest-shared-yuv
+  3/151 Test   #3: tjunittest-shared-yuv .............................   Passed    5.96 sec
+        Start   4: tjunittest-shared-yuv-alloc
+  4/151 Test   #4: tjunittest-shared-yuv-alloc .......................   Passed    6.68 sec
+        Start   5: tjunittest-shared-yuv-nopad
+  5/151 Test   #5: tjunittest-shared-yuv-nopad .......................   Passed    5.84 sec
+        Start   6: tjunittest-shared-bmp
+  6/151 Test   #6: tjunittest-shared-bmp .............................   Passed    0.02 sec
+        Start   7: tjbench-shared-tile-cp
+  7/151 Test   #7: tjbench-shared-tile-cp ............................   Passed    0.01 sec
+        Start   8: tjbench-shared-tile
+  8/151 Test   #8: tjbench-shared-tile ...............................   Passed    0.71 sec
+        Start   9: tjbench-shared-tile-gray-8x8-cmp
+  9/151 Test   #9: tjbench-shared-tile-gray-8x8-cmp ..................   Passed    0.00 sec
+        Start  10: tjbench-shared-tile-420-8x8-cmp
+ 10/151 Test  #10: tjbench-shared-tile-420-8x8-cmp ...................   Passed    0.00 sec
+        Start  11: tjbench-shared-tile-422-8x8-cmp
+ 11/151 Test  #11: tjbench-shared-tile-422-8x8-cmp ...................   Passed    0.00 sec
+        Start  12: tjbench-shared-tile-444-8x8-cmp
+ 12/151 Test  #12: tjbench-shared-tile-444-8x8-cmp ...................   Passed    0.00 sec
+        Start  13: tjbench-shared-tile-gray-16x16-cmp
+ 13/151 Test  #13: tjbench-shared-tile-gray-16x16-cmp ................   Passed    0.00 sec
+        Start  14: tjbench-shared-tile-420-16x16-cmp
+ 14/151 Test  #14: tjbench-shared-tile-420-16x16-cmp .................   Passed    0.00 sec
+        Start  15: tjbench-shared-tile-422-16x16-cmp
+ 15/151 Test  #15: tjbench-shared-tile-422-16x16-cmp .................   Passed    0.00 sec
+        Start  16: tjbench-shared-tile-444-16x16-cmp
+ 16/151 Test  #16: tjbench-shared-tile-444-16x16-cmp .................   Passed    0.00 sec
+        Start  17: tjbench-shared-tile-gray-32x32-cmp
+ 17/151 Test  #17: tjbench-shared-tile-gray-32x32-cmp ................   Passed    0.00 sec
+        Start  18: tjbench-shared-tile-420-32x32-cmp
+ 18/151 Test  #18: tjbench-shared-tile-420-32x32-cmp .................   Passed    0.00 sec
+        Start  19: tjbench-shared-tile-422-32x32-cmp
+ 19/151 Test  #19: tjbench-shared-tile-422-32x32-cmp .................   Passed    0.00 sec
+        Start  20: tjbench-shared-tile-444-32x32-cmp
+ 20/151 Test  #20: tjbench-shared-tile-444-32x32-cmp .................   Passed    0.00 sec
+        Start  21: tjbench-shared-tile-gray-64x64-cmp
+ 21/151 Test  #21: tjbench-shared-tile-gray-64x64-cmp ................   Passed    0.00 sec
+        Start  22: tjbench-shared-tile-420-64x64-cmp
+ 22/151 Test  #22: tjbench-shared-tile-420-64x64-cmp .................   Passed    0.00 sec
+        Start  23: tjbench-shared-tile-422-64x64-cmp
+ 23/151 Test  #23: tjbench-shared-tile-422-64x64-cmp .................   Passed    0.00 sec
+        Start  24: tjbench-shared-tile-444-64x64-cmp
+ 24/151 Test  #24: tjbench-shared-tile-444-64x64-cmp .................   Passed    0.00 sec
+        Start  25: tjbench-shared-tile-gray-128x128-cmp
+ 25/151 Test  #25: tjbench-shared-tile-gray-128x128-cmp ..............   Passed    0.00 sec
+        Start  26: tjbench-shared-tile-420-128x128-cmp
+ 26/151 Test  #26: tjbench-shared-tile-420-128x128-cmp ...............   Passed    0.00 sec
+        Start  27: tjbench-shared-tile-422-128x128-cmp
+ 27/151 Test  #27: tjbench-shared-tile-422-128x128-cmp ...............   Passed    0.00 sec
+        Start  28: tjbench-shared-tile-444-128x128-cmp
+ 28/151 Test  #28: tjbench-shared-tile-444-128x128-cmp ...............   Passed    0.00 sec
+        Start  29: tjbench-shared-tilem-cp
+ 29/151 Test  #29: tjbench-shared-tilem-cp ...........................   Passed    0.01 sec
+        Start  30: tjbench-shared-tilem
+ 30/151 Test  #30: tjbench-shared-tilem ..............................   Passed    0.70 sec
+        Start  31: tjbench-shared-tile-420m-8x8-cmp
+ 31/151 Test  #31: tjbench-shared-tile-420m-8x8-cmp ..................   Passed    0.00 sec
+        Start  32: tjbench-shared-tile-422m-8x8-cmp
+ 32/151 Test  #32: tjbench-shared-tile-422m-8x8-cmp ..................   Passed    0.00 sec
+        Start  33: tjbench-shared-tile-420m-16x16-cmp
+ 33/151 Test  #33: tjbench-shared-tile-420m-16x16-cmp ................   Passed    0.00 sec
+        Start  34: tjbench-shared-tile-422m-16x16-cmp
+ 34/151 Test  #34: tjbench-shared-tile-422m-16x16-cmp ................   Passed    0.00 sec
+        Start  35: tjbench-shared-tile-420m-32x32-cmp
+ 35/151 Test  #35: tjbench-shared-tile-420m-32x32-cmp ................   Passed    0.00 sec
+        Start  36: tjbench-shared-tile-422m-32x32-cmp
+ 36/151 Test  #36: tjbench-shared-tile-422m-32x32-cmp ................   Passed    0.00 sec
+        Start  37: tjbench-shared-tile-420m-64x64-cmp
+ 37/151 Test  #37: tjbench-shared-tile-420m-64x64-cmp ................   Passed    0.00 sec
+        Start  38: tjbench-shared-tile-422m-64x64-cmp
+ 38/151 Test  #38: tjbench-shared-tile-422m-64x64-cmp ................   Passed    0.00 sec
+        Start  39: tjbench-shared-tile-420m-128x128-cmp
+ 39/151 Test  #39: tjbench-shared-tile-420m-128x128-cmp ..............   Passed    0.00 sec
+        Start  40: tjbench-shared-tile-422m-128x128-cmp
+ 40/151 Test  #40: tjbench-shared-tile-422m-128x128-cmp ..............   Passed    0.00 sec
+        Start  41: cjpeg-shared-rgb-islow
+ 41/151 Test  #41: cjpeg-shared-rgb-islow ............................   Passed    0.01 sec
+        Start  42: cjpeg-shared-rgb-islow-cmp
+ 42/151 Test  #42: cjpeg-shared-rgb-islow-cmp ........................   Passed    0.01 sec
+        Start  43: djpeg-shared-rgb-islow
+ 43/151 Test  #43: djpeg-shared-rgb-islow ............................   Passed    0.01 sec
+        Start  44: djpeg-shared-rgb-islow-cmp
+ 44/151 Test  #44: djpeg-shared-rgb-islow-cmp ........................   Passed    0.00 sec
+        Start  45: djpeg-shared-rgb-islow-icc-cmp
+ 45/151 Test  #45: djpeg-shared-rgb-islow-icc-cmp ....................   Passed    0.00 sec
+        Start  46: jpegtran-shared-icc
+ 46/151 Test  #46: jpegtran-shared-icc ...............................   Passed    0.01 sec
+        Start  47: jpegtran-shared-icc-cmp
+ 47/151 Test  #47: jpegtran-shared-icc-cmp ...........................   Passed    0.01 sec
+        Start  48: djpeg-shared-rgb-islow-565
+ 48/151 Test  #48: djpeg-shared-rgb-islow-565 ........................   Passed    0.00 sec
+        Start  49: djpeg-shared-rgb-islow-565-cmp
+ 49/151 Test  #49: djpeg-shared-rgb-islow-565-cmp ....................   Passed    0.00 sec
+        Start  50: djpeg-shared-rgb-islow-565D
+ 50/151 Test  #50: djpeg-shared-rgb-islow-565D .......................   Passed    0.00 sec
+        Start  51: djpeg-shared-rgb-islow-565D-cmp
+ 51/151 Test  #51: djpeg-shared-rgb-islow-565D-cmp ...................   Passed    0.00 sec
+        Start  52: cjpeg-shared-422-ifast-opt
+ 52/151 Test  #52: cjpeg-shared-422-ifast-opt ........................   Passed    0.00 sec
+        Start  53: cjpeg-shared-422-ifast-opt-cmp
+ 53/151 Test  #53: cjpeg-shared-422-ifast-opt-cmp ....................   Passed    0.00 sec
+        Start  54: djpeg-shared-422-ifast
+ 54/151 Test  #54: djpeg-shared-422-ifast ............................   Passed    0.00 sec
+        Start  55: djpeg-shared-422-ifast-cmp
+ 55/151 Test  #55: djpeg-shared-422-ifast-cmp ........................   Passed    0.00 sec
+        Start  56: djpeg-shared-422m-ifast
+ 56/151 Test  #56: djpeg-shared-422m-ifast ...........................   Passed    0.00 sec
+        Start  57: djpeg-shared-422m-ifast-cmp
+ 57/151 Test  #57: djpeg-shared-422m-ifast-cmp .......................   Passed    0.00 sec
+        Start  58: djpeg-shared-422m-ifast-565
+ 58/151 Test  #58: djpeg-shared-422m-ifast-565 .......................   Passed    0.00 sec
+        Start  59: djpeg-shared-422m-ifast-565-cmp
+ 59/151 Test  #59: djpeg-shared-422m-ifast-565-cmp ...................   Passed    0.00 sec
+        Start  60: djpeg-shared-422m-ifast-565D
+ 60/151 Test  #60: djpeg-shared-422m-ifast-565D ......................   Passed    0.00 sec
+        Start  61: djpeg-shared-422m-ifast-565D-cmp
+ 61/151 Test  #61: djpeg-shared-422m-ifast-565D-cmp ..................   Passed    0.00 sec
+        Start  62: cjpeg-shared-420-q100-ifast-prog
+ 62/151 Test  #62: cjpeg-shared-420-q100-ifast-prog ..................   Passed    0.01 sec
+        Start  63: cjpeg-shared-420-q100-ifast-prog-cmp
+ 63/151 Test  #63: cjpeg-shared-420-q100-ifast-prog-cmp ..............   Passed    0.00 sec
+        Start  64: djpeg-shared-420-q100-ifast-prog
+ 64/151 Test  #64: djpeg-shared-420-q100-ifast-prog ..................   Passed    0.01 sec
+        Start  65: djpeg-shared-420-q100-ifast-prog-cmp
+ 65/151 Test  #65: djpeg-shared-420-q100-ifast-prog-cmp ..............   Passed    0.00 sec
+        Start  66: djpeg-shared-420m-q100-ifast-prog
+ 66/151 Test  #66: djpeg-shared-420m-q100-ifast-prog .................   Passed    0.01 sec
+        Start  67: djpeg-shared-420m-q100-ifast-prog-cmp
+ 67/151 Test  #67: djpeg-shared-420m-q100-ifast-prog-cmp .............   Passed    0.00 sec
+        Start  68: cjpeg-shared-gray-islow
+ 68/151 Test  #68: cjpeg-shared-gray-islow ...........................   Passed    0.00 sec
+        Start  69: cjpeg-shared-gray-islow-cmp
+ 69/151 Test  #69: cjpeg-shared-gray-islow-cmp .......................   Passed    0.00 sec
+        Start  70: djpeg-shared-gray-islow
+ 70/151 Test  #70: djpeg-shared-gray-islow ...........................   Passed    0.00 sec
+        Start  71: djpeg-shared-gray-islow-cmp
+ 71/151 Test  #71: djpeg-shared-gray-islow-cmp .......................   Passed    0.00 sec
+        Start  72: djpeg-shared-gray-islow-rgb
+ 72/151 Test  #72: djpeg-shared-gray-islow-rgb .......................   Passed    0.00 sec
+        Start  73: djpeg-shared-gray-islow-rgb-cmp
+ 73/151 Test  #73: djpeg-shared-gray-islow-rgb-cmp ...................   Passed    0.00 sec
+        Start  74: djpeg-shared-gray-islow-565
+ 74/151 Test  #74: djpeg-shared-gray-islow-565 .......................   Passed    0.00 sec
+        Start  75: djpeg-shared-gray-islow-565-cmp
+ 75/151 Test  #75: djpeg-shared-gray-islow-565-cmp ...................   Passed    0.00 sec
+        Start  76: djpeg-shared-gray-islow-565D
+ 76/151 Test  #76: djpeg-shared-gray-islow-565D ......................   Passed    0.00 sec
+        Start  77: djpeg-shared-gray-islow-565D-cmp
+ 77/151 Test  #77: djpeg-shared-gray-islow-565D-cmp ..................   Passed    0.00 sec
+        Start  78: cjpeg-shared-420s-ifast-opt
+ 78/151 Test  #78: cjpeg-shared-420s-ifast-opt .......................   Passed    0.00 sec
+        Start  79: cjpeg-shared-420s-ifast-opt-cmp
+ 79/151 Test  #79: cjpeg-shared-420s-ifast-opt-cmp ...................   Passed    0.00 sec
+        Start  80: cjpeg-shared-3x2-float-prog
+ 80/151 Test  #80: cjpeg-shared-3x2-float-prog .......................   Passed    0.01 sec
+        Start  81: cjpeg-shared-3x2-float-prog-cmp
+ 81/151 Test  #81: cjpeg-shared-3x2-float-prog-cmp ...................   Passed    0.00 sec
+        Start  82: djpeg-shared-3x2-float-prog
+ 82/151 Test  #82: djpeg-shared-3x2-float-prog .......................   Passed    0.00 sec
+        Start  83: djpeg-shared-3x2-float-prog-cmp
+ 83/151 Test  #83: djpeg-shared-3x2-float-prog-cmp ...................   Passed    0.00 sec
+        Start  84: cjpeg-shared-3x2-ifast-prog
+ 84/151 Test  #84: cjpeg-shared-3x2-ifast-prog .......................   Passed    0.01 sec
+        Start  85: cjpeg-shared-3x2-ifast-prog-cmp
+ 85/151 Test  #85: cjpeg-shared-3x2-ifast-prog-cmp ...................   Passed    0.00 sec
+        Start  86: djpeg-shared-3x2-ifast-prog
+ 86/151 Test  #86: djpeg-shared-3x2-ifast-prog .......................   Passed    0.00 sec
+        Start  87: djpeg-shared-3x2-ifast-prog-cmp
+ 87/151 Test  #87: djpeg-shared-3x2-ifast-prog-cmp ...................   Passed    0.00 sec
+        Start  88: cjpeg-shared-420-islow-ari
+ 88/151 Test  #88: cjpeg-shared-420-islow-ari ........................   Passed    0.01 sec
+        Start  89: cjpeg-shared-420-islow-ari-cmp
+ 89/151 Test  #89: cjpeg-shared-420-islow-ari-cmp ....................   Passed    0.00 sec
+        Start  90: jpegtran-shared-420-islow-ari
+ 90/151 Test  #90: jpegtran-shared-420-islow-ari .....................   Passed    0.00 sec
+        Start  91: jpegtran-shared-420-islow-ari-cmp
+ 91/151 Test  #91: jpegtran-shared-420-islow-ari-cmp .................   Passed    0.00 sec
+        Start  92: cjpeg-shared-444-islow-progari
+ 92/151 Test  #92: cjpeg-shared-444-islow-progari ....................   Passed    0.01 sec
+        Start  93: cjpeg-shared-444-islow-progari-cmp
+ 93/151 Test  #93: cjpeg-shared-444-islow-progari-cmp ................   Passed    0.00 sec
+        Start  94: djpeg-shared-420m-ifast-ari
+ 94/151 Test  #94: djpeg-shared-420m-ifast-ari .......................   Passed    0.00 sec
+        Start  95: djpeg-shared-420m-ifast-ari-cmp
+ 95/151 Test  #95: djpeg-shared-420m-ifast-ari-cmp ...................   Passed    0.00 sec
+        Start  96: jpegtran-shared-420-islow
+ 96/151 Test  #96: jpegtran-shared-420-islow .........................   Passed    0.00 sec
+        Start  97: jpegtran-shared-420-islow-cmp
+ 97/151 Test  #97: jpegtran-shared-420-islow-cmp .....................   Passed    0.00 sec
+        Start  98: djpeg-shared-420m-islow-2_1
+ 98/151 Test  #98: djpeg-shared-420m-islow-2_1 .......................   Passed    0.00 sec
+        Start  99: djpeg-shared-420m-islow-2_1-cmp
+ 99/151 Test  #99: djpeg-shared-420m-islow-2_1-cmp ...................   Passed    0.01 sec
+        Start 100: djpeg-shared-420m-islow-15_8
+100/151 Test #100: djpeg-shared-420m-islow-15_8 ......................   Passed    0.01 sec
+        Start 101: djpeg-shared-420m-islow-15_8-cmp
+101/151 Test #101: djpeg-shared-420m-islow-15_8-cmp ..................   Passed    0.00 sec
+        Start 102: djpeg-shared-420m-islow-13_8
+102/151 Test #102: djpeg-shared-420m-islow-13_8 ......................   Passed    0.00 sec
+        Start 103: djpeg-shared-420m-islow-13_8-cmp
+103/151 Test #103: djpeg-shared-420m-islow-13_8-cmp ..................   Passed    0.00 sec
+        Start 104: djpeg-shared-420m-islow-11_8
+104/151 Test #104: djpeg-shared-420m-islow-11_8 ......................   Passed    0.01 sec
+        Start 105: djpeg-shared-420m-islow-11_8-cmp
+105/151 Test #105: djpeg-shared-420m-islow-11_8-cmp ..................   Passed    0.00 sec
+        Start 106: djpeg-shared-420m-islow-9_8
+106/151 Test #106: djpeg-shared-420m-islow-9_8 .......................   Passed    0.01 sec
+        Start 107: djpeg-shared-420m-islow-9_8-cmp
+107/151 Test #107: djpeg-shared-420m-islow-9_8-cmp ...................   Passed    0.00 sec
+        Start 108: djpeg-shared-420m-islow-7_8
+108/151 Test #108: djpeg-shared-420m-islow-7_8 .......................   Passed    0.00 sec
+        Start 109: djpeg-shared-420m-islow-7_8-cmp
+109/151 Test #109: djpeg-shared-420m-islow-7_8-cmp ...................   Passed    0.00 sec
+        Start 110: djpeg-shared-420m-islow-3_4
+110/151 Test #110: djpeg-shared-420m-islow-3_4 .......................   Passed    0.01 sec
+        Start 111: djpeg-shared-420m-islow-3_4-cmp
+111/151 Test #111: djpeg-shared-420m-islow-3_4-cmp ...................   Passed    0.00 sec
+        Start 112: djpeg-shared-420m-islow-5_8
+112/151 Test #112: djpeg-shared-420m-islow-5_8 .......................   Passed    0.00 sec
+        Start 113: djpeg-shared-420m-islow-5_8-cmp
+113/151 Test #113: djpeg-shared-420m-islow-5_8-cmp ...................   Passed    0.00 sec
+        Start 114: djpeg-shared-420m-islow-1_2
+114/151 Test #114: djpeg-shared-420m-islow-1_2 .......................   Passed    0.00 sec
+        Start 115: djpeg-shared-420m-islow-1_2-cmp
+115/151 Test #115: djpeg-shared-420m-islow-1_2-cmp ...................   Passed    0.00 sec
+        Start 116: djpeg-shared-420m-islow-3_8
+116/151 Test #116: djpeg-shared-420m-islow-3_8 .......................   Passed    0.00 sec
+        Start 117: djpeg-shared-420m-islow-3_8-cmp
+117/151 Test #117: djpeg-shared-420m-islow-3_8-cmp ...................   Passed    0.00 sec
+        Start 118: djpeg-shared-420m-islow-1_4
+118/151 Test #118: djpeg-shared-420m-islow-1_4 .......................   Passed    0.00 sec
+        Start 119: djpeg-shared-420m-islow-1_4-cmp
+119/151 Test #119: djpeg-shared-420m-islow-1_4-cmp ...................   Passed    0.00 sec
+        Start 120: djpeg-shared-420m-islow-1_8
+120/151 Test #120: djpeg-shared-420m-islow-1_8 .......................   Passed    0.00 sec
+        Start 121: djpeg-shared-420m-islow-1_8-cmp
+121/151 Test #121: djpeg-shared-420m-islow-1_8-cmp ...................   Passed    0.00 sec
+        Start 122: djpeg-shared-420-islow-256
+122/151 Test #122: djpeg-shared-420-islow-256 ........................   Passed    0.01 sec
+        Start 123: djpeg-shared-420-islow-256-cmp
+123/151 Test #123: djpeg-shared-420-islow-256-cmp ....................   Passed    0.00 sec
+        Start 124: djpeg-shared-420-islow-565
+124/151 Test #124: djpeg-shared-420-islow-565 ........................   Passed    0.00 sec
+        Start 125: djpeg-shared-420-islow-565-cmp
+125/151 Test #125: djpeg-shared-420-islow-565-cmp ....................   Passed    0.00 sec
+        Start 126: djpeg-shared-420-islow-565D
+126/151 Test #126: djpeg-shared-420-islow-565D .......................   Passed    0.00 sec
+        Start 127: djpeg-shared-420-islow-565D-cmp
+127/151 Test #127: djpeg-shared-420-islow-565D-cmp ...................   Passed    0.00 sec
+        Start 128: djpeg-shared-420m-islow-565
+128/151 Test #128: djpeg-shared-420m-islow-565 .......................   Passed    0.00 sec
+        Start 129: djpeg-shared-420m-islow-565-cmp
+129/151 Test #129: djpeg-shared-420m-islow-565-cmp ...................   Passed    0.00 sec
+        Start 130: djpeg-shared-420m-islow-565D
+130/151 Test #130: djpeg-shared-420m-islow-565D ......................   Passed    0.00 sec
+        Start 131: djpeg-shared-420m-islow-565D-cmp
+131/151 Test #131: djpeg-shared-420m-islow-565D-cmp ..................   Passed    0.00 sec
+        Start 132: djpeg-shared-420-islow-skip15_31
+132/151 Test #132: djpeg-shared-420-islow-skip15_31 ..................   Passed    0.00 sec
+        Start 133: djpeg-shared-420-islow-skip15_31-cmp
+133/151 Test #133: djpeg-shared-420-islow-skip15_31-cmp ..............   Passed    0.00 sec
+        Start 134: djpeg-shared-420-islow-ari-skip16_139
+134/151 Test #134: djpeg-shared-420-islow-ari-skip16_139 .............   Passed    0.00 sec
+        Start 135: djpeg-shared-420-islow-ari-skip16_139-cmp
+135/151 Test #135: djpeg-shared-420-islow-ari-skip16_139-cmp .........   Passed    0.00 sec
+        Start 136: cjpeg-shared-420-islow-prog
+136/151 Test #136: cjpeg-shared-420-islow-prog .......................   Passed    0.01 sec
+        Start 137: djpeg-shared-420-islow-prog-crop62x62_71_71
+137/151 Test #137: djpeg-shared-420-islow-prog-crop62x62_71_71 .......   Passed    0.00 sec
+        Start 138: djpeg-shared-420-islow-prog-crop62x62_71_71-cmp
+138/151 Test #138: djpeg-shared-420-islow-prog-crop62x62_71_71-cmp ...   Passed    0.00 sec
+        Start 139: djpeg-shared-420-islow-ari-crop53x53_4_4
+139/151 Test #139: djpeg-shared-420-islow-ari-crop53x53_4_4 ..........   Passed    0.00 sec
+        Start 140: djpeg-shared-420-islow-ari-crop53x53_4_4-cmp
+140/151 Test #140: djpeg-shared-420-islow-ari-crop53x53_4_4-cmp ......   Passed    0.00 sec
+        Start 141: cjpeg-shared-444-islow
+141/151 Test #141: cjpeg-shared-444-islow ............................   Passed    0.01 sec
+        Start 142: djpeg-shared-444-islow-skip1_6
+142/151 Test #142: djpeg-shared-444-islow-skip1_6 ....................   Passed    0.00 sec
+        Start 143: djpeg-shared-444-islow-skip1_6-cmp
+143/151 Test #143: djpeg-shared-444-islow-skip1_6-cmp ................   Passed    0.00 sec
+        Start 144: cjpeg-shared-444-islow-prog
+144/151 Test #144: cjpeg-shared-444-islow-prog .......................   Passed    0.01 sec
+        Start 145: djpeg-shared-444-islow-prog-crop98x98_13_13
+145/151 Test #145: djpeg-shared-444-islow-prog-crop98x98_13_13 .......   Passed    0.00 sec
+        Start 146: djpeg-shared-444-islow-prog-crop98x98_13_13-cmp
+146/151 Test #146: djpeg-shared-444-islow-prog-crop98x98_13_13-cmp ...   Passed    0.00 sec
+        Start 147: cjpeg-shared-444-islow-ari
+147/151 Test #147: cjpeg-shared-444-islow-ari ........................   Passed    0.01 sec
+        Start 148: djpeg-shared-444-islow-ari-crop37x37_0_0
+148/151 Test #148: djpeg-shared-444-islow-ari-crop37x37_0_0 ..........   Passed    0.00 sec
+        Start 149: djpeg-shared-444-islow-ari-crop37x37_0_0-cmp
+149/151 Test #149: djpeg-shared-444-islow-ari-crop37x37_0_0-cmp ......   Passed    0.00 sec
+        Start 150: jpegtran-shared-crop
+150/151 Test #150: jpegtran-shared-crop ..............................   Passed    0.00 sec
+        Start 151: jpegtran-shared-crop-cmp
+151/151 Test #151: jpegtran-shared-crop-cmp ..........................   Passed    0.00 sec
+
+100% tests passed, 0 tests failed out of 151
+
+Total Test time (real) =  47.57 sec

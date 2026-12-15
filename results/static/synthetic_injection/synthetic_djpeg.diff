@@ -1,0 +1,23 @@
+--- /home/socadmin/csa_work/libjpeg-turbo-2.0.1/djpeg.c	2018-11-12 19:20:28.000000000 +0000
++++ /home/socadmin/csa_work/tmp_src_synthetic/djpeg.c	2026-12-12 12:24:23.814976095 +0000
+@@ -818,3 +818,20 @@
+   exit(jerr.num_warnings ? EXIT_WARNING : EXIT_SUCCESS);
+   return 0;                     /* suppress no-return-value warnings */
+ }
++
++/* === [SYNTHETIC BENCHMARK CALLERS IN djpeg.c FOR CASES C1 & C2] === */
++extern void wrbmp_syn_c1_callee(unsigned char *ptr, int offset);
++extern void wrbmp_syn_c2_callee(unsigned char *ptr, int offset);
++
++void djpeg_syn_case_c1_caller(void) {
++  unsigned char small_buf[1];
++  small_buf[0] = 0x03;
++  wrbmp_syn_c1_callee(small_buf, 1);
++}
++
++void djpeg_syn_case_c2_caller(void) {
++  unsigned char small_buf[1];
++  small_buf[0] = 0x04;
++  void (*volatile cb)(unsigned char *, int) = wrbmp_syn_c2_callee;
++  cb(small_buf, 1);
++}

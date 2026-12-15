@@ -1,0 +1,235 @@
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing /home/socadmin/csa_work/tmp_esbmc/src_wrap/libjpeg-turbo-2.0.1/djpeg.c
+Parsing /home/socadmin/csa_work/tmp_esbmc/src_wrap/libjpeg-turbo-2.0.1/wrbmp.c
+Converting
+WARNING: no definition for external symbol stdin declared at file /esbmc-vfs/libc/headers/stdio.h line 29 column 1
+WARNING: no definition for external symbol stdout declared at file /esbmc-vfs/libc/headers/stdio.h line 30 column 1
+WARNING: no definition for external symbol stderr declared at file /esbmc-vfs/libc/headers/stdio.h line 31 column 1
+WARNING: no definition for external symbol jpeg_natural_order declared at file /home/socadmin/csa_work/tmp_esbmc/src_wrap/libjpeg-turbo-2.0.1/jpegint.h line 356 column 1
+WARNING: no definition for external symbol jpeg_aritab declared at file /home/socadmin/csa_work/tmp_esbmc/src_wrap/libjpeg-turbo-2.0.1/jpegint.h line 359 column 1
+WARNING: no definition for external symbol errno declared at file /esbmc-vfs/libc/library/stdlib.c line 21 column 1
+Generating GOTO Program
+GOTO program creation time: 1.373s
+GOTO program processing time: 0.052s
+Starting Bounded Model Checking
+WARNING: no body for function jpeg_std_error
+WARNING: no body for function jpeg_CreateDecompress
+WARNING: no body for function jpeg_set_marker_processor
+WARNING: no body for function jpeg_set_marker_processor
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function jpeg_save_markers
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+Unwinding loop 67 iteration 1   file /home/socadmin/csa_work/tmp_esbmc/src_wrap/libjpeg-turbo-2.0.1/djpeg.c line 214 column 3 function parse_switches
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function jpeg_save_markers
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+Not unwinding loop 67 iteration 2   file /home/socadmin/csa_work/tmp_esbmc/src_wrap/libjpeg-turbo-2.0.1/djpeg.c line 214 column 3 function parse_switches
+WARNING: no body for function read_stdin
+WARNING: no body for function write_stdout
+Unwinding loop 19 iteration 1   file /esbmc-vfs/libc/library/io.c line 232 column 3 function fread
+Not unwinding loop 19 iteration 2   file /esbmc-vfs/libc/library/io.c line 232 column 3 function fread
+Unwinding loop 23 iteration 1   file /home/socadmin/csa_work/tmp_esbmc/src_wrap/libjpeg-turbo-2.0.1/djpeg.c line 612 column 5 function main
+Unwinding loop 19 iteration 1   file /esbmc-vfs/libc/library/io.c line 232 column 3 function fread
+Not unwinding loop 19 iteration 2   file /esbmc-vfs/libc/library/io.c line 232 column 3 function fread
+Not unwinding loop 23 iteration 2   file /home/socadmin/csa_work/tmp_esbmc/src_wrap/libjpeg-turbo-2.0.1/djpeg.c line 612 column 5 function main
+WARNING: no body for function jpeg_mem_src
+WARNING: no body for function jpeg_stdio_src
+WARNING: no body for function jpeg_read_header
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function jpeg_save_markers
+WARNING: no body for function keymatch
+WARNING: no body for function read_color_map
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+Unwinding loop 67 iteration 1   file /home/socadmin/csa_work/tmp_esbmc/src_wrap/libjpeg-turbo-2.0.1/djpeg.c line 214 column 3 function parse_switches
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function jpeg_save_markers
+WARNING: no body for function keymatch
+WARNING: no body for function read_color_map
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+WARNING: no body for function keymatch
+Not unwinding loop 67 iteration 2   file /home/socadmin/csa_work/tmp_esbmc/src_wrap/libjpeg-turbo-2.0.1/djpeg.c line 214 column 3 function parse_switches
+No target candidate for function call *(&cinfo)->err->error_exit
+WARNING: no body for function jpeg_start_decompress
+No target candidate for function call *dest_mgr->start_output
+WARNING: no body for function jpeg_read_scanlines
+No target candidate for function call *dest_mgr->put_pixel_rows
+Unwinding loop 24 iteration 1   file /home/socadmin/csa_work/tmp_esbmc/src_wrap/libjpeg-turbo-2.0.1/djpeg.c line 704 column 5 function main
+WARNING: no body for function jpeg_read_scanlines
+No target candidate for function call *dest_mgr->put_pixel_rows
+Not unwinding loop 24 iteration 2   file /home/socadmin/csa_work/tmp_esbmc/src_wrap/libjpeg-turbo-2.0.1/djpeg.c line 704 column 5 function main
+WARNING: no body for function jpeg_skip_scanlines
+WARNING: no body for function jpeg_read_scanlines
+No target candidate for function call *dest_mgr->put_pixel_rows
+Unwinding loop 25 iteration 1   file /home/socadmin/csa_work/tmp_esbmc/src_wrap/libjpeg-turbo-2.0.1/djpeg.c line 710 column 5 function main
+WARNING: no body for function jpeg_read_scanlines
+No target candidate for function call *dest_mgr->put_pixel_rows
+Not unwinding loop 25 iteration 2   file /home/socadmin/csa_work/tmp_esbmc/src_wrap/libjpeg-turbo-2.0.1/djpeg.c line 710 column 5 function main
+WARNING: no body for function jpeg_crop_scanline
+No target candidate for function call *dest_mgr->calc_buffer_dimensions
+No target candidate for function call *(&cinfo)->err->error_exit
+No target candidate for function call *dest_mgr->start_output
+WARNING: no body for function jpeg_skip_scanlines
+WARNING: no body for function jpeg_read_scanlines
+No target candidate for function call *dest_mgr->put_pixel_rows
+Unwinding loop 26 iteration 1   file /home/socadmin/csa_work/tmp_esbmc/src_wrap/libjpeg-turbo-2.0.1/djpeg.c line 746 column 5 function main
+WARNING: no body for function jpeg_read_scanlines
+No target candidate for function call *dest_mgr->put_pixel_rows
+Not unwinding loop 26 iteration 2   file /home/socadmin/csa_work/tmp_esbmc/src_wrap/libjpeg-turbo-2.0.1/djpeg.c line 746 column 5 function main
+WARNING: no body for function jpeg_skip_scanlines
+No target candidate for function call *dest_mgr->start_output
+WARNING: no body for function jpeg_read_scanlines
+No target candidate for function call *dest_mgr->put_pixel_rows
+Unwinding loop 27 iteration 1   file /home/socadmin/csa_work/tmp_esbmc/src_wrap/libjpeg-turbo-2.0.1/djpeg.c line 759 column 5 function main
+WARNING: no body for function jpeg_read_scanlines
+No target candidate for function call *dest_mgr->put_pixel_rows
+Not unwinding loop 27 iteration 2   file /home/socadmin/csa_work/tmp_esbmc/src_wrap/libjpeg-turbo-2.0.1/djpeg.c line 759 column 5 function main
+WARNING: no body for function jpeg_read_icc_profile
+No target candidate for function call *dest_mgr->finish_output
+WARNING: no body for function jpeg_finish_decompress
+WARNING: no body for function jpeg_destroy_decompress
+Symex completed in: 1.215s (7454 assignments)
+Caching time: 0.007s (removed 43 assertions)
+Slicing time: 0.076s (removed 2947 assignments)
+Generated 2505 VCC(s), 882 remaining after simplification (4464 assignments)
+No solver specified; defaulting to bitwuzla
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 4.325s
+Solving with solver Bitwuzla 0.9.0
+ERROR: Timed out

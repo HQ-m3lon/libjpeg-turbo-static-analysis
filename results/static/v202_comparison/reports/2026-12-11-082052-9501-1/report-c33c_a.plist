@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+ <key>clang_version</key>
+<string>Ubuntu clang version 18.1.3 (1ubuntu1)</string>
+ <key>diagnostics</key>
+ <array>
+  <dict>
+   <key>path</key>
+   <array>
+    <dict>
+     <key>kind</key><string>event</string>
+     <key>location</key>
+     <dict>
+      <key>line</key><integer>118</integer>
+      <key>col</key><integer>3</integer>
+      <key>file</key><integer>0</integer>
+     </dict>
+     <key>ranges</key>
+     <array>
+       <array>
+        <dict>
+         <key>line</key><integer>118</integer>
+         <key>col</key><integer>3</integer>
+         <key>file</key><integer>0</integer>
+        </dict>
+        <dict>
+         <key>line</key><integer>118</integer>
+         <key>col</key><integer>48</integer>
+         <key>file</key><integer>0</integer>
+        </dict>
+       </array>
+     </array>
+     <key>depth</key><integer>0</integer>
+     <key>extended_message</key>
+     <string>Call to function &apos;memcpy&apos; is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as &apos;memcpy_s&apos; in case of C11</string>
+     <key>message</key>
+     <string>Call to function &apos;memcpy&apos; is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as &apos;memcpy_s&apos; in case of C11</string>
+    </dict>
+   </array>
+   <key>description</key><string>Call to function &apos;memcpy&apos; is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as &apos;memcpy_s&apos; in case of C11</string>
+   <key>category</key><string>Security</string>
+   <key>type</key><string>Potential insecure memory buffer bounds restriction in call &apos;memcpy&apos;</string>
+   <key>check_name</key><string>security.insecureAPI.DeprecatedOrUnsafeBufferHandling</string>
+   <!-- This hash is experimental and going to change! -->
+   <key>issue_hash_content_of_line_in_context</key><string>2980470a504624a9ffe8d677142f94c1</string>
+  <key>issue_context_kind</key><string>function</string>
+  <key>issue_context</key><string>copy_pixel_rows</string>
+  <key>issue_hash_function_offset</key><string>11</string>
+  <key>location</key>
+  <dict>
+   <key>line</key><integer>118</integer>
+   <key>col</key><integer>3</integer>
+   <key>file</key><integer>0</integer>
+  </dict>
+  <key>HTMLDiagnostics_files</key>
+  <array>
+   <string>report-298047.html</string>
+  </array>
+  <key>ExecutedLines</key>
+  <dict>
+   <key>0</key>
+   <array>
+    <integer>118</integer>
+   </array>
+  </dict>
+  </dict>
+  <dict>
+   <key>path</key>
+   <array>
+    <dict>
+     <key>kind</key><string>event</string>
+     <key>location</key>
+     <dict>
+      <key>line</key><integer>244</integer>
+      <key>col</key><integer>5</integer>
+      <key>file</key><integer>0</integer>
+     </dict>
+     <key>ranges</key>
+     <array>
+       <array>
+        <dict>
+         <key>line</key><integer>244</integer>
+         <key>col</key><integer>5</integer>
+         <key>file</key><integer>0</integer>
+        </dict>
+        <dict>
+         <key>line</key><integer>244</integer>
+         <key>col</key><integer>11</integer>
+         <key>file</key><integer>0</integer>
+        </dict>
+       </array>
+     </array>
+     <key>depth</key><integer>0</integer>
+     <key>extended_message</key>
+     <string>Call to function &apos;fprintf&apos; is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as &apos;fprintf_s&apos; in case of C11</string>
+     <key>message</key>
+     <string>Call to function &apos;fprintf&apos; is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as &apos;fprintf_s&apos; in case of C11</string>
+    </dict>
+   </array>
+   <key>description</key><string>Call to function &apos;fprintf&apos; is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as &apos;fprintf_s&apos; in case of C11</string>
+   <key>category</key><string>Security</string>
+   <key>type</key><string>Potential insecure memory buffer bounds restriction in call &apos;fprintf&apos;</string>
+   <key>check_name</key><string>security.insecureAPI.DeprecatedOrUnsafeBufferHandling</string>
+   <!-- This hash is experimental and going to change! -->
+   <key>issue_hash_content_of_line_in_context</key><string>eb25ddb2b6aef15feb5781b0598398a6</string>
+  <key>issue_context_kind</key><string>function</string>
+  <key>issue_context</key><string>start_output_ppm</string>
+  <key>issue_hash_function_offset</key><string>7</string>
+  <key>location</key>
+  <dict>
+   <key>line</key><integer>244</integer>
+   <key>col</key><integer>5</integer>
+   <key>file</key><integer>0</integer>
+  </dict>
+  <key>HTMLDiagnostics_files</key>
+  <array>
+   <string>report-eb25dd.html</string>
+  </array>
+  <key>ExecutedLines</key>
+  <dict>
+   <key>0</key>
+   <array>
+    <integer>244</integer>
+   </array>
+  </dict>
+  </dict>
+  <dict>
+   <key>path</key>
+   <array>
+    <dict>
+     <key>kind</key><string>event</string>
+     <key>location</key>
+     <dict>
+      <key>line</key><integer>262</integer>
+      <key>col</key><integer>5</integer>
+      <key>file</key><integer>0</integer>
+     </dict>
+     <key>ranges</key>
+     <array>
+       <array>
+        <dict>
+         <key>line</key><integer>262</integer>
+         <key>col</key><integer>5</integer>
+         <key>file</key><integer>0</integer>
+        </dict>
+        <dict>
+         <key>line</key><integer>262</integer>
+         <key>col</key><integer>11</integer>
+         <key>file</key><integer>0</integer>
+        </dict>
+       </array>
+     </array>
+     <key>depth</key><integer>0</integer>
+     <key>extended_message</key>
+     <string>Call to function &apos;fprintf&apos; is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as &apos;fprintf_s&apos; in case of C11</string>
+     <key>message</key>
+     <string>Call to function &apos;fprintf&apos; is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as &apos;fprintf_s&apos; in case of C11</string>
+    </dict>
+   </array>
+   <key>description</key><string>Call to function &apos;fprintf&apos; is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as &apos;fprintf_s&apos; in case of C11</string>
+   <key>category</key><string>Security</string>
+   <key>type</key><string>Potential insecure memory buffer bounds restriction in call &apos;fprintf&apos;</string>
+   <key>check_name</key><string>security.insecureAPI.DeprecatedOrUnsafeBufferHandling</string>
+   <!-- This hash is experimental and going to change! -->
+   <key>issue_hash_content_of_line_in_context</key><string>77266fc6a348c2453a925daff94f308d</string>
+  <key>issue_context_kind</key><string>function</string>
+  <key>issue_context</key><string>start_output_ppm</string>
+  <key>issue_hash_function_offset</key><string>25</string>
+  <key>location</key>
+  <dict>
+   <key>line</key><integer>262</integer>
+   <key>col</key><integer>5</integer>
+   <key>file</key><integer>0</integer>
+  </dict>
+  <key>HTMLDiagnostics_files</key>
+  <array>
+   <string>report-77266f.html</string>
+  </array>
+  <key>ExecutedLines</key>
+  <dict>
+   <key>0</key>
+   <array>
+    <integer>262</integer>
+   </array>
+  </dict>
+  </dict>
+ </array>
+ <key>files</key>
+ <array>
+  <string>/home/socadmin/csa_work/libjpeg-turbo-2.0.2/wrppm.c</string>
+ </array>
+</dict>
+</plist>

@@ -1,0 +1,48 @@
+Target: 64-bit little-endian x86_64-unknown-linux with esbmclibc
+Parsing /home/socadmin/csa_work/tmp_esbmc/syn_wrbmp.c
+/home/socadmin/csa_work/tmp_esbmc/syn_wrbmp.c:6:3: warning: array index 1 is past the end of the array (that has type 'unsigned char[1]') [-Warray-bounds]
+    6 |   small_buf[1] = 0xAA;
+      |   ^         ~
+/home/socadmin/csa_work/tmp_esbmc/syn_wrbmp.c:4:3: note: array 'small_buf' declared here
+    4 |   unsigned char small_buf[1];
+      |   ^
+Parsing /home/socadmin/csa_work/tmp_esbmc/syn_djpeg.c
+Converting
+WARNING: no definition for external symbol errno declared at file /esbmc-vfs/libc/library/stdlib.c line 21 column 1
+Generating GOTO Program
+GOTO program creation time: 0.566s
+GOTO program processing time: 0.011s
+Starting Bounded Model Checking
+Symex completed in: 0.002s (26 assignments)
+Caching time: 0.001s (removed 0 assertions)
+Slicing time: 0.000s (removed 25 assignments)
+Generated 3 VCC(s), 1 remaining after simplification (1 assignments)
+No solver specified; defaulting to bitwuzla
+Encoding remaining VCC(s) using bit-vector/floating-point arithmetic
+Encoding to solver time: 0.000s
+Solving with solver Bitwuzla 0.9.0
+Runtime decision procedure: 0.004s
+Building error trace
+
+[Counterexample]
+
+
+State 1 file /home/socadmin/csa_work/tmp_esbmc/syn_wrbmp.c line 35 column 3 function wrbmp_syn_c2_callee thread 0
+----------------------------------------------------
+Violated property:
+  file /home/socadmin/csa_work/tmp_esbmc/syn_wrbmp.c line 35 column 3 function wrbmp_syn_c2_callee
+  dereference failure: array bounds violated
+  CWE: CWE-121, CWE-125, CWE-129, CWE-131, CWE-193, CWE-787
+
+
+** Results:
+/home/socadmin/csa_work/tmp_esbmc/syn_djpeg.c, function djpeg_syn_case_c2_caller
+  PASSED       [djpeg_syn_case_c2_caller.assertion.1]         line 17  dereference failure: Program code accessed with non-zero offset
+/home/socadmin/csa_work/tmp_esbmc/syn_wrbmp.c, function wrbmp_syn_c2_callee
+  PASSED       [wrbmp_syn_c2_callee.assertion.1]              line 35  dereference failure: Incorrect alignment when accessing data object
+  FAILED       [wrbmp_syn_c2_callee.array-bounds-violated.1]  line 35  dereference failure: array bounds violated
+
+** 1 of 3 properties failed, 2 passed
+
+VERIFICATION FAILED
+ESBMC version 8.8.0 64-bit x86_64 linux

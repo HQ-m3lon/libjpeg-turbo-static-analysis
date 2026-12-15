@@ -1,0 +1,15 @@
+checker,group,unique_warnings,tp_security,tp_quality,fp,security_precision_pct,overall_tp_pct,fp_rate_pct
+security.insecureAPI.DeprecatedOrUnsafeBufferHandling,Added (Extended),444,0,2,442,0.0,0.45,99.55
+alpha.security.ArrayBoundV2,Added (Extended),33,0,0,33,0.0,0.0,100.0
+core.NullDereference,Default Baseline,26,0,0,26,0.0,0.0,100.0
+deadcode.DeadStores,Default Baseline,16,0,16,0,0.0,100.0,0.0
+alpha.security.MallocOverflow,Added (Extended),9,0,0,9,0.0,0.0,100.0
+core.NonNullParamChecker,Default Baseline,5,0,0,5,0.0,0.0,100.0
+core.DivideZero,Default Baseline,3,0,0,3,0.0,0.0,100.0
+security.insecureAPI.strcpy,Added (Extended),3,0,0,3,0.0,0.0,100.0
+core.BitwiseShift,Default Baseline,2,0,0,2,0.0,0.0,100.0
+core.UndefinedBinaryOperatorResult,Default Baseline,2,0,0,2,0.0,0.0,100.0
+core.uninitialized.Assign,Default Baseline,1,1,0,0,100.0,100.0,0.0
+core.uninitialized.Branch,Default Baseline,1,0,0,1,0.0,0.0,100.0
+unix.Malloc,Default Baseline,1,1,0,0,100.0,100.0,0.0
+unix.StdCLibraryFunctions,Default Baseline,1,0,0,1,0.0,0.0,100.0

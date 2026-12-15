@@ -1,0 +1,43 @@
+# Upstream target archives & unpacked third-party source
+libjpeg-turbo-2.0.1/
+*.zip
+*.tar.gz
+
+# Course assignment handouts & local archive bundles
+Projects-20261.pdf
+Work_Assignment_*.docx
+
+# Generated scan-build HTML/JS/CSS dumps (keep index.html and .plist for parsers)
+results/static/**/report-*.html
+results/static/**/scanview.css
+results/static/**/sorttable.js
+
+# Compiled Linux ELF binaries & shared libraries from PoC verification
+results/static/poc_verification/lib_patched/
+results/static/poc_verification/lib_unpatched/
+results/static/poc_verification/poc_patched_asan
+results/static/poc_verification/poc_patched_norm
+results/static/poc_verification/poc_patched_vg
+results/static/poc_verification/poc_unpatched_asan
+results/static/poc_verification/poc_unpatched_norm
+results/static/poc_verification/poc_unpatched_vg
+
+# Legacy/internal Vietnamese drafts, presentation decks, and working notes
+report/01_ly_thuyet_va_kien_truc_CSA.md
+report/02_bao_cao_thuc_nghiem_midterm_M4.md
+report/03_cam_nang_thuyet_trinh_va_QA_M4.md
+report/04_demo_live_runbook_M4.md
+report/05_doi_chung_nhan_xet_phan_bien_M4.md
+report/Bao_Cao_Cuoi_Ky_M4_Static_Analysis.*
+report/Static_Analysis.docx
+slides/
+
+# Python, OS, and Office temporary files
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+~$*.docx
+~$*.pptx
+*.tmp_print.html

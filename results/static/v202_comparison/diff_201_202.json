@@ -1,0 +1,153 @@
+{
+  "v201": {
+    "raw_diagnostics": 794,
+    "unique_warnings": 547,
+    "elapsed_sec": 104.91,
+    "median_wall_sec_3x": 354.74,
+    "max_rss_mb": 210.0,
+    "ctest": "100% tests passed, 0 tests failed out of 151"
+  },
+  "v202": {
+    "plist_count": 143,
+    "raw_diagnostics": 794,
+    "unique_warnings": 547,
+    "scan_build_reported_bugs": 459,
+    "elapsed_sec": 354.8,
+    "median_wall_sec_3x": 270.2,
+    "max_rss_mb": 209.99,
+    "tier_counts": {
+      "Tier2-core-decoder": 63,
+      "Tier3-other": 392,
+      "Tier1-djpeg": 92
+    },
+    "ctest": "100% tests passed, 0 tests failed out of 151"
+  },
+  "walltime_benchmark_3x": {
+    "2.0.1": {
+      "runs": [
+        {
+          "wall_sec": 412.54,
+          "user_sec": 1474.39,
+          "sys_sec": 121.25,
+          "cpu_pct": 386,
+          "max_rss_mb": 209.84,
+          "involuntary_ctx": 114852,
+          "voluntary_ctx": 4318,
+          "minor_faults": 5989641,
+          "plist_count": 143,
+          "run": 1
+        },
+        {
+          "wall_sec": 354.74,
+          "user_sec": 1261.35,
+          "sys_sec": 94.97,
+          "cpu_pct": 382,
+          "max_rss_mb": 210.16,
+          "involuntary_ctx": 101764,
+          "voluntary_ctx": 4314,
+          "minor_faults": 6030497,
+          "plist_count": 143,
+          "run": 2
+        },
+        {
+          "wall_sec": 268.13,
+          "user_sec": 966.52,
+          "sys_sec": 62.18,
+          "cpu_pct": 383,
+          "max_rss_mb": 210.25,
+          "involuntary_ctx": 82134,
+          "voluntary_ctx": 4196,
+          "minor_faults": 6034354,
+          "plist_count": 143,
+          "run": 3
+        }
+      ],
+      "median_wall_sec": 354.74,
+      "min_wall_sec": 268.13,
+      "max_wall_sec": 412.54,
+      "median_user_sec": 1261.35,
+      "median_cpu_pct": 383,
+      "median_max_rss_mb": 210.16,
+      "median_involuntary_ctx": 101764
+    },
+    "2.0.2": {
+      "runs": [
+        {
+          "wall_sec": 429.31,
+          "user_sec": 1509.3,
+          "sys_sec": 128.43,
+          "cpu_pct": 381,
+          "max_rss_mb": 210.25,
+          "involuntary_ctx": 116518,
+          "voluntary_ctx": 4345,
+          "minor_faults": 6028293,
+          "plist_count": 143,
+          "run": 1
+        },
+        {
+          "wall_sec": 268.7,
+          "user_sec": 959.77,
+          "sys_sec": 59.67,
+          "cpu_pct": 379,
+          "max_rss_mb": 210.25,
+          "involuntary_ctx": 81537,
+          "voluntary_ctx": 4211,
+          "minor_faults": 6031846,
+          "plist_count": 143,
+          "run": 2
+        },
+        {
+          "wall_sec": 270.2,
+          "user_sec": 965.87,
+          "sys_sec": 61.8,
+          "cpu_pct": 380,
+          "max_rss_mb": 210.09,
+          "involuntary_ctx": 81408,
+          "voluntary_ctx": 4198,
+          "minor_faults": 6030335,
+          "plist_count": 143,
+          "run": 3
+        }
+      ],
+      "median_wall_sec": 270.2,
+      "min_wall_sec": 268.7,
+      "max_wall_sec": 429.31,
+      "median_user_sec": 965.87,
+      "median_cpu_pct": 380,
+      "median_max_rss_mb": 210.25,
+      "median_involuntary_ctx": 81537
+    },
+    "ctest_back_to_back": {
+      "2.0.1": {
+        "summary": "100% tests passed, 0 tests failed out of 151",
+        "ctest_reported_sec": 139.04,
+        "wall_sec": 139.08,
+        "max_rss_mb": 18.86
+      },
+      "2.0.2": {
+        "summary": "100% tests passed, 0 tests failed out of 151",
+        "ctest_reported_sec": 135.59,
+        "wall_sec": 135.61,
+        "max_rss_mb": 18.98
+      }
+    }
+  },
+  "csa0404_in_202": [
+    {
+      "line": 668,
+      "checker": "unix.Malloc",
+      "description": "Potential leak of memory pointed to by 'row_pointer'"
+    }
+  ],
+  "csa0405_in_202": [
+    {
+      "line": 708,
+      "checker": "core.uninitialized.Assign",
+      "description": "Assigned value is garbage or undefined"
+    }
+  ],
+  "wrbmp_warnings_201": 6,
+  "wrbmp_warnings_202": 6,
+  "disappeared_in_202": [],
+  "appeared_in_202": []
+}

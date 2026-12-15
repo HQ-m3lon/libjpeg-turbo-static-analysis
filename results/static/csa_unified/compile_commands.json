@@ -1,0 +1,860 @@
+[
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -o CMakeFiles/simd.dir/jsimd_none.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jsimd_none.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jsimd_none.c",
+  "output": "CMakeFiles/simd.dir/jsimd_none.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jcapimin.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcapimin.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcapimin.c",
+  "output": "CMakeFiles/turbojpeg.dir/jcapimin.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jcapistd.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcapistd.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcapistd.c",
+  "output": "CMakeFiles/turbojpeg.dir/jcapistd.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jccoefct.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jccoefct.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jccoefct.c",
+  "output": "CMakeFiles/turbojpeg.dir/jccoefct.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jccolor.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jccolor.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jccolor.c",
+  "output": "CMakeFiles/turbojpeg.dir/jccolor.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jcdctmgr.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcdctmgr.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcdctmgr.c",
+  "output": "CMakeFiles/turbojpeg.dir/jcdctmgr.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jchuff.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jchuff.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jchuff.c",
+  "output": "CMakeFiles/turbojpeg.dir/jchuff.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jcicc.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcicc.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcicc.c",
+  "output": "CMakeFiles/turbojpeg.dir/jcicc.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jcinit.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcinit.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcinit.c",
+  "output": "CMakeFiles/turbojpeg.dir/jcinit.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jcmainct.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcmainct.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcmainct.c",
+  "output": "CMakeFiles/turbojpeg.dir/jcmainct.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jcmarker.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcmarker.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcmarker.c",
+  "output": "CMakeFiles/turbojpeg.dir/jcmarker.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jcmaster.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcmaster.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcmaster.c",
+  "output": "CMakeFiles/turbojpeg.dir/jcmaster.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jcomapi.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcomapi.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcomapi.c",
+  "output": "CMakeFiles/turbojpeg.dir/jcomapi.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jcparam.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcparam.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcparam.c",
+  "output": "CMakeFiles/turbojpeg.dir/jcparam.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jcphuff.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcphuff.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcphuff.c",
+  "output": "CMakeFiles/turbojpeg.dir/jcphuff.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jcprepct.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcprepct.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcprepct.c",
+  "output": "CMakeFiles/turbojpeg.dir/jcprepct.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jcsample.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcsample.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcsample.c",
+  "output": "CMakeFiles/turbojpeg.dir/jcsample.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jctrans.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jctrans.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jctrans.c",
+  "output": "CMakeFiles/turbojpeg.dir/jctrans.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jdapimin.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdapimin.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdapimin.c",
+  "output": "CMakeFiles/turbojpeg.dir/jdapimin.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jdapistd.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdapistd.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdapistd.c",
+  "output": "CMakeFiles/turbojpeg.dir/jdapistd.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jdatadst.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdatadst.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdatadst.c",
+  "output": "CMakeFiles/turbojpeg.dir/jdatadst.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jdatasrc.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdatasrc.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdatasrc.c",
+  "output": "CMakeFiles/turbojpeg.dir/jdatasrc.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jdcoefct.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdcoefct.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdcoefct.c",
+  "output": "CMakeFiles/turbojpeg.dir/jdcoefct.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jdcolor.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdcolor.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdcolor.c",
+  "output": "CMakeFiles/turbojpeg.dir/jdcolor.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jddctmgr.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jddctmgr.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jddctmgr.c",
+  "output": "CMakeFiles/turbojpeg.dir/jddctmgr.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jdhuff.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdhuff.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdhuff.c",
+  "output": "CMakeFiles/turbojpeg.dir/jdhuff.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jdicc.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdicc.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdicc.c",
+  "output": "CMakeFiles/turbojpeg.dir/jdicc.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jdinput.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdinput.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdinput.c",
+  "output": "CMakeFiles/turbojpeg.dir/jdinput.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jdmainct.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdmainct.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdmainct.c",
+  "output": "CMakeFiles/turbojpeg.dir/jdmainct.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jdmarker.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdmarker.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdmarker.c",
+  "output": "CMakeFiles/turbojpeg.dir/jdmarker.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jdmaster.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdmaster.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdmaster.c",
+  "output": "CMakeFiles/turbojpeg.dir/jdmaster.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jdmerge.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdmerge.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdmerge.c",
+  "output": "CMakeFiles/turbojpeg.dir/jdmerge.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jdphuff.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdphuff.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdphuff.c",
+  "output": "CMakeFiles/turbojpeg.dir/jdphuff.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jdpostct.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdpostct.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdpostct.c",
+  "output": "CMakeFiles/turbojpeg.dir/jdpostct.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jdsample.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdsample.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdsample.c",
+  "output": "CMakeFiles/turbojpeg.dir/jdsample.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jdtrans.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdtrans.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdtrans.c",
+  "output": "CMakeFiles/turbojpeg.dir/jdtrans.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jerror.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jerror.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jerror.c",
+  "output": "CMakeFiles/turbojpeg.dir/jerror.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jfdctflt.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jfdctflt.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jfdctflt.c",
+  "output": "CMakeFiles/turbojpeg.dir/jfdctflt.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jfdctfst.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jfdctfst.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jfdctfst.c",
+  "output": "CMakeFiles/turbojpeg.dir/jfdctfst.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jfdctint.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jfdctint.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jfdctint.c",
+  "output": "CMakeFiles/turbojpeg.dir/jfdctint.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jidctflt.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jidctflt.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jidctflt.c",
+  "output": "CMakeFiles/turbojpeg.dir/jidctflt.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jidctfst.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jidctfst.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jidctfst.c",
+  "output": "CMakeFiles/turbojpeg.dir/jidctfst.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jidctint.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jidctint.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jidctint.c",
+  "output": "CMakeFiles/turbojpeg.dir/jidctint.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jidctred.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jidctred.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jidctred.c",
+  "output": "CMakeFiles/turbojpeg.dir/jidctred.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jquant1.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jquant1.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jquant1.c",
+  "output": "CMakeFiles/turbojpeg.dir/jquant1.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jquant2.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jquant2.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jquant2.c",
+  "output": "CMakeFiles/turbojpeg.dir/jquant2.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jutils.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jutils.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jutils.c",
+  "output": "CMakeFiles/turbojpeg.dir/jutils.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jmemmgr.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jmemmgr.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jmemmgr.c",
+  "output": "CMakeFiles/turbojpeg.dir/jmemmgr.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jmemnobs.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jmemnobs.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jmemnobs.c",
+  "output": "CMakeFiles/turbojpeg.dir/jmemnobs.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jaricom.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jaricom.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jaricom.c",
+  "output": "CMakeFiles/turbojpeg.dir/jaricom.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jcarith.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcarith.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcarith.c",
+  "output": "CMakeFiles/turbojpeg.dir/jcarith.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jdarith.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdarith.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdarith.c",
+  "output": "CMakeFiles/turbojpeg.dir/jdarith.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/turbojpeg.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/turbojpeg.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/turbojpeg.c",
+  "output": "CMakeFiles/turbojpeg.dir/turbojpeg.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/transupp.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/transupp.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/transupp.c",
+  "output": "CMakeFiles/turbojpeg.dir/transupp.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jdatadst-tj.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdatadst-tj.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdatadst-tj.c",
+  "output": "CMakeFiles/turbojpeg.dir/jdatadst-tj.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/jdatasrc-tj.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdatasrc-tj.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdatasrc-tj.c",
+  "output": "CMakeFiles/turbojpeg.dir/jdatasrc-tj.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/rdbmp.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/rdbmp.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/rdbmp.c",
+  "output": "CMakeFiles/turbojpeg.dir/rdbmp.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/rdppm.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/rdppm.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/rdppm.c",
+  "output": "CMakeFiles/turbojpeg.dir/rdppm.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/wrbmp.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/wrbmp.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/wrbmp.c",
+  "output": "CMakeFiles/turbojpeg.dir/wrbmp.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Dturbojpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -DBMP_SUPPORTED -DPPM_SUPPORTED -o CMakeFiles/turbojpeg.dir/wrppm.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/wrppm.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/wrppm.c",
+  "output": "CMakeFiles/turbojpeg.dir/wrppm.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -o CMakeFiles/tjunittest.dir/tjunittest.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/tjunittest.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/tjunittest.c",
+  "output": "CMakeFiles/tjunittest.dir/tjunittest.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -o CMakeFiles/tjunittest.dir/tjutil.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/tjutil.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/tjutil.c",
+  "output": "CMakeFiles/tjunittest.dir/tjutil.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -o CMakeFiles/tjunittest.dir/md5/md5.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/md5/md5.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/md5/md5.c",
+  "output": "CMakeFiles/tjunittest.dir/md5/md5.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -o CMakeFiles/tjunittest.dir/md5/md5hl.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/md5/md5hl.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/md5/md5hl.c",
+  "output": "CMakeFiles/tjunittest.dir/md5/md5hl.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -o CMakeFiles/tjbench.dir/tjbench.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/tjbench.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/tjbench.c",
+  "output": "CMakeFiles/tjbench.dir/tjbench.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -o CMakeFiles/tjbench.dir/tjutil.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/tjutil.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/tjutil.c",
+  "output": "CMakeFiles/tjbench.dir/tjutil.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -o CMakeFiles/tjexample.dir/tjexample.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/tjexample.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/tjexample.c",
+  "output": "CMakeFiles/tjexample.dir/tjexample.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -o CMakeFiles/rdjpgcom.dir/rdjpgcom.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/rdjpgcom.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/rdjpgcom.c",
+  "output": "CMakeFiles/rdjpgcom.dir/rdjpgcom.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -o CMakeFiles/wrjpgcom.dir/wrjpgcom.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/wrjpgcom.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/wrjpgcom.c",
+  "output": "CMakeFiles/wrjpgcom.dir/wrjpgcom.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jcapimin.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcapimin.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcapimin.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jcapimin.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jcapistd.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcapistd.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcapistd.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jcapistd.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jccoefct.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jccoefct.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jccoefct.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jccoefct.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jccolor.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jccolor.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jccolor.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jccolor.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jcdctmgr.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcdctmgr.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcdctmgr.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jcdctmgr.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jchuff.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jchuff.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jchuff.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jchuff.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jcicc.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcicc.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcicc.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jcicc.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jcinit.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcinit.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcinit.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jcinit.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jcmainct.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcmainct.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcmainct.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jcmainct.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jcmarker.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcmarker.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcmarker.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jcmarker.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jcmaster.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcmaster.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcmaster.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jcmaster.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jcomapi.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcomapi.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcomapi.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jcomapi.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jcparam.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcparam.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcparam.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jcparam.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jcphuff.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcphuff.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcphuff.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jcphuff.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jcprepct.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcprepct.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcprepct.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jcprepct.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jcsample.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcsample.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcsample.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jcsample.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jctrans.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jctrans.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jctrans.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jctrans.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jdapimin.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdapimin.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdapimin.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jdapimin.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jdapistd.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdapistd.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdapistd.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jdapistd.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jdatadst.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdatadst.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdatadst.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jdatadst.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jdatasrc.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdatasrc.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdatasrc.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jdatasrc.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jdcoefct.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdcoefct.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdcoefct.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jdcoefct.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jdcolor.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdcolor.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdcolor.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jdcolor.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jddctmgr.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jddctmgr.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jddctmgr.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jddctmgr.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jdhuff.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdhuff.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdhuff.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jdhuff.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jdicc.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdicc.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdicc.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jdicc.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jdinput.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdinput.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdinput.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jdinput.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jdmainct.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdmainct.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdmainct.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jdmainct.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jdmarker.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdmarker.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdmarker.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jdmarker.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jdmaster.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdmaster.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdmaster.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jdmaster.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jdmerge.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdmerge.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdmerge.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jdmerge.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jdphuff.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdphuff.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdphuff.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jdphuff.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jdpostct.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdpostct.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdpostct.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jdpostct.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jdsample.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdsample.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdsample.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jdsample.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jdtrans.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdtrans.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdtrans.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jdtrans.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jerror.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jerror.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jerror.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jerror.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jfdctflt.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jfdctflt.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jfdctflt.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jfdctflt.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jfdctfst.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jfdctfst.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jfdctfst.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jfdctfst.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jfdctint.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jfdctint.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jfdctint.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jfdctint.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jidctflt.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jidctflt.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jidctflt.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jidctflt.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jidctfst.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jidctfst.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jidctfst.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jidctfst.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jidctint.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jidctint.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jidctint.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jidctint.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jidctred.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jidctred.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jidctred.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jidctred.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jquant1.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jquant1.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jquant1.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jquant1.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jquant2.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jquant2.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jquant2.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jquant2.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jutils.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jutils.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jutils.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jutils.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jmemmgr.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jmemmgr.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jmemmgr.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jmemmgr.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jmemnobs.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jmemnobs.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jmemnobs.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jmemnobs.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jaricom.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jaricom.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jaricom.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jaricom.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jcarith.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcarith.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcarith.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jcarith.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer -Djpeg_EXPORTS -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -fPIC -o CMakeFiles/jpeg.dir/__/jdarith.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdarith.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jdarith.c",
+  "output": "sharedlib/CMakeFiles/jpeg.dir/__/jdarith.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -DBMP_SUPPORTED -DGIF_SUPPORTED -DPPM_SUPPORTED -DTARGA_SUPPORTED  -o CMakeFiles/cjpeg.dir/__/cjpeg.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/cjpeg.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/cjpeg.c",
+  "output": "sharedlib/CMakeFiles/cjpeg.dir/__/cjpeg.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -DBMP_SUPPORTED -DGIF_SUPPORTED -DPPM_SUPPORTED -DTARGA_SUPPORTED  -o CMakeFiles/cjpeg.dir/__/cdjpeg.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/cdjpeg.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/cdjpeg.c",
+  "output": "sharedlib/CMakeFiles/cjpeg.dir/__/cdjpeg.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -DBMP_SUPPORTED -DGIF_SUPPORTED -DPPM_SUPPORTED -DTARGA_SUPPORTED  -o CMakeFiles/cjpeg.dir/__/rdgif.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/rdgif.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/rdgif.c",
+  "output": "sharedlib/CMakeFiles/cjpeg.dir/__/rdgif.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -DBMP_SUPPORTED -DGIF_SUPPORTED -DPPM_SUPPORTED -DTARGA_SUPPORTED  -o CMakeFiles/cjpeg.dir/__/rdppm.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/rdppm.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/rdppm.c",
+  "output": "sharedlib/CMakeFiles/cjpeg.dir/__/rdppm.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -DBMP_SUPPORTED -DGIF_SUPPORTED -DPPM_SUPPORTED -DTARGA_SUPPORTED  -o CMakeFiles/cjpeg.dir/__/rdswitch.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/rdswitch.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/rdswitch.c",
+  "output": "sharedlib/CMakeFiles/cjpeg.dir/__/rdswitch.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -DBMP_SUPPORTED -DGIF_SUPPORTED -DPPM_SUPPORTED -DTARGA_SUPPORTED  -o CMakeFiles/cjpeg.dir/__/rdbmp.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/rdbmp.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/rdbmp.c",
+  "output": "sharedlib/CMakeFiles/cjpeg.dir/__/rdbmp.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -DBMP_SUPPORTED -DGIF_SUPPORTED -DPPM_SUPPORTED -DTARGA_SUPPORTED  -o CMakeFiles/cjpeg.dir/__/rdtarga.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/rdtarga.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/rdtarga.c",
+  "output": "sharedlib/CMakeFiles/cjpeg.dir/__/rdtarga.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -DBMP_SUPPORTED -DGIF_SUPPORTED -DPPM_SUPPORTED -DTARGA_SUPPORTED  -o CMakeFiles/djpeg.dir/__/djpeg.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/djpeg.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/djpeg.c",
+  "output": "sharedlib/CMakeFiles/djpeg.dir/__/djpeg.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -DBMP_SUPPORTED -DGIF_SUPPORTED -DPPM_SUPPORTED -DTARGA_SUPPORTED  -o CMakeFiles/djpeg.dir/__/cdjpeg.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/cdjpeg.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/cdjpeg.c",
+  "output": "sharedlib/CMakeFiles/djpeg.dir/__/cdjpeg.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -DBMP_SUPPORTED -DGIF_SUPPORTED -DPPM_SUPPORTED -DTARGA_SUPPORTED  -o CMakeFiles/djpeg.dir/__/rdcolmap.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/rdcolmap.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/rdcolmap.c",
+  "output": "sharedlib/CMakeFiles/djpeg.dir/__/rdcolmap.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -DBMP_SUPPORTED -DGIF_SUPPORTED -DPPM_SUPPORTED -DTARGA_SUPPORTED  -o CMakeFiles/djpeg.dir/__/rdswitch.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/rdswitch.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/rdswitch.c",
+  "output": "sharedlib/CMakeFiles/djpeg.dir/__/rdswitch.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -DBMP_SUPPORTED -DGIF_SUPPORTED -DPPM_SUPPORTED -DTARGA_SUPPORTED  -o CMakeFiles/djpeg.dir/__/wrgif.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/wrgif.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/wrgif.c",
+  "output": "sharedlib/CMakeFiles/djpeg.dir/__/wrgif.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -DBMP_SUPPORTED -DGIF_SUPPORTED -DPPM_SUPPORTED -DTARGA_SUPPORTED  -o CMakeFiles/djpeg.dir/__/wrppm.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/wrppm.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/wrppm.c",
+  "output": "sharedlib/CMakeFiles/djpeg.dir/__/wrppm.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -DBMP_SUPPORTED -DGIF_SUPPORTED -DPPM_SUPPORTED -DTARGA_SUPPORTED  -o CMakeFiles/djpeg.dir/__/wrbmp.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/wrbmp.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/wrbmp.c",
+  "output": "sharedlib/CMakeFiles/djpeg.dir/__/wrbmp.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -DBMP_SUPPORTED -DGIF_SUPPORTED -DPPM_SUPPORTED -DTARGA_SUPPORTED  -o CMakeFiles/djpeg.dir/__/wrtarga.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/wrtarga.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/wrtarga.c",
+  "output": "sharedlib/CMakeFiles/djpeg.dir/__/wrtarga.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -o CMakeFiles/jpegtran.dir/__/jpegtran.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jpegtran.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jpegtran.c",
+  "output": "sharedlib/CMakeFiles/jpegtran.dir/__/jpegtran.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -o CMakeFiles/jpegtran.dir/__/cdjpeg.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/cdjpeg.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/cdjpeg.c",
+  "output": "sharedlib/CMakeFiles/jpegtran.dir/__/cdjpeg.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -o CMakeFiles/jpegtran.dir/__/rdswitch.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/rdswitch.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/rdswitch.c",
+  "output": "sharedlib/CMakeFiles/jpegtran.dir/__/rdswitch.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -o CMakeFiles/jpegtran.dir/__/transupp.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/transupp.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/transupp.c",
+  "output": "sharedlib/CMakeFiles/jpegtran.dir/__/transupp.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/sharedlib",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -o CMakeFiles/jcstest.dir/__/jcstest.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcstest.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/jcstest.c",
+  "output": "sharedlib/CMakeFiles/jcstest.dir/__/jcstest.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/md5",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -o CMakeFiles/md5cmp.dir/md5cmp.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/md5/md5cmp.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/md5/md5cmp.c",
+  "output": "md5/CMakeFiles/md5cmp.dir/md5cmp.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/md5",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -o CMakeFiles/md5cmp.dir/md5.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/md5/md5.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/md5/md5.c",
+  "output": "md5/CMakeFiles/md5cmp.dir/md5.c.o"
+},
+{
+  "directory": "/home/socadmin/csa_work/build_unified/md5",
+  "command": "/usr/share/clang/scan-build-18/libexec/ccc-analyzer  -I/home/socadmin/csa_work/build_unified -I/home/socadmin/csa_work/libjpeg-turbo-2.0.1 -g -o CMakeFiles/md5cmp.dir/md5hl.c.o -c /home/socadmin/csa_work/libjpeg-turbo-2.0.1/md5/md5hl.c",
+  "file": "/home/socadmin/csa_work/libjpeg-turbo-2.0.1/md5/md5hl.c",
+  "output": "md5/CMakeFiles/md5cmp.dir/md5hl.c.o"
+}
+]

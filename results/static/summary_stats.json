@@ -1,0 +1,845 @@
+{
+  "unified_profile": "csa_unified",
+  "profiles": {
+    "csa_unified": {
+      "plist_count": 143,
+      "raw_count": 794,
+      "scan_build_reported_bugs": 459,
+      "timing": {
+        "elapsed_str": "1:44.91",
+        "elapsed_sec": 104.91,
+        "max_rss_kb": 215036,
+        "max_rss_mb": 210.0
+      },
+      "unique_count": 547,
+      "by_tier": {
+        "Tier1-djpeg": 92,
+        "Tier2-core-decoder": 63,
+        "Tier3-other": 392
+      },
+      "by_checker": {
+        "security.insecureAPI.DeprecatedOrUnsafeBufferHandling": 444,
+        "alpha.security.ArrayBoundV2": 33,
+        "core.NullDereference": 26,
+        "deadcode.DeadStores": 16,
+        "alpha.security.MallocOverflow": 9,
+        "core.NonNullParamChecker": 5,
+        "core.DivideZero": 3,
+        "security.insecureAPI.strcpy": 3,
+        "core.BitwiseShift": 2,
+        "core.UndefinedBinaryOperatorResult": 2,
+        "core.uninitialized.Branch": 1,
+        "unix.StdCLibraryFunctions": 1,
+        "unix.Malloc": 1,
+        "core.uninitialized.Assign": 1
+      },
+      "by_category": {
+        "Security": 447,
+        "Logic error": 63,
+        "Unused code": 16,
+        "Unix API": 9,
+        "API": 5,
+        "Tainted data used": 4,
+        "Suspicious operation": 2,
+        "Memory error": 1
+      },
+      "top_files": [
+        [
+          "turbojpeg.c",
+          125
+        ],
+        [
+          "djpeg.c",
+          64
+        ],
+        [
+          "cjpeg.c",
+          45
+        ],
+        [
+          "jpegtran.c",
+          44
+        ],
+        [
+          "wrjpgcom.c",
+          37
+        ],
+        [
+          "tjbench.c",
+          35
+        ],
+        [
+          "rdswitch.c",
+          18
+        ],
+        [
+          "rdjpgcom.c",
+          17
+        ],
+        [
+          "jchuff.c",
+          16
+        ],
+        [
+          "jcarith.c",
+          14
+        ],
+        [
+          "tjunittest.c",
+          10
+        ],
+        [
+          "md5/md5.c",
+          9
+        ]
+      ],
+      "by_triage": {
+        "FP": 527,
+        "TP-Quality": 18,
+        "TP-Security": 2
+      },
+      "per_checker_precision": [
+        {
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "group": "Added (Extended)",
+          "unique_warnings": 444,
+          "tp_security": 0,
+          "tp_quality": 2,
+          "fp": 442,
+          "security_precision_pct": 0.0,
+          "overall_tp_pct": 0.45,
+          "fp_rate_pct": 99.55
+        },
+        {
+          "checker": "alpha.security.ArrayBoundV2",
+          "group": "Added (Extended)",
+          "unique_warnings": 33,
+          "tp_security": 0,
+          "tp_quality": 0,
+          "fp": 33,
+          "security_precision_pct": 0.0,
+          "overall_tp_pct": 0.0,
+          "fp_rate_pct": 100.0
+        },
+        {
+          "checker": "core.NullDereference",
+          "group": "Default Baseline",
+          "unique_warnings": 26,
+          "tp_security": 0,
+          "tp_quality": 0,
+          "fp": 26,
+          "security_precision_pct": 0.0,
+          "overall_tp_pct": 0.0,
+          "fp_rate_pct": 100.0
+        },
+        {
+          "checker": "deadcode.DeadStores",
+          "group": "Default Baseline",
+          "unique_warnings": 16,
+          "tp_security": 0,
+          "tp_quality": 16,
+          "fp": 0,
+          "security_precision_pct": 0.0,
+          "overall_tp_pct": 100.0,
+          "fp_rate_pct": 0.0
+        },
+        {
+          "checker": "alpha.security.MallocOverflow",
+          "group": "Added (Extended)",
+          "unique_warnings": 9,
+          "tp_security": 0,
+          "tp_quality": 0,
+          "fp": 9,
+          "security_precision_pct": 0.0,
+          "overall_tp_pct": 0.0,
+          "fp_rate_pct": 100.0
+        },
+        {
+          "checker": "core.NonNullParamChecker",
+          "group": "Default Baseline",
+          "unique_warnings": 5,
+          "tp_security": 0,
+          "tp_quality": 0,
+          "fp": 5,
+          "security_precision_pct": 0.0,
+          "overall_tp_pct": 0.0,
+          "fp_rate_pct": 100.0
+        },
+        {
+          "checker": "core.DivideZero",
+          "group": "Default Baseline",
+          "unique_warnings": 3,
+          "tp_security": 0,
+          "tp_quality": 0,
+          "fp": 3,
+          "security_precision_pct": 0.0,
+          "overall_tp_pct": 0.0,
+          "fp_rate_pct": 100.0
+        },
+        {
+          "checker": "security.insecureAPI.strcpy",
+          "group": "Added (Extended)",
+          "unique_warnings": 3,
+          "tp_security": 0,
+          "tp_quality": 0,
+          "fp": 3,
+          "security_precision_pct": 0.0,
+          "overall_tp_pct": 0.0,
+          "fp_rate_pct": 100.0
+        },
+        {
+          "checker": "core.BitwiseShift",
+          "group": "Default Baseline",
+          "unique_warnings": 2,
+          "tp_security": 0,
+          "tp_quality": 0,
+          "fp": 2,
+          "security_precision_pct": 0.0,
+          "overall_tp_pct": 0.0,
+          "fp_rate_pct": 100.0
+        },
+        {
+          "checker": "core.UndefinedBinaryOperatorResult",
+          "group": "Default Baseline",
+          "unique_warnings": 2,
+          "tp_security": 0,
+          "tp_quality": 0,
+          "fp": 2,
+          "security_precision_pct": 0.0,
+          "overall_tp_pct": 0.0,
+          "fp_rate_pct": 100.0
+        },
+        {
+          "checker": "core.uninitialized.Assign",
+          "group": "Default Baseline",
+          "unique_warnings": 1,
+          "tp_security": 1,
+          "tp_quality": 0,
+          "fp": 0,
+          "security_precision_pct": 100.0,
+          "overall_tp_pct": 100.0,
+          "fp_rate_pct": 0.0
+        },
+        {
+          "checker": "core.uninitialized.Branch",
+          "group": "Default Baseline",
+          "unique_warnings": 1,
+          "tp_security": 0,
+          "tp_quality": 0,
+          "fp": 1,
+          "security_precision_pct": 0.0,
+          "overall_tp_pct": 0.0,
+          "fp_rate_pct": 100.0
+        },
+        {
+          "checker": "unix.Malloc",
+          "group": "Default Baseline",
+          "unique_warnings": 1,
+          "tp_security": 1,
+          "tp_quality": 0,
+          "fp": 0,
+          "security_precision_pct": 100.0,
+          "overall_tp_pct": 100.0,
+          "fp_rate_pct": 0.0
+        },
+        {
+          "checker": "unix.StdCLibraryFunctions",
+          "group": "Default Baseline",
+          "unique_warnings": 1,
+          "tp_security": 0,
+          "tp_quality": 0,
+          "fp": 1,
+          "security_precision_pct": 0.0,
+          "overall_tp_pct": 0.0,
+          "fp_rate_pct": 100.0
+        }
+      ],
+      "cve_related_findings": [
+        {
+          "warning_id": "CSA-0001",
+          "file": "djpeg.c",
+          "line": 109,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0002",
+          "file": "djpeg.c",
+          "line": 113,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0003",
+          "file": "djpeg.c",
+          "line": 116,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0004",
+          "file": "djpeg.c",
+          "line": 117,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0005",
+          "file": "djpeg.c",
+          "line": 118,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0006",
+          "file": "djpeg.c",
+          "line": 119,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0007",
+          "file": "djpeg.c",
+          "line": 120,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0008",
+          "file": "djpeg.c",
+          "line": 121,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0009",
+          "file": "djpeg.c",
+          "line": 123,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0010",
+          "file": "djpeg.c",
+          "line": 126,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0011",
+          "file": "djpeg.c",
+          "line": 130,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0012",
+          "file": "djpeg.c",
+          "line": 134,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0013",
+          "file": "djpeg.c",
+          "line": 138,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0014",
+          "file": "djpeg.c",
+          "line": 146,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0015",
+          "file": "djpeg.c",
+          "line": 149,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0016",
+          "file": "djpeg.c",
+          "line": 151,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0017",
+          "file": "djpeg.c",
+          "line": 155,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0018",
+          "file": "djpeg.c",
+          "line": 159,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0019",
+          "file": "djpeg.c",
+          "line": 162,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0020",
+          "file": "djpeg.c",
+          "line": 163,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0021",
+          "file": "djpeg.c",
+          "line": 164,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0022",
+          "file": "djpeg.c",
+          "line": 165,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0023",
+          "file": "djpeg.c",
+          "line": 167,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0024",
+          "file": "djpeg.c",
+          "line": 169,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0025",
+          "file": "djpeg.c",
+          "line": 171,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0026",
+          "file": "djpeg.c",
+          "line": 173,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0027",
+          "file": "djpeg.c",
+          "line": 174,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0028",
+          "file": "djpeg.c",
+          "line": 176,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0029",
+          "file": "djpeg.c",
+          "line": 179,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0030",
+          "file": "djpeg.c",
+          "line": 180,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0031",
+          "file": "djpeg.c",
+          "line": 181,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0032",
+          "file": "djpeg.c",
+          "line": 182,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0033",
+          "file": "djpeg.c",
+          "line": 183,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0034",
+          "file": "djpeg.c",
+          "line": 237,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'sscanf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'sscanf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0035",
+          "file": "djpeg.c",
+          "line": 274,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0036",
+          "file": "djpeg.c",
+          "line": 276,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0037",
+          "file": "djpeg.c",
+          "line": 277,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0038",
+          "file": "djpeg.c",
+          "line": 284,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0039",
+          "file": "djpeg.c",
+          "line": 330,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0040",
+          "file": "djpeg.c",
+          "line": 348,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'sscanf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'sscanf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0041",
+          "file": "djpeg.c",
+          "line": 394,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'sscanf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'sscanf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0042",
+          "file": "djpeg.c",
+          "line": 401,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'sscanf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'sscanf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0043",
+          "file": "djpeg.c",
+          "line": 410,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'sscanf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'sscanf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0044",
+          "file": "djpeg.c",
+          "line": 465,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0045",
+          "file": "djpeg.c",
+          "line": 467,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0046",
+          "file": "djpeg.c",
+          "line": 480,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0047",
+          "file": "djpeg.c",
+          "line": 483,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0048",
+          "file": "djpeg.c",
+          "line": 485,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0049",
+          "file": "djpeg.c",
+          "line": 489,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0050",
+          "file": "djpeg.c",
+          "line": 496,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0051",
+          "file": "djpeg.c",
+          "line": 577,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0052",
+          "file": "djpeg.c",
+          "line": 585,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0053",
+          "file": "djpeg.c",
+          "line": 596,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0054",
+          "file": "djpeg.c",
+          "line": 615,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0055",
+          "file": "djpeg.c",
+          "line": 621,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0056",
+          "file": "djpeg.c",
+          "line": 624,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0057",
+          "file": "djpeg.c",
+          "line": 628,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0058",
+          "file": "djpeg.c",
+          "line": 638,
+          "checker": "deadcode.DeadStores",
+          "description": "Value stored to 'file_index' is never read",
+          "triage_label": "TP-Quality"
+        },
+        {
+          "warning_id": "CSA-0059",
+          "file": "djpeg.c",
+          "line": 676,
+          "checker": "core.NullDereference",
+          "description": "Access to field 'output_file' results in a dereference of a null pointer (loaded from variable 'dest_mgr')",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0060",
+          "file": "djpeg.c",
+          "line": 690,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0061",
+          "file": "djpeg.c",
+          "line": 725,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0062",
+          "file": "djpeg.c",
+          "line": 779,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0063",
+          "file": "djpeg.c",
+          "line": 784,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0064",
+          "file": "djpeg.c",
+          "line": 793,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'fprintf' is insecure as it does not provide bounding of the memory buffer or security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'fprintf_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0083",
+          "file": "wrbmp.c",
+          "line": 124,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0084",
+          "file": "wrbmp.c",
+          "line": 196,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0085",
+          "file": "wrbmp.c",
+          "line": 261,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0086",
+          "file": "wrbmp.c",
+          "line": 262,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0087",
+          "file": "wrbmp.c",
+          "line": 332,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0088",
+          "file": "wrbmp.c",
+          "line": 333,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0134",
+          "file": "jdmaster.c",
+          "line": 432,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0135",
+          "file": "jdmaster.c",
+          "line": 441,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'memset' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memset_s' in case of C11",
+          "triage_label": "FP"
+        },
+        {
+          "warning_id": "CSA-0136",
+          "file": "jdmaster.c",
+          "line": 443,
+          "checker": "security.insecureAPI.DeprecatedOrUnsafeBufferHandling",
+          "description": "Call to function 'memcpy' is insecure as it does not provide security checks introduced in the C11 standard. Replace with analogous functions that support length arguments or provides boundary checks such as 'memcpy_s' in case of C11",
+          "triage_label": "FP"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple Computer//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+ <key>clang_version</key>
+<string>Ubuntu clang version 18.1.3 (1ubuntu1)</string>
+ <key>diagnostics</key>
+ <array>
+  <dict>
+   <key>path</key>
+   <array>
+    <dict>
+     <key>kind</key><string>event</string>
+     <key>location</key>
+     <dict>
+      <key>line</key><integer>491</integer>
+      <key>col</key><integer>11</integer>
+      <key>file</key><integer>0</integer>
+     </dict>
+     <key>ranges</key>
+     <array>
+       <array>
+        <dict>
+         <key>line</key><integer>491</integer>
+         <key>col</key><integer>17</integer>
+         <key>file</key><integer>0</integer>
+        </dict>
+        <dict>
+         <key>line</key><integer>491</integer>
+         <key>col</key><integer>25</integer>
+         <key>file</key><integer>0</integer>
+        </dict>
+       </array>
+     </array>
+     <key>depth</key><integer>0</integer>
+     <key>extended_message</key>
+     <string>Although the value stored to &apos;v&apos; is used in the enclosing expression, the value is never actually read from &apos;v&apos;</string>
+     <key>message</key>
+     <string>Although the value stored to &apos;v&apos; is used in the enclosing expression, the value is never actually read from &apos;v&apos;</string>
+    </dict>
+   </array>
+   <key>description</key><string>Although the value stored to &apos;v&apos; is used in the enclosing expression, the value is never actually read from &apos;v&apos;</string>
+   <key>category</key><string>Unused code</string>
+   <key>type</key><string>Dead nested assignment</string>
+   <key>check_name</key><string>deadcode.DeadStores</string>
+   <!-- This hash is experimental and going to change! -->
+   <key>issue_hash_content_of_line_in_context</key><string>2548456723fe8000e4aaad8e486e7866</string>
+  <key>issue_context_kind</key><string>function</string>
+  <key>issue_context</key><string>encode_mcu_AC_first</string>
+  <key>issue_hash_function_offset</key><string>31</string>
+  <key>location</key>
+  <dict>
+   <key>line</key><integer>491</integer>
+   <key>col</key><integer>11</integer>
+   <key>file</key><integer>0</integer>
+  </dict>
+  <key>HTMLDiagnostics_files</key>
+  <array>
+   <string>report-254845.html</string>
+  </array>
+  <key>ExecutedLines</key>
+  <dict>
+   <key>0</key>
+   <array>
+    <integer>491</integer>
+   </array>
+  </dict>
+  </dict>
+  <dict>
+   <key>path</key>
+   <array>
+    <dict>
+     <key>kind</key><string>event</string>
+     <key>location</key>
+     <dict>
+      <key>line</key><integer>494</integer>
+      <key>col</key><integer>11</integer>
+      <key>file</key><integer>0</integer>
+     </dict>
+     <key>ranges</key>
+     <array>
+       <array>
+        <dict>
+         <key>line</key><integer>494</integer>
+         <key>col</key><integer>17</integer>
+         <key>file</key><integer>0</integer>
+        </dict>
+        <dict>
+         <key>line</key><integer>494</integer>
+         <key>col</key><integer>25</integer>
+         <key>file</key><integer>0</integer>
+        </dict>
+       </array>
+     </array>
+     <key>depth</key><integer>0</integer>
+     <key>extended_message</key>
+     <string>Although the value stored to &apos;v&apos; is used in the enclosing expression, the value is never actually read from &apos;v&apos;</string>
+     <key>message</key>
+     <string>Although the value stored to &apos;v&apos; is used in the enclosing expression, the value is never actually read from &apos;v&apos;</string>
+    </dict>
+   </array>
+   <key>description</key><string>Although the value stored to &apos;v&apos; is used in the enclosing expression, the value is never actually read from &apos;v&apos;</string>
+   <key>category</key><string>Unused code</string>
+   <key>type</key><string>Dead nested assignment</string>
+   <key>check_name</key><string>deadcode.DeadStores</string>
+   <!-- This hash is experimental and going to change! -->
+   <key>issue_hash_content_of_line_in_context</key><string>2548456723fe8000e4aaad8e486e7866</string>
+  <key>issue_context_kind</key><string>function</string>
+  <key>issue_context</key><string>encode_mcu_AC_first</string>
+  <key>issue_hash_function_offset</key><string>34</string>
+  <key>location</key>
+  <dict>
+   <key>line</key><integer>494</integer>
+   <key>col</key><integer>11</integer>
+   <key>file</key><integer>0</integer>
+  </dict>
+  <key>ExecutedLines</key>
+  <dict>
+   <key>0</key>
+   <array>
+    <integer>494</integer>
+   </array>
+  </dict>
+  </dict>
+  <dict>
+   <key>path</key>
+   <array>
+    <dict>
+     <key>kind</key><string>event</string>
+     <key>location</key>
+     <dict>
+      <key>line</key><integer>625</integer>
+      <key>col</key><integer>11</integer>
+      <key>file</key><integer>0</integer>
+     </dict>
+     <key>ranges</key>
+     <array>
+       <array>
+        <dict>
+         <key>line</key><integer>625</integer>
+         <key>col</key><integer>17</integer>
+         <key>file</key><integer>0</integer>
+        </dict>
+        <dict>
+         <key>line</key><integer>625</integer>
+         <key>col</key><integer>25</integer>
+         <key>file</key><integer>0</integer>
+        </dict>
+       </array>
+     </array>
+     <key>depth</key><integer>0</integer>
+     <key>extended_message</key>
+     <string>Although the value stored to &apos;v&apos; is used in the enclosing expression, the value is never actually read from &apos;v&apos;</string>
+     <key>message</key>
+     <string>Although the value stored to &apos;v&apos; is used in the enclosing expression, the value is never actually read from &apos;v&apos;</string>
+    </dict>
+   </array>
+   <key>description</key><string>Although the value stored to &apos;v&apos; is used in the enclosing expression, the value is never actually read from &apos;v&apos;</string>
+   <key>category</key><string>Unused code</string>
+   <key>type</key><string>Dead nested assignment</string>
+   <key>check_name</key><string>deadcode.DeadStores</string>
+   <!-- This hash is experimental and going to change! -->
+   <key>issue_hash_content_of_line_in_context</key><string>1f3490965ee90be9230ebd9662c7ceb9</string>
+  <key>issue_context_kind</key><string>function</string>
+  <key>issue_context</key><string>encode_mcu_AC_refine</string>
+  <key>issue_hash_function_offset</key><string>31</string>
+  <key>location</key>
+  <dict>
+   <key>line</key><integer>625</integer>
+   <key>col</key><integer>11</integer>
+   <key>file</key><integer>0</integer>
+  </dict>
+  <key>HTMLDiagnostics_files</key>
+  <array>
+   <string>report-1f3490.html</string>
+  </array>
+  <key>ExecutedLines</key>
+  <dict>
+   <key>0</key>
+   <array>
+    <integer>625</integer>
+   </array>
+  </dict>
+  </dict>
+  <dict>
+   <key>path</key>
+   <array>
+    <dict>
+     <key>kind</key><string>event</string>
+     <key>location</key>
+     <dict>
+      <key>line</key><integer>628</integer>
+      <key>col</key><integer>11</integer>
+      <key>file</key><integer>0</integer>
+     </dict>
+     <key>ranges</key>
+     <array>
+       <array>
+        <dict>
+         <key>line</key><integer>628</integer>
+         <key>col</key><integer>17</integer>
+         <key>file</key><integer>0</integer>
+        </dict>
+        <dict>
+         <key>line</key><integer>628</integer>
+         <key>col</key><integer>25</integer>
+         <key>file</key><integer>0</integer>
+        </dict>
+       </array>
+     </array>
+     <key>depth</key><integer>0</integer>
+     <key>extended_message</key>
+     <string>Although the value stored to &apos;v&apos; is used in the enclosing expression, the value is never actually read from &apos;v&apos;</string>
+     <key>message</key>
+     <string>Although the value stored to &apos;v&apos; is used in the enclosing expression, the value is never actually read from &apos;v&apos;</string>
+    </dict>
+   </array>
+   <key>description</key><string>Although the value stored to &apos;v&apos; is used in the enclosing expression, the value is never actually read from &apos;v&apos;</string>
+   <key>category</key><string>Unused code</string>
+   <key>type</key><string>Dead nested assignment</string>
+   <key>check_name</key><string>deadcode.DeadStores</string>
+   <!-- This hash is experimental and going to change! -->
+   <key>issue_hash_content_of_line_in_context</key><string>1f3490965ee90be9230ebd9662c7ceb9</string>
+  <key>issue_context_kind</key><string>function</string>
+  <key>issue_context</key><string>encode_mcu_AC_refine</string>
+  <key>issue_hash_function_offset</key><string>34</string>
+  <key>location</key>
+  <dict>
+   <key>line</key><integer>628</integer>
+   <key>col</key><integer>11</integer>
+   <key>file</key><integer>0</integer>
+  </dict>
+  <key>ExecutedLines</key>
+  <dict>
+   <key>0</key>
+   <array>
+    <integer>628</integer>
+   </array>
+  </dict>
+  </dict>
+  <dict>
+   <key>path</key>
+   <array>
+    <dict>
+     <key>kind</key><string>event</string>
+     <key>location</key>
+     <dict>
+      <key>line</key><integer>634</integer>
+      <key>col</key><integer>11</integer>
+      <key>file</key><integer>0</integer>
+     </dict>
+     <key>ranges</key>
+     <array>
+       <array>
+        <dict>
+         <key>line</key><integer>634</integer>
+         <key>col</key><integer>17</integer>
+         <key>file</key><integer>0</integer>
+        </dict>
+        <dict>
+         <key>line</key><integer>634</integer>
+         <key>col</key><integer>25</integer>
+         <key>file</key><integer>0</integer>
+        </dict>
+       </array>
+     </array>
+     <key>depth</key><integer>0</integer>
+     <key>extended_message</key>
+     <string>Although the value stored to &apos;v&apos; is used in the enclosing expression, the value is never actually read from &apos;v&apos;</string>
+     <key>message</key>
+     <string>Although the value stored to &apos;v&apos; is used in the enclosing expression, the value is never actually read from &apos;v&apos;</string>
+    </dict>
+   </array>
+   <key>description</key><string>Although the value stored to &apos;v&apos; is used in the enclosing expression, the value is never actually read from &apos;v&apos;</string>
+   <key>category</key><string>Unused code</string>
+   <key>type</key><string>Dead nested assignment</string>
+   <key>check_name</key><string>deadcode.DeadStores</string>
+   <!-- This hash is experimental and going to change! -->
+   <key>issue_hash_content_of_line_in_context</key><string>1d67d255c753109812403878488e6f69</string>
+  <key>issue_context_kind</key><string>function</string>
+  <key>issue_context</key><string>encode_mcu_AC_refine</string>
+  <key>issue_hash_function_offset</key><string>40</string>
+  <key>location</key>
+  <dict>
+   <key>line</key><integer>634</integer>
+   <key>col</key><integer>11</integer>
+   <key>file</key><integer>0</integer>
+  </dict>
+  <key>HTMLDiagnostics_files</key>
+  <array>
+   <string>report-1d67d2.html</string>
+  </array>
+  <key>ExecutedLines</key>
+  <dict>
+   <key>0</key>
+   <array>
+    <integer>634</integer>
+   </array>
+  </dict>
+  </dict>
+  <dict>
+   <key>path</key>
+   <array>
+    <dict>
+     <key>kind</key><string>event</string>
+     <key>location</key>
+     <dict>
+      <key>line</key><integer>637</integer>
+      <key>col</key><integer>11</integer>
+      <key>file</key><integer>0</integer>
+     </dict>
+     <key>ranges</key>
+     <array>
+       <array>
+        <dict>
+         <key>line</key><integer>637</integer>
+         <key>col</key><integer>17</integer>
+         <key>file</key><integer>0</integer>
+        </dict>
+        <dict>
+         <key>line</key><integer>637</integer>
+         <key>col</key><integer>25</integer>
+         <key>file</key><integer>0</integer>
+        </dict>
+       </array>
+     </array>
+     <key>depth</key><integer>0</integer>
+     <key>extended_message</key>
+     <string>Although the value stored to &apos;v&apos; is used in the enclosing expression, the value is never actually read from &apos;v&apos;</string>
+     <key>message</key>
+     <string>Although the value stored to &apos;v&apos; is used in the enclosing expression, the value is never actually read from &apos;v&apos;</string>
+    </dict>
+   </array>
+   <key>description</key><string>Although the value stored to &apos;v&apos; is used in the enclosing expression, the value is never actually read from &apos;v&apos;</string>
+   <key>category</key><string>Unused code</string>
+   <key>type</key><string>Dead nested assignment</string>
+   <key>check_name</key><string>deadcode.DeadStores</string>
+   <!-- This hash is experimental and going to change! -->
+   <key>issue_hash_content_of_line_in_context</key><string>1d67d255c753109812403878488e6f69</string>
+  <key>issue_context_kind</key><string>function</string>
+  <key>issue_context</key><string>encode_mcu_AC_refine</string>
+  <key>issue_hash_function_offset</key><string>43</string>
+  <key>location</key>
+  <dict>
+   <key>line</key><integer>637</integer>
+   <key>col</key><integer>11</integer>
+   <key>file</key><integer>0</integer>
+  </dict>
+  <key>ExecutedLines</key>
+  <dict>
+   <key>0</key>
+   <array>
+    <integer>637</integer>
+   </array>
+  </dict>
+  </dict>
+ </array>
+ <key>files</key>
+ <array>
+  <string>/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c</string>
+ </array>
+</dict>
+</plist>

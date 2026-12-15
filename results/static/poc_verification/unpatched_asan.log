@@ -1,0 +1,4 @@
+=== [unpatched] ASan/LSan Run ===
+[TEST CSA-0405] rc=-1 sentinel=0xdeadbeef out_size=0x0 modified=YES (UNINIT OVERWRITE)
+[TEST CSA-0404] rc=-1 tjError="tjCompress2(): Invalid argument" (LSan checks 0 bytes leaked)
+[TEST CSA-0404b] rc=-1 tjError="tjCompress2(): Invalid argument"

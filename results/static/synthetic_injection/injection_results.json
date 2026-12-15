@@ -1,0 +1,81 @@
+{
+  "cases": [
+    {
+      "case": "Case A (Intra-function OOB)",
+      "scope": "Single function (direct index)",
+      "location": "wrbmp.c:wrbmp_syn_case_a()",
+      "detected": true,
+      "status": "DETECTED",
+      "miss_reason": "",
+      "findings": [
+        {
+          "file": "wrbmp.c",
+          "line": 567,
+          "col": 3,
+          "function": "wrbmp_syn_case_a",
+          "checker": "alpha.security.ArrayBoundV2",
+          "description": "Out of bound access to memory after the end of 'small_buf'",
+          "path_steps": 2
+        }
+      ]
+    },
+    {
+      "case": "Case B1 (Intra-TU direct call OOB)",
+      "scope": "Cross-function direct call (same TU)",
+      "location": "wrbmp.c:wrbmp_syn_case_b1() -> wrbmp_syn_b1_callee()",
+      "detected": true,
+      "status": "DETECTED",
+      "miss_reason": "",
+      "findings": [
+        {
+          "file": "wrbmp.c",
+          "line": 572,
+          "col": 3,
+          "function": "wrbmp_syn_b1_callee",
+          "checker": "alpha.security.ArrayBoundV2",
+          "description": "Out of bound access to memory after the end of 'small_buf'",
+          "path_steps": 5
+        }
+      ]
+    },
+    {
+      "case": "Case B2 (Intra-TU indirect callback OOB)",
+      "scope": "Intra-TU via volatile function pointer",
+      "location": "wrbmp.c:wrbmp_syn_case_b2() -> (*cb)() -> wrbmp_syn_b2_callee()",
+      "detected": true,
+      "status": "DETECTED",
+      "miss_reason": "",
+      "findings": [
+        {
+          "file": "wrbmp.c",
+          "line": 583,
+          "col": 3,
+          "function": "wrbmp_syn_b2_callee",
+          "checker": "alpha.security.ArrayBoundV2",
+          "description": "Out of bound access to memory after the end of 'small_buf'",
+          "path_steps": 5
+        }
+      ]
+    },
+    {
+      "case": "Case C1 (Cross-TU direct call OOB)",
+      "scope": "Cross-TU direct call (djpeg.c -> wrbmp.c)",
+      "location": "djpeg.c:djpeg_syn_case_c1_caller() -> wrbmp.c:wrbmp_syn_c1_callee()",
+      "detected": false,
+      "status": "MISSED",
+      "miss_reason": "No diagnostic emitted (default per-TU scan-build boundary)",
+      "findings": []
+    },
+    {
+      "case": "Case C2 (Cross-TU indirect callback OOB)",
+      "scope": "Cross-TU via volatile function pointer",
+      "location": "djpeg.c:djpeg_syn_case_c2_caller() -> (*cb)() -> wrbmp.c:wrbmp_syn_c2_callee()",
+      "detected": false,
+      "status": "MISSED",
+      "miss_reason": "No diagnostic emitted (cross-TU + opaque callback boundary)",
+      "findings": []
+    }
+  ],
+  "detected_count": 3,
+  "total_cases": 5
+}

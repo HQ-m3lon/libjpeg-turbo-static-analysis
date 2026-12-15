@@ -1,0 +1,1189 @@
+=== ABLATION 2: ablation_noc11_noreturn ===
+Start: 2026-12-06T16:01:14+00:00
+scan-build: Using '/usr/lib/llvm-18/bin/clang' for static analysis
+CMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.5 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value or use a ...<max> suffix to tell
+  CMake that the project does not need compatibility with older versions.
+
+
+-- The C compiler identification is Clang 18.1.3
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/share/clang/scan-build-18/libexec/ccc-analyzer - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- CMAKE_BUILD_TYPE = Debug
+-- VERSION = 2.0.1, BUILD = 20261206
+-- 64-bit build (x86_64)
+-- CMAKE_INSTALL_PREFIX = /opt/libjpeg-turbo
+-- CMAKE_INSTALL_BINDIR = bin (/opt/libjpeg-turbo/bin)
+-- CMAKE_INSTALL_DATAROOTDIR =  (/opt/libjpeg-turbo)
+-- CMAKE_INSTALL_DOCDIR = doc (/opt/libjpeg-turbo/doc)
+-- CMAKE_INSTALL_INCLUDEDIR = include (/opt/libjpeg-turbo/include)
+-- CMAKE_INSTALL_LIBDIR = lib64 (/opt/libjpeg-turbo/lib64)
+-- CMAKE_INSTALL_MANDIR = man (/opt/libjpeg-turbo/man)
+-- Shared libraries enabled (ENABLE_SHARED = 1)
+-- Static libraries disabled (ENABLE_STATIC = 0)
+-- 12-bit JPEG support disabled (WITH_12BIT = 0)
+-- Arithmetic decoding support enabled (WITH_ARITH_DEC = 1)
+-- Arithmetic encoding support enabled (WITH_ARITH_ENC = 1)
+-- TurboJPEG API library enabled (WITH_TURBOJPEG = 1)
+-- TurboJPEG Java wrapper disabled (WITH_JAVA = 0)
+-- In-memory source/destination managers enabled (WITH_MEM_SRCDST = 1)
+-- Emulating libjpeg API/ABI v6.2 (WITH_JPEG7 = 0, WITH_JPEG8 = 0)
+-- libjpeg API shared library version = 62.3.0
+-- Compiler flags =  -g
+-- Linker flags =  
+-- Looking for sys/types.h
+-- Looking for sys/types.h - found
+-- Looking for stdint.h
+-- Looking for stdint.h - found
+-- Looking for stddef.h
+-- Looking for stddef.h - found
+-- Check size of size_t
+-- Check size of size_t - done
+-- Check size of unsigned long
+-- Check size of unsigned long - done
+-- Performing Test HAVE_BUILTIN_CTZL
+-- Performing Test HAVE_BUILTIN_CTZL - Success
+-- Looking for include file locale.h
+-- Looking for include file locale.h - found
+-- Looking for include file stdlib.h
+-- Looking for include file stdlib.h - found
+-- Looking for include file sys/types.h
+-- Looking for include file sys/types.h - found
+-- Looking for memset
+-- Looking for memset - found
+-- Looking for memcpy
+-- Looking for memcpy - found
+-- Check size of unsigned char
+-- Check size of unsigned char - done
+-- Check size of unsigned short
+-- Check size of unsigned short - done
+-- Performing Test INCOMPLETE_TYPES
+-- Performing Test INCOMPLETE_TYPES - Success
+-- Compiler supports pointers to undefined structures.
+-- Performing Test RIGHT_SHIFT_IS_UNSIGNED
+-- Performing Test RIGHT_SHIFT_IS_UNSIGNED - Failed
+-- Performing Test __CHAR_UNSIGNED__
+-- Performing Test __CHAR_UNSIGNED__ - Failed
+-- Performing Test INLINE_WORKS
+-- Performing Test INLINE_WORKS - Success
+-- INLINE = __inline__ __attribute__((always_inline)) (FORCE_INLINE = 1)
+-- Performing Test HAVE_VERSION_SCRIPT
+-- Performing Test HAVE_VERSION_SCRIPT - Success
+-- Linker supports GNU-style version scripts
+-- CMAKE_EXECUTABLE_SUFFIX = 
+-- SIMD extensions: None (WITH_SIMD = 0)
+-- FLOATTEST = 32bit
+-- RPM architecture = x86_64, DEB architecture = amd64
+-- Configuring done (5.8s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/socadmin/csa_work/build_ablation_noreturn
+scan-build: Analysis run complete.
+scan-build: Removing directory '/tmp/scan-build-2026-12-06-160114-12867-1' because it contains no reports.
+scan-build: No bugs found.
+scan-build: Using '/usr/lib/llvm-18/bin/clang' for static analysis
+[  1%] Building C object CMakeFiles/wrjpgcom.dir/wrjpgcom.c.o
+[  2%] Building C object CMakeFiles/simd.dir/jsimd_none.c.o
+[  3%] Building C object CMakeFiles/rdjpgcom.dir/rdjpgcom.c.o
+[  3%] Building C object md5/CMakeFiles/md5cmp.dir/md5cmp.c.o
+[  4%] Building C object md5/CMakeFiles/md5cmp.dir/md5.c.o
+[  4%] Built target simd
+[  4%] Building C object CMakeFiles/turbojpeg.dir/jcapimin.c.o
+[  5%] Building C object CMakeFiles/turbojpeg.dir/jcapistd.c.o
+[  5%] Building C object CMakeFiles/turbojpeg.dir/jccoefct.c.o
+[  5%] Building C object md5/CMakeFiles/md5cmp.dir/md5hl.c.o
+[  6%] Linking C executable md5cmp
+/home/socadmin/csa_work/src_ablation_noreturn/rdjpgcom.c:254:16: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+  254 |     } else if (isprint(ch)) {
+      |                ^~~~~~~~~~~
+/usr/include/ctype.h:195:21: note: expanded from macro 'isprint'
+  195 | # define isprint(c)     __isctype((c), _ISprint)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/rdjpgcom.c:254:16: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+  254 |     } else if (isprint(ch)) {
+      |                ^~~~~~~~~~~
+/usr/include/ctype.h:195:21: note: expanded from macro 'isprint'
+  195 | # define isprint(c)     __isctype((c), _ISprint)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/rdjpgcom.c:254:16: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+  254 |     } else if (isprint(ch)) {
+      |                ^~~~~~~~~~~
+/usr/include/ctype.h:195:21: note: expanded from macro 'isprint'
+  195 | # define isprint(c)     __isctype((c), _ISprint)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+3 warnings generated.
+[  6%] Linking C executable rdjpgcom
+[  6%] Built target md5cmp
+[  6%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jcapimin.c.o
+[  6%] Built target rdjpgcom
+[  7%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jcapistd.c.o
+/home/socadmin/csa_work/src_ablation_noreturn/wrjpgcom.c:455:9: warning: Call to function 'strcpy' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcpy'. CWE-119 [security.insecureAPI.strcpy]
+  455 |         strcpy(comment_arg, argv[argn] + 1);
+      |         ^~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/wrjpgcom.c:470:11: warning: Call to function 'strcat' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcat'. CWE-119 [security.insecureAPI.strcpy]
+  470 |           strcat(comment_arg, " ");
+      |           ^~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/wrjpgcom.c:471:11: warning: Call to function 'strcat' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcat'. CWE-119 [security.insecureAPI.strcpy]
+  471 |           strcat(comment_arg, argv[argn]);
+      |           ^~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/wrjpgcom.c:455:9: warning: Call to function 'strcpy' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcpy'. CWE-119 [security.insecureAPI.strcpy]
+  455 |         strcpy(comment_arg, argv[argn] + 1);
+      |         ^~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/wrjpgcom.c:470:11: warning: Call to function 'strcat' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcat'. CWE-119 [security.insecureAPI.strcpy]
+  470 |           strcat(comment_arg, " ");
+      |           ^~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/wrjpgcom.c:471:11: warning: Call to function 'strcat' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcat'. CWE-119 [security.insecureAPI.strcpy]
+  471 |           strcat(comment_arg, argv[argn]);
+      |           ^~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/wrjpgcom.c:455:9: warning: Call to function 'strcpy' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcpy'. CWE-119 [security.insecureAPI.strcpy]
+  455 |         strcpy(comment_arg, argv[argn] + 1);
+      |         ^~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/wrjpgcom.c:470:11: warning: Call to function 'strcat' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcat'. CWE-119 [security.insecureAPI.strcpy]
+  470 |           strcat(comment_arg, " ");
+      |           ^~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/wrjpgcom.c:471:11: warning: Call to function 'strcat' is insecure as it does not provide bounding of the memory buffer. Replace unbounded copy functions with analogous functions that support length arguments such as 'strlcat'. CWE-119 [security.insecureAPI.strcpy]
+  471 |           strcat(comment_arg, argv[argn]);
+      |           ^~~~~~
+9 warnings generated.
+[  8%] Linking C executable wrjpgcom
+[  8%] Built target wrjpgcom
+[  9%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jccoefct.c.o
+[  9%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jccolor.c.o
+[ 10%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jcdctmgr.c.o
+[ 11%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jchuff.c.o
+/home/socadmin/csa_work/src_ablation_noreturn/jcdctmgr.c:106:5: warning: Value stored to 'val' is never read [deadcode.DeadStores]
+  106 |     val <<= 1;
+      |     ^       ~
+/home/socadmin/csa_work/src_ablation_noreturn/jcdctmgr.c:106:5: warning: Value stored to 'val' is never read [deadcode.DeadStores]
+  106 |     val <<= 1;
+      |     ^       ~
+/home/socadmin/csa_work/src_ablation_noreturn/jcdctmgr.c:106:5: warning: Value stored to 'val' is never read [deadcode.DeadStores]
+  106 |     val <<= 1;
+      |     ^       ~
+3 warnings generated.
+[ 11%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jcicc.c.o
+[ 12%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jcinit.c.o
+[ 13%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jcmainct.c.o
+/home/socadmin/csa_work/src_ablation_noreturn/jccoefct.c:184:17: warning: Out of bound access to memory after the end of the field 'MCU_buffer' [alpha.security.ArrayBoundV2]
+  184 |                 coef->MCU_buffer[blkn + bi][0][0] =
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jccoefct.c:185:19: warning: Out of bound access to memory preceding the field 'MCU_buffer' [alpha.security.ArrayBoundV2]
+  185 |                   coef->MCU_buffer[blkn + bi - 1][0][0];
+      |                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jccoefct.c:194:17: warning: Out of bound access to memory preceding the field 'MCU_buffer' [alpha.security.ArrayBoundV2]
+  194 |                 coef->MCU_buffer[blkn - 1][0][0];
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jccoefct.c:374:24: warning: Array access results in an undefined pointer dereference [core.NullDereference]
+  374 |           buffer_ptr = buffer[ci][yindex + yoffset] + start_col;
+      |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jccoefct.c:184:17: warning: Out of bound access to memory after the end of the field 'MCU_buffer' [alpha.security.ArrayBoundV2]
+  184 |                 coef->MCU_buffer[blkn + bi][0][0] =
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jccoefct.c:185:19: warning: Out of bound access to memory preceding the field 'MCU_buffer' [alpha.security.ArrayBoundV2]
+  185 |                   coef->MCU_buffer[blkn + bi - 1][0][0];
+      |                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jccoefct.c:194:17: warning: Out of bound access to memory preceding the field 'MCU_buffer' [alpha.security.ArrayBoundV2]
+  194 |                 coef->MCU_buffer[blkn - 1][0][0];
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jccoefct.c:374:24: warning: Array access results in an undefined pointer dereference [core.NullDereference]
+  374 |           buffer_ptr = buffer[ci][yindex + yoffset] + start_col;
+      |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jccoefct.c:184:17: warning: Out of bound access to memory after the end of the field 'MCU_buffer' [alpha.security.ArrayBoundV2]
+  184 |                 coef->MCU_buffer[blkn + bi][0][0] =
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jccoefct.c:185:19: warning: Out of bound access to memory preceding the field 'MCU_buffer' [alpha.security.ArrayBoundV2]
+  185 |                   coef->MCU_buffer[blkn + bi - 1][0][0];
+      |                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jccoefct.c:194:17: warning: Out of bound access to memory preceding the field 'MCU_buffer' [alpha.security.ArrayBoundV2]
+  194 |                 coef->MCU_buffer[blkn - 1][0][0];
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jccoefct.c:374:24: warning: Array access results in an undefined pointer dereference [core.NullDereference]
+  374 |           buffer_ptr = buffer[ci][yindex + yoffset] + start_col;
+      |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+12 warnings generated.
+[ 14%] Building C object CMakeFiles/turbojpeg.dir/jccolor.c.o
+[ 14%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jcmarker.c.o
+[ 15%] Building C object CMakeFiles/turbojpeg.dir/jcdctmgr.c.o
+/home/socadmin/csa_work/src_ablation_noreturn/jccoefct.c:184:17: warning: Out of bound access to memory after the end of the field 'MCU_buffer' [alpha.security.ArrayBoundV2]
+  184 |                 coef->MCU_buffer[blkn + bi][0][0] =
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jccoefct.c:185:19: warning: Out of bound access to memory preceding the field 'MCU_buffer' [alpha.security.ArrayBoundV2]
+  185 |                   coef->MCU_buffer[blkn + bi - 1][0][0];
+      |                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jccoefct.c:194:17: warning: Out of bound access to memory preceding the field 'MCU_buffer' [alpha.security.ArrayBoundV2]
+  194 |                 coef->MCU_buffer[blkn - 1][0][0];
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jccoefct.c:374:24: warning: Array access results in an undefined pointer dereference [core.NullDereference]
+  374 |           buffer_ptr = buffer[ci][yindex + yoffset] + start_col;
+      |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jccoefct.c:184:17: warning: Out of bound access to memory after the end of the field 'MCU_buffer' [alpha.security.ArrayBoundV2]
+  184 |                 coef->MCU_buffer[blkn + bi][0][0] =
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jccoefct.c:185:19: warning: Out of bound access to memory preceding the field 'MCU_buffer' [alpha.security.ArrayBoundV2]
+  185 |                   coef->MCU_buffer[blkn + bi - 1][0][0];
+      |                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jccoefct.c:194:17: warning: Out of bound access to memory preceding the field 'MCU_buffer' [alpha.security.ArrayBoundV2]
+  194 |                 coef->MCU_buffer[blkn - 1][0][0];
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jccoefct.c:374:24: warning: Array access results in an undefined pointer dereference [core.NullDereference]
+  374 |           buffer_ptr = buffer[ci][yindex + yoffset] + start_col;
+      |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jccoefct.c:184:17: warning: Out of bound access to memory after the end of the field 'MCU_buffer' [alpha.security.ArrayBoundV2]
+  184 |                 coef->MCU_buffer[blkn + bi][0][0] =
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jccoefct.c:185:19: warning: Out of bound access to memory preceding the field 'MCU_buffer' [alpha.security.ArrayBoundV2]
+  185 |                   coef->MCU_buffer[blkn + bi - 1][0][0];
+      |                   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jccoefct.c:194:17: warning: Out of bound access to memory preceding the field 'MCU_buffer' [alpha.security.ArrayBoundV2]
+  194 |                 coef->MCU_buffer[blkn - 1][0][0];
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jccoefct.c:374:24: warning: Array access results in an undefined pointer dereference [core.NullDereference]
+  374 |           buffer_ptr = buffer[ci][yindex + yoffset] + start_col;
+      |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+12 warnings generated.
+[ 16%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jcmaster.c.o
+/home/socadmin/csa_work/src_ablation_noreturn/jcdctmgr.c:106:5: warning: Value stored to 'val' is never read [deadcode.DeadStores]
+  106 |     val <<= 1;
+      |     ^       ~
+/home/socadmin/csa_work/src_ablation_noreturn/jcdctmgr.c:106:5: warning: Value stored to 'val' is never read [deadcode.DeadStores]
+  106 |     val <<= 1;
+      |     ^       ~
+/home/socadmin/csa_work/src_ablation_noreturn/jcdctmgr.c:106:5: warning: Value stored to 'val' is never read [deadcode.DeadStores]
+  106 |     val <<= 1;
+      |     ^       ~
+3 warnings generated.
+[ 16%] Building C object CMakeFiles/turbojpeg.dir/jchuff.c.o
+[ 17%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jcomapi.c.o
+[ 17%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jcparam.c.o
+[ 18%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jcphuff.c.o
+/home/socadmin/csa_work/src_ablation_noreturn/jcparam.c:526:5: warning: Value stored to 'scanptr' is never read [deadcode.DeadStores]
+  526 |     scanptr = fill_a_scan(scanptr, 0, 1, 63, 1, 0);
+      |     ^         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcparam.c:537:5: warning: Value stored to 'scanptr' is never read [deadcode.DeadStores]
+  537 |     scanptr = fill_scans(scanptr, ncomps, 1, 63, 1, 0);
+      |     ^         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcparam.c:526:5: warning: Value stored to 'scanptr' is never read [deadcode.DeadStores]
+  526 |     scanptr = fill_a_scan(scanptr, 0, 1, 63, 1, 0);
+      |     ^         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcparam.c:537:5: warning: Value stored to 'scanptr' is never read [deadcode.DeadStores]
+  537 |     scanptr = fill_scans(scanptr, ncomps, 1, 63, 1, 0);
+      |     ^         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcparam.c:526:5: warning: Value stored to 'scanptr' is never read [deadcode.DeadStores]
+  526 |     scanptr = fill_a_scan(scanptr, 0, 1, 63, 1, 0);
+      |     ^         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcparam.c:537:5: warning: Value stored to 'scanptr' is never read [deadcode.DeadStores]
+  537 |     scanptr = fill_scans(scanptr, ncomps, 1, 63, 1, 0);
+      |     ^         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+6 warnings generated.
+[ 18%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jcprepct.c.o
+[ 19%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jcsample.c.o
+[ 20%] Building C object CMakeFiles/turbojpeg.dir/jcicc.c.o
+[ 21%] Building C object CMakeFiles/turbojpeg.dir/jcinit.c.o
+[ 21%] Building C object CMakeFiles/turbojpeg.dir/jcmainct.c.o
+[ 22%] Building C object CMakeFiles/turbojpeg.dir/jcmarker.c.o
+[ 23%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jctrans.c.o
+[ 23%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jdapimin.c.o
+[ 24%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jdapistd.c.o
+[ 25%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jdatadst.c.o
+[ 25%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jdatasrc.c.o
+[ 26%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jdcoefct.c.o
+/home/socadmin/csa_work/src_ablation_noreturn/jctrans.c:328:26: warning: Array access results in an undefined pointer dereference [core.NullDereference]
+  328 |             buffer_ptr = buffer[ci][yindex + yoffset] + start_col;
+      |                          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jctrans.c:343:38: warning: Out of bound access to memory preceding 'MCU_buffer' [alpha.security.ArrayBoundV2]
+  343 |             MCU_buffer[blkn][0][0] = MCU_buffer[blkn - 1][0][0];
+      |                                      ^~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jctrans.c:328:26: warning: Array access results in an undefined pointer dereference [core.NullDereference]
+  328 |             buffer_ptr = buffer[ci][yindex + yoffset] + start_col;
+      |                          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jctrans.c:343:38: warning: Out of bound access to memory preceding 'MCU_buffer' [alpha.security.ArrayBoundV2]
+  343 |             MCU_buffer[blkn][0][0] = MCU_buffer[blkn - 1][0][0];
+      |                                      ^~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jctrans.c:328:26: warning: Array access results in an undefined pointer dereference [core.NullDereference]
+  328 |             buffer_ptr = buffer[ci][yindex + yoffset] + start_col;
+      |                          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jctrans.c:343:38: warning: Out of bound access to memory preceding 'MCU_buffer' [alpha.security.ArrayBoundV2]
+  343 |             MCU_buffer[blkn][0][0] = MCU_buffer[blkn - 1][0][0];
+      |                                      ^~~~~~~~~~~~~~~~~~~~
+6 warnings generated.
+[ 27%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jdcolor.c.o
+[ 27%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jddctmgr.c.o
+[ 28%] Building C object CMakeFiles/turbojpeg.dir/jcmaster.c.o
+[ 29%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jdhuff.c.o
+[ 29%] Building C object CMakeFiles/turbojpeg.dir/jcomapi.c.o
+[ 30%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jdicc.c.o
+[ 31%] Building C object CMakeFiles/turbojpeg.dir/jcparam.c.o
+/home/socadmin/csa_work/src_ablation_noreturn/jcparam.c:526:5: warning: Value stored to 'scanptr' is never read [deadcode.DeadStores]
+  526 |     scanptr = fill_a_scan(scanptr, 0, 1, 63, 1, 0);
+      |     ^         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcparam.c:537:5: warning: Value stored to 'scanptr' is never read [deadcode.DeadStores]
+  537 |     scanptr = fill_scans(scanptr, ncomps, 1, 63, 1, 0);
+      |     ^         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcparam.c:526:5: warning: Value stored to 'scanptr' is never read [deadcode.DeadStores]
+  526 |     scanptr = fill_a_scan(scanptr, 0, 1, 63, 1, 0);
+      |     ^         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcparam.c:537:5: warning: Value stored to 'scanptr' is never read [deadcode.DeadStores]
+  537 |     scanptr = fill_scans(scanptr, ncomps, 1, 63, 1, 0);
+      |     ^         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcparam.c:526:5: warning: Value stored to 'scanptr' is never read [deadcode.DeadStores]
+  526 |     scanptr = fill_a_scan(scanptr, 0, 1, 63, 1, 0);
+      |     ^         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcparam.c:537:5: warning: Value stored to 'scanptr' is never read [deadcode.DeadStores]
+  537 |     scanptr = fill_scans(scanptr, ncomps, 1, 63, 1, 0);
+      |     ^         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+6 warnings generated.
+[ 31%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jdinput.c.o
+[ 32%] Building C object CMakeFiles/turbojpeg.dir/jcphuff.c.o
+[ 32%] Building C object CMakeFiles/turbojpeg.dir/jcprepct.c.o
+/home/socadmin/csa_work/src_ablation_noreturn/jdcoefct.c:224:24: warning: Array access results in an undefined pointer dereference [core.NullDereference]
+  224 |           buffer_ptr = buffer[ci][yindex + yoffset] + start_col;
+      |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jdcoefct.c:224:24: warning: Array access results in an undefined pointer dereference [core.NullDereference]
+  224 |           buffer_ptr = buffer[ci][yindex + yoffset] + start_col;
+      |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jdcoefct.c:224:24: warning: Array access results in an undefined pointer dereference [core.NullDereference]
+  224 |           buffer_ptr = buffer[ci][yindex + yoffset] + start_col;
+      |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+3 warnings generated.
+[ 33%] Building C object CMakeFiles/turbojpeg.dir/jcsample.c.o
+/home/socadmin/csa_work/src_ablation_noreturn/jdhuff.c:462:10: warning: Left shift overflows the capacity of 'int' [core.BitwiseShift]
+  462 |   code = GET_BITS(l);
+      |          ^~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jdhuff.h:160:56: note: expanded from macro 'GET_BITS'
+  160 |   (((int)(get_buffer >> (bits_left -= (nbits)))) & ((1 << (nbits)) - 1))
+      |                                                      ~~^~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jdhuff.c:585:11: warning: Left shift overflows the capacity of 'int' [core.BitwiseShift]
+  585 |       r = GET_BITS(s);
+      |           ^~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jdhuff.h:160:56: note: expanded from macro 'GET_BITS'
+  160 |   (((int)(get_buffer >> (bits_left -= (nbits)))) & ((1 << (nbits)) - 1))
+      |                                                      ~~^~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jdhuff.c:462:10: warning: Left shift overflows the capacity of 'int' [core.BitwiseShift]
+  462 |   code = GET_BITS(l);
+      |          ^~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jdhuff.h:160:56: note: expanded from macro 'GET_BITS'
+  160 |   (((int)(get_buffer >> (bits_left -= (nbits)))) & ((1 << (nbits)) - 1))
+      |                                                      ~~^~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jdhuff.c:585:11: warning: Left shift overflows the capacity of 'int' [core.BitwiseShift]
+  585 |       r = GET_BITS(s);
+      |           ^~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jdhuff.h:160:56: note: expanded from macro 'GET_BITS'
+  160 |   (((int)(get_buffer >> (bits_left -= (nbits)))) & ((1 << (nbits)) - 1))
+      |                                                      ~~^~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jdhuff.c:462:10: warning: Left shift overflows the capacity of 'int' [core.BitwiseShift]
+  462 |   code = GET_BITS(l);
+      |          ^~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jdhuff.h:160:56: note: expanded from macro 'GET_BITS'
+  160 |   (((int)(get_buffer >> (bits_left -= (nbits)))) & ((1 << (nbits)) - 1))
+      |                                                      ~~^~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jdhuff.c:585:11: warning: Left shift overflows the capacity of 'int' [core.BitwiseShift]
+  585 |       r = GET_BITS(s);
+      |           ^~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jdhuff.h:160:56: note: expanded from macro 'GET_BITS'
+  160 |   (((int)(get_buffer >> (bits_left -= (nbits)))) & ((1 << (nbits)) - 1))
+      |                                                      ~~^~~~~~~~~~
+6 warnings generated.
+[ 34%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jdmainct.c.o
+[ 34%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jdmarker.c.o
+[ 34%] Building C object CMakeFiles/turbojpeg.dir/jctrans.c.o
+[ 35%] Building C object CMakeFiles/turbojpeg.dir/jdapimin.c.o
+[ 36%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jdmaster.c.o
+[ 37%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jdmerge.c.o
+[ 38%] Building C object CMakeFiles/turbojpeg.dir/jdapistd.c.o
+/home/socadmin/csa_work/src_ablation_noreturn/jctrans.c:328:26: warning: Array access results in an undefined pointer dereference [core.NullDereference]
+  328 |             buffer_ptr = buffer[ci][yindex + yoffset] + start_col;
+      |                          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jctrans.c:343:38: warning: Out of bound access to memory preceding 'MCU_buffer' [alpha.security.ArrayBoundV2]
+  343 |             MCU_buffer[blkn][0][0] = MCU_buffer[blkn - 1][0][0];
+      |                                      ^~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jctrans.c:328:26: warning: Array access results in an undefined pointer dereference [core.NullDereference]
+  328 |             buffer_ptr = buffer[ci][yindex + yoffset] + start_col;
+      |                          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jctrans.c:343:38: warning: Out of bound access to memory preceding 'MCU_buffer' [alpha.security.ArrayBoundV2]
+  343 |             MCU_buffer[blkn][0][0] = MCU_buffer[blkn - 1][0][0];
+      |                                      ^~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jctrans.c:328:26: warning: Array access results in an undefined pointer dereference [core.NullDereference]
+  328 |             buffer_ptr = buffer[ci][yindex + yoffset] + start_col;
+      |                          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jctrans.c:343:38: warning: Out of bound access to memory preceding 'MCU_buffer' [alpha.security.ArrayBoundV2]
+  343 |             MCU_buffer[blkn][0][0] = MCU_buffer[blkn - 1][0][0];
+      |                                      ^~~~~~~~~~~~~~~~~~~~
+6 warnings generated.
+[ 38%] Building C object CMakeFiles/turbojpeg.dir/jdatadst.c.o
+[ 39%] Building C object CMakeFiles/turbojpeg.dir/jdatasrc.c.o
+[ 40%] Building C object CMakeFiles/turbojpeg.dir/jdcoefct.c.o
+[ 40%] Building C object CMakeFiles/turbojpeg.dir/jdcolor.c.o
+[ 40%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jdphuff.c.o
+[ 41%] Building C object CMakeFiles/turbojpeg.dir/jddctmgr.c.o
+[ 42%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jdpostct.c.o
+[ 43%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jdsample.c.o
+[ 44%] Building C object CMakeFiles/turbojpeg.dir/jdhuff.c.o
+[ 44%] Building C object CMakeFiles/turbojpeg.dir/jdicc.c.o
+[ 44%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jdtrans.c.o
+[ 45%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jerror.c.o
+[ 46%] Building C object CMakeFiles/turbojpeg.dir/jdinput.c.o
+/home/socadmin/csa_work/src_ablation_noreturn/jdcoefct.c:224:24: warning: Array access results in an undefined pointer dereference [core.NullDereference]
+  224 |           buffer_ptr = buffer[ci][yindex + yoffset] + start_col;
+      |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jdcoefct.c:224:24: warning: Array access results in an undefined pointer dereference [core.NullDereference]
+  224 |           buffer_ptr = buffer[ci][yindex + yoffset] + start_col;
+      |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jdcoefct.c:224:24: warning: Array access results in an undefined pointer dereference [core.NullDereference]
+  224 |           buffer_ptr = buffer[ci][yindex + yoffset] + start_col;
+      |                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+3 warnings generated.
+[ 47%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jfdctflt.c.o
+[ 48%] Building C object CMakeFiles/turbojpeg.dir/jdmainct.c.o
+[ 48%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jfdctfst.c.o
+[ 49%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jfdctint.c.o
+[ 50%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jidctflt.c.o
+[ 50%] Building C object CMakeFiles/turbojpeg.dir/jdmarker.c.o
+[ 51%] Building C object CMakeFiles/turbojpeg.dir/jdmaster.c.o
+/home/socadmin/csa_work/src_ablation_noreturn/jdhuff.c:462:10: warning: Left shift overflows the capacity of 'int' [core.BitwiseShift]
+  462 |   code = GET_BITS(l);
+      |          ^~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jdhuff.h:160:56: note: expanded from macro 'GET_BITS'
+  160 |   (((int)(get_buffer >> (bits_left -= (nbits)))) & ((1 << (nbits)) - 1))
+      |                                                      ~~^~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jdhuff.c:585:11: warning: Left shift overflows the capacity of 'int' [core.BitwiseShift]
+  585 |       r = GET_BITS(s);
+      |           ^~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jdhuff.h:160:56: note: expanded from macro 'GET_BITS'
+  160 |   (((int)(get_buffer >> (bits_left -= (nbits)))) & ((1 << (nbits)) - 1))
+      |                                                      ~~^~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jdhuff.c:462:10: warning: Left shift overflows the capacity of 'int' [core.BitwiseShift]
+  462 |   code = GET_BITS(l);
+      |          ^~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jdhuff.h:160:56: note: expanded from macro 'GET_BITS'
+  160 |   (((int)(get_buffer >> (bits_left -= (nbits)))) & ((1 << (nbits)) - 1))
+      |                                                      ~~^~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jdhuff.c:585:11: warning: Left shift overflows the capacity of 'int' [core.BitwiseShift]
+  585 |       r = GET_BITS(s);
+      |           ^~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jdhuff.h:160:56: note: expanded from macro 'GET_BITS'
+  160 |   (((int)(get_buffer >> (bits_left -= (nbits)))) & ((1 << (nbits)) - 1))
+      |                                                      ~~^~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jdhuff.c:462:10: warning: Left shift overflows the capacity of 'int' [core.BitwiseShift]
+  462 |   code = GET_BITS(l);
+      |          ^~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jdhuff.h:160:56: note: expanded from macro 'GET_BITS'
+  160 |   (((int)(get_buffer >> (bits_left -= (nbits)))) & ((1 << (nbits)) - 1))
+      |                                                      ~~^~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jdhuff.c:585:11: warning: Left shift overflows the capacity of 'int' [core.BitwiseShift]
+  585 |       r = GET_BITS(s);
+      |           ^~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jdhuff.h:160:56: note: expanded from macro 'GET_BITS'
+  160 |   (((int)(get_buffer >> (bits_left -= (nbits)))) & ((1 << (nbits)) - 1))
+      |                                                      ~~^~~~~~~~~~
+6 warnings generated.
+[ 51%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jidctfst.c.o
+[ 52%] Building C object CMakeFiles/turbojpeg.dir/jdmerge.c.o
+[ 53%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jidctint.c.o
+[ 54%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jidctred.c.o
+[ 54%] Building C object CMakeFiles/turbojpeg.dir/jdphuff.c.o
+[ 55%] Building C object CMakeFiles/turbojpeg.dir/jdpostct.c.o
+[ 55%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jquant1.c.o
+[ 55%] Building C object CMakeFiles/turbojpeg.dir/jdsample.c.o
+[ 56%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jquant2.c.o
+[ 57%] Building C object CMakeFiles/turbojpeg.dir/jdtrans.c.o
+[ 57%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jutils.c.o
+[ 58%] Building C object CMakeFiles/turbojpeg.dir/jerror.c.o
+[ 59%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jmemmgr.c.o
+[ 60%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jmemnobs.c.o
+[ 60%] Building C object CMakeFiles/turbojpeg.dir/jfdctflt.c.o
+[ 60%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jaricom.c.o
+/home/socadmin/csa_work/src_ablation_noreturn/jquant2.c:511:67: warning: Division by zero [core.DivideZero]
+  511 |   cinfo->colormap[0][icolor] = (JSAMPLE)((c0total + (total >> 1)) / total);
+      |                                          ~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jquant2.c:1018:28: warning: Out of bound access to memory after the end of the region [alpha.security.ArrayBoundV2]
+ 1018 |         cur0 -= GETJSAMPLE(colormap0[pixcode]);
+      |                            ^~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jmorecfg.h:52:35: note: expanded from macro 'GETJSAMPLE'
+   52 | #define GETJSAMPLE(value)  ((int)(value))
+      |                                   ^~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jquant2.c:511:67: warning: Division by zero [core.DivideZero]
+  511 |   cinfo->colormap[0][icolor] = (JSAMPLE)((c0total + (total >> 1)) / total);
+      |                                          ~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jquant2.c:1018:28: warning: Out of bound access to memory after the end of the region [alpha.security.ArrayBoundV2]
+ 1018 |         cur0 -= GETJSAMPLE(colormap0[pixcode]);
+      |                            ^~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jmorecfg.h:52:35: note: expanded from macro 'GETJSAMPLE'
+   52 | #define GETJSAMPLE(value)  ((int)(value))
+      |                                   ^~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jquant2.c:511:67: warning: Division by zero [core.DivideZero]
+  511 |   cinfo->colormap[0][icolor] = (JSAMPLE)((c0total + (total >> 1)) / total);
+      |                                          ~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jquant2.c:1018:28: warning: Out of bound access to memory after the end of the region [alpha.security.ArrayBoundV2]
+ 1018 |         cur0 -= GETJSAMPLE(colormap0[pixcode]);
+      |                            ^~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jmorecfg.h:52:35: note: expanded from macro 'GETJSAMPLE'
+   52 | #define GETJSAMPLE(value)  ((int)(value))
+      |                                   ^~~~~
+6 warnings generated.
+[ 61%] Building C object CMakeFiles/turbojpeg.dir/jfdctfst.c.o
+[ 62%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jcarith.c.o
+[ 63%] Building C object CMakeFiles/turbojpeg.dir/jfdctint.c.o
+[ 64%] Building C object sharedlib/CMakeFiles/jpeg.dir/__/jdarith.c.o
+[ 64%] Building C object CMakeFiles/turbojpeg.dir/jidctflt.c.o
+[ 65%] Building C object CMakeFiles/turbojpeg.dir/jidctfst.c.o
+[ 66%] Building C object CMakeFiles/turbojpeg.dir/jidctint.c.o
+[ 66%] Building C object CMakeFiles/turbojpeg.dir/jidctred.c.o
+[ 67%] Building C object CMakeFiles/turbojpeg.dir/jquant1.c.o
+[ 68%] Building C object CMakeFiles/turbojpeg.dir/jquant2.c.o
+[ 68%] Building C object CMakeFiles/turbojpeg.dir/jutils.c.o
+[ 69%] Building C object CMakeFiles/turbojpeg.dir/jmemmgr.c.o
+[ 69%] Building C object CMakeFiles/turbojpeg.dir/jmemnobs.c.o
+[ 70%] Building C object CMakeFiles/turbojpeg.dir/jaricom.c.o
+[ 71%] Building C object CMakeFiles/turbojpeg.dir/jcarith.c.o
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:491:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  491 |       if (v >>= cinfo->Al) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:494:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  494 |       if (v >>= cinfo->Al) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:625:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  625 |       if (v >>= cinfo->Al) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:628:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  628 |       if (v >>= cinfo->Al) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:634:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  634 |       if (v >>= cinfo->Ah) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:637:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  637 |       if (v >>= cinfo->Ah) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:491:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  491 |       if (v >>= cinfo->Al) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:494:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  494 |       if (v >>= cinfo->Al) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:625:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  625 |       if (v >>= cinfo->Al) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:628:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  628 |       if (v >>= cinfo->Al) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:634:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  634 |       if (v >>= cinfo->Ah) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:637:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  637 |       if (v >>= cinfo->Ah) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:491:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  491 |       if (v >>= cinfo->Al) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:494:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  494 |       if (v >>= cinfo->Al) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:625:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  625 |       if (v >>= cinfo->Al) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:628:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  628 |       if (v >>= cinfo->Al) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:634:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  634 |       if (v >>= cinfo->Ah) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:637:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  637 |       if (v >>= cinfo->Ah) break;
+      |           ^     ~~~~~~~~~
+18 warnings generated.
+[ 71%] Linking C shared library ../libjpeg.so
+[ 71%] Built target jpeg
+[ 71%] Building C object CMakeFiles/turbojpeg.dir/jdarith.c.o
+/home/socadmin/csa_work/src_ablation_noreturn/jquant2.c:511:67: warning: Division by zero [core.DivideZero]
+  511 |   cinfo->colormap[0][icolor] = (JSAMPLE)((c0total + (total >> 1)) / total);
+      |                                          ~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jquant2.c:1018:28: warning: Out of bound access to memory after the end of the region [alpha.security.ArrayBoundV2]
+ 1018 |         cur0 -= GETJSAMPLE(colormap0[pixcode]);
+      |                            ^~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jmorecfg.h:52:35: note: expanded from macro 'GETJSAMPLE'
+   52 | #define GETJSAMPLE(value)  ((int)(value))
+      |                                   ^~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jquant2.c:511:67: warning: Division by zero [core.DivideZero]
+  511 |   cinfo->colormap[0][icolor] = (JSAMPLE)((c0total + (total >> 1)) / total);
+      |                                          ~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jquant2.c:1018:28: warning: Out of bound access to memory after the end of the region [alpha.security.ArrayBoundV2]
+ 1018 |         cur0 -= GETJSAMPLE(colormap0[pixcode]);
+      |                            ^~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jmorecfg.h:52:35: note: expanded from macro 'GETJSAMPLE'
+   52 | #define GETJSAMPLE(value)  ((int)(value))
+      |                                   ^~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jquant2.c:511:67: warning: Division by zero [core.DivideZero]
+  511 |   cinfo->colormap[0][icolor] = (JSAMPLE)((c0total + (total >> 1)) / total);
+      |                                          ~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jquant2.c:1018:28: warning: Out of bound access to memory after the end of the region [alpha.security.ArrayBoundV2]
+ 1018 |         cur0 -= GETJSAMPLE(colormap0[pixcode]);
+      |                            ^~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jmorecfg.h:52:35: note: expanded from macro 'GETJSAMPLE'
+   52 | #define GETJSAMPLE(value)  ((int)(value))
+      |                                   ^~~~~
+6 warnings generated.
+[ 72%] Building C object CMakeFiles/turbojpeg.dir/turbojpeg.c.o
+[ 73%] Building C object CMakeFiles/turbojpeg.dir/transupp.c.o
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:629:58: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+  629 |   if ((row_pointer = (JSAMPROW *)malloc(sizeof(JSAMPROW) * height)) == NULL)
+      |                                         ~~~~~~~~~~~~~~~~~^~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:651:13: warning: Potential leak of memory pointed to by 'row_pointer' [unix.Malloc]
+  651 |     return -1;
+      |             ^
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:691:13: warning: Assigned value is garbage or undefined [core.uninitialized.Assign]
+  691 |   *jpegSize = size;
+      |             ^ ~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:763:58: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+  763 |   if ((row_pointer = (JSAMPROW *)malloc(sizeof(JSAMPROW) * ph0)) == NULL)
+      |                                         ~~~~~~~~~~~~~~~~~^~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:783:43: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+  783 |       (JSAMPROW *)malloc(sizeof(JSAMPROW) * cinfo->max_v_samp_factor);
+      |                          ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:799:54: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+  799 |     tmpbuf2[i] = (JSAMPROW *)malloc(sizeof(JSAMPROW) * compptr->v_samp_factor);
+      |                                     ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:987:54: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+  987 |     if ((_tmpbuf = (JSAMPLE *)malloc(sizeof(JSAMPLE) * tmpbufsize)) == NULL)
+      |                                      ~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:1261:3: warning: Value stored to 'width' is never read [deadcode.DeadStores]
+ 1261 |   width = scaledw;  height = scaledh;
+      |   ^       ~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:1261:21: warning: Value stored to 'height' is never read [deadcode.DeadStores]
+ 1261 |   width = scaledw;  height = scaledh;
+      |                     ^        ~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:1269:44: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+ 1269 |        (JSAMPROW *)malloc(sizeof(JSAMPROW) * dinfo->output_height)) == NULL)
+      |                           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:1430:58: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+ 1430 |   if ((row_pointer = (JSAMPROW *)malloc(sizeof(JSAMPROW) * ph0)) == NULL)
+      |                                         ~~~~~~~~~~~~~~~~~^~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:1448:53: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+ 1448 |     tmpbuf[i] = (JSAMPROW *)malloc(sizeof(JSAMPROW) * compptr->v_samp_factor);
+      |                                    ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:1606:3: warning: Value stored to 'width' is never read [deadcode.DeadStores]
+ 1606 |   width = scaledw;  height = scaledh;
+      |   ^       ~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:1606:21: warning: Value stored to 'height' is never read [deadcode.DeadStores]
+ 1606 |   width = scaledw;  height = scaledh;
+      |                     ^        ~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:1636:54: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+ 1636 |     if ((_tmpbuf = (JSAMPLE *)malloc(sizeof(JSAMPLE) * tmpbufsize)) == NULL)
+      |                                      ~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:629:58: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+  629 |   if ((row_pointer = (JSAMPROW *)malloc(sizeof(JSAMPROW) * height)) == NULL)
+      |                                         ~~~~~~~~~~~~~~~~~^~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:651:13: warning: Potential leak of memory pointed to by 'row_pointer' [unix.Malloc]
+  651 |     return -1;
+      |             ^
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:691:13: warning: Assigned value is garbage or undefined [core.uninitialized.Assign]
+  691 |   *jpegSize = size;
+      |             ^ ~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:763:58: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+  763 |   if ((row_pointer = (JSAMPROW *)malloc(sizeof(JSAMPROW) * ph0)) == NULL)
+      |                                         ~~~~~~~~~~~~~~~~~^~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:783:43: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+  783 |       (JSAMPROW *)malloc(sizeof(JSAMPROW) * cinfo->max_v_samp_factor);
+      |                          ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:799:54: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+  799 |     tmpbuf2[i] = (JSAMPROW *)malloc(sizeof(JSAMPROW) * compptr->v_samp_factor);
+      |                                     ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:987:54: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+  987 |     if ((_tmpbuf = (JSAMPLE *)malloc(sizeof(JSAMPLE) * tmpbufsize)) == NULL)
+      |                                      ~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:1261:3: warning: Value stored to 'width' is never read [deadcode.DeadStores]
+ 1261 |   width = scaledw;  height = scaledh;
+      |   ^       ~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:1261:21: warning: Value stored to 'height' is never read [deadcode.DeadStores]
+ 1261 |   width = scaledw;  height = scaledh;
+      |                     ^        ~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:1269:44: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+ 1269 |        (JSAMPROW *)malloc(sizeof(JSAMPROW) * dinfo->output_height)) == NULL)
+      |                           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:1430:58: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+ 1430 |   if ((row_pointer = (JSAMPROW *)malloc(sizeof(JSAMPROW) * ph0)) == NULL)
+      |                                         ~~~~~~~~~~~~~~~~~^~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:1448:53: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+ 1448 |     tmpbuf[i] = (JSAMPROW *)malloc(sizeof(JSAMPROW) * compptr->v_samp_factor);
+      |                                    ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:1606:3: warning: Value stored to 'width' is never read [deadcode.DeadStores]
+ 1606 |   width = scaledw;  height = scaledh;
+      |   ^       ~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:1606:21: warning: Value stored to 'height' is never read [deadcode.DeadStores]
+ 1606 |   width = scaledw;  height = scaledh;
+      |                     ^        ~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:1636:54: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+ 1636 |     if ((_tmpbuf = (JSAMPLE *)malloc(sizeof(JSAMPLE) * tmpbufsize)) == NULL)
+      |                                      ~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:629:58: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+  629 |   if ((row_pointer = (JSAMPROW *)malloc(sizeof(JSAMPROW) * height)) == NULL)
+      |                                         ~~~~~~~~~~~~~~~~~^~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:651:13: warning: Potential leak of memory pointed to by 'row_pointer' [unix.Malloc]
+  651 |     return -1;
+      |             ^
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:691:13: warning: Assigned value is garbage or undefined [core.uninitialized.Assign]
+  691 |   *jpegSize = size;
+      |             ^ ~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:763:58: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+  763 |   if ((row_pointer = (JSAMPROW *)malloc(sizeof(JSAMPROW) * ph0)) == NULL)
+      |                                         ~~~~~~~~~~~~~~~~~^~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:783:43: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+  783 |       (JSAMPROW *)malloc(sizeof(JSAMPROW) * cinfo->max_v_samp_factor);
+      |                          ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:799:54: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+  799 |     tmpbuf2[i] = (JSAMPROW *)malloc(sizeof(JSAMPROW) * compptr->v_samp_factor);
+      |                                     ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:987:54: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+  987 |     if ((_tmpbuf = (JSAMPLE *)malloc(sizeof(JSAMPLE) * tmpbufsize)) == NULL)
+      |                                      ~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:1261:3: warning: Value stored to 'width' is never read [deadcode.DeadStores]
+ 1261 |   width = scaledw;  height = scaledh;
+      |   ^       ~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:1261:21: warning: Value stored to 'height' is never read [deadcode.DeadStores]
+ 1261 |   width = scaledw;  height = scaledh;
+      |                     ^        ~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:1269:44: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+ 1269 |        (JSAMPROW *)malloc(sizeof(JSAMPROW) * dinfo->output_height)) == NULL)
+      |                           ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:1430:58: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+ 1430 |   if ((row_pointer = (JSAMPROW *)malloc(sizeof(JSAMPROW) * ph0)) == NULL)
+      |                                         ~~~~~~~~~~~~~~~~~^~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:1448:53: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+ 1448 |     tmpbuf[i] = (JSAMPROW *)malloc(sizeof(JSAMPROW) * compptr->v_samp_factor);
+      |                                    ~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:1606:3: warning: Value stored to 'width' is never read [deadcode.DeadStores]
+ 1606 |   width = scaledw;  height = scaledh;
+      |   ^       ~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:1606:21: warning: Value stored to 'height' is never read [deadcode.DeadStores]
+ 1606 |   width = scaledw;  height = scaledh;
+      |                     ^        ~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/turbojpeg.c:1636:54: warning: the computation of the size of the memory allocation may overflow [alpha.security.MallocOverflow]
+ 1636 |     if ((_tmpbuf = (JSAMPLE *)malloc(sizeof(JSAMPLE) * tmpbufsize)) == NULL)
+      |                                      ~~~~~~~~~~~~~~~~^~~~~~~~~~~~
+45 warnings generated.
+[ 73%] Building C object CMakeFiles/turbojpeg.dir/jdatadst-tj.c.o
+[ 74%] Building C object CMakeFiles/turbojpeg.dir/jdatasrc-tj.c.o
+[ 75%] Building C object CMakeFiles/turbojpeg.dir/rdbmp.c.o
+[ 75%] Building C object sharedlib/CMakeFiles/cjpeg.dir/__/cjpeg.c.o
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:491:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  491 |       if (v >>= cinfo->Al) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:494:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  494 |       if (v >>= cinfo->Al) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:625:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  625 |       if (v >>= cinfo->Al) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:628:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  628 |       if (v >>= cinfo->Al) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:634:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  634 |       if (v >>= cinfo->Ah) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:637:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  637 |       if (v >>= cinfo->Ah) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:491:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  491 |       if (v >>= cinfo->Al) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:494:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  494 |       if (v >>= cinfo->Al) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:625:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  625 |       if (v >>= cinfo->Al) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:628:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  628 |       if (v >>= cinfo->Al) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:634:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  634 |       if (v >>= cinfo->Ah) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:637:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  637 |       if (v >>= cinfo->Ah) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:491:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  491 |       if (v >>= cinfo->Al) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:494:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  494 |       if (v >>= cinfo->Al) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:625:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  625 |       if (v >>= cinfo->Al) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:628:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  628 |       if (v >>= cinfo->Al) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:634:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  634 |       if (v >>= cinfo->Ah) break;
+      |           ^     ~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jcarith.c:637:11: warning: Although the value stored to 'v' is used in the enclosing expression, the value is never actually read from 'v' [deadcode.DeadStores]
+  637 |       if (v >>= cinfo->Ah) break;
+      |           ^     ~~~~~~~~~
+18 warnings generated.
+[ 75%] Building C object CMakeFiles/turbojpeg.dir/rdppm.c.o
+[ 76%] Building C object CMakeFiles/turbojpeg.dir/wrbmp.c.o
+[ 77%] Building C object CMakeFiles/turbojpeg.dir/wrppm.c.o
+[ 77%] Building C object sharedlib/CMakeFiles/djpeg.dir/__/djpeg.c.o
+[ 78%] Building C object sharedlib/CMakeFiles/djpeg.dir/__/cdjpeg.c.o
+/home/socadmin/csa_work/src_ablation_noreturn/cjpeg.c:646:3: warning: Value stored to 'file_index' is never read [deadcode.DeadStores]
+  646 |   file_index = parse_switches(&cinfo, argc, argv, 0, TRUE);
+      |   ^            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/cjpeg.c:646:3: warning: Value stored to 'file_index' is never read [deadcode.DeadStores]
+  646 |   file_index = parse_switches(&cinfo, argc, argv, 0, TRUE);
+      |   ^            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/cjpeg.c:646:3: warning: Value stored to 'file_index' is never read [deadcode.DeadStores]
+  646 |   file_index = parse_switches(&cinfo, argc, argv, 0, TRUE);
+      |   ^            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+3 warnings generated.
+[ 79%] Building C object sharedlib/CMakeFiles/cjpeg.dir/__/cdjpeg.c.o
+[ 80%] Building C object sharedlib/CMakeFiles/djpeg.dir/__/rdcolmap.c.o
+[ 80%] Building C object sharedlib/CMakeFiles/cjpeg.dir/__/rdgif.c.o
+[ 81%] Building C object sharedlib/CMakeFiles/cjpeg.dir/__/rdppm.c.o
+[ 81%] Linking C shared library libturbojpeg.so
+[ 81%] Built target turbojpeg
+[ 82%] Building C object sharedlib/CMakeFiles/jpegtran.dir/__/jpegtran.c.o
+[ 83%] Building C object sharedlib/CMakeFiles/cjpeg.dir/__/rdswitch.c.o
+[ 83%] Building C object sharedlib/CMakeFiles/djpeg.dir/__/rdswitch.c.o
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:56:12: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+   56 |   } while (isspace(ch));
+      |            ^~~~~~~~~~~
+/usr/include/ctype.h:197:21: note: expanded from macro 'isspace'
+  197 | # define isspace(c)     __isctype((c), _ISspace)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:65:10: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+   65 |     if (!isdigit(ch))
+      |          ^~~~~~~~~~~
+/usr/include/ctype.h:192:21: note: expanded from macro 'isdigit'
+  192 | # define isdigit(c)     __isctype((c), _ISdigit)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:152:23: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+  152 |   while (ch != EOF && isspace(ch))
+      |                       ^~~~~~~~~~~
+/usr/include/ctype.h:197:21: note: expanded from macro 'isspace'
+  197 | # define isspace(c)     __isctype((c), _ISspace)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:56:12: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+   56 |   } while (isspace(ch));
+      |            ^~~~~~~~~~~
+/usr/include/ctype.h:197:21: note: expanded from macro 'isspace'
+  197 | # define isspace(c)     __isctype((c), _ISspace)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:65:10: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+   65 |     if (!isdigit(ch))
+      |          ^~~~~~~~~~~
+/usr/include/ctype.h:192:21: note: expanded from macro 'isdigit'
+  192 | # define isdigit(c)     __isctype((c), _ISdigit)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:152:23: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+  152 |   while (ch != EOF && isspace(ch))
+      |                       ^~~~~~~~~~~
+/usr/include/ctype.h:197:21: note: expanded from macro 'isspace'
+  197 | # define isspace(c)     __isctype((c), _ISspace)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:56:12: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+   56 |   } while (isspace(ch));
+      |            ^~~~~~~~~~~
+/usr/include/ctype.h:197:21: note: expanded from macro 'isspace'
+  197 | # define isspace(c)     __isctype((c), _ISspace)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:65:10: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+   65 |     if (!isdigit(ch))
+      |          ^~~~~~~~~~~
+/usr/include/ctype.h:192:21: note: expanded from macro 'isdigit'
+  192 | # define isdigit(c)     __isctype((c), _ISdigit)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:152:23: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+  152 |   while (ch != EOF && isspace(ch))
+      |                       ^~~~~~~~~~~
+/usr/include/ctype.h:197:21: note: expanded from macro 'isspace'
+  197 | # define isspace(c)     __isctype((c), _ISspace)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+9 warnings generated.
+[ 83%] Building C object sharedlib/CMakeFiles/cjpeg.dir/__/rdbmp.c.o
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:56:12: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+   56 |   } while (isspace(ch));
+      |            ^~~~~~~~~~~
+/usr/include/ctype.h:197:21: note: expanded from macro 'isspace'
+  197 | # define isspace(c)     __isctype((c), _ISspace)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:65:10: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+   65 |     if (!isdigit(ch))
+      |          ^~~~~~~~~~~
+/usr/include/ctype.h:192:21: note: expanded from macro 'isdigit'
+  192 | # define isdigit(c)     __isctype((c), _ISdigit)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:152:23: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+  152 |   while (ch != EOF && isspace(ch))
+      |                       ^~~~~~~~~~~
+/usr/include/ctype.h:197:21: note: expanded from macro 'isspace'
+  197 | # define isspace(c)     __isctype((c), _ISspace)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:56:12: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+   56 |   } while (isspace(ch));
+      |            ^~~~~~~~~~~
+/usr/include/ctype.h:197:21: note: expanded from macro 'isspace'
+  197 | # define isspace(c)     __isctype((c), _ISspace)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:65:10: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+   65 |     if (!isdigit(ch))
+      |          ^~~~~~~~~~~
+/usr/include/ctype.h:192:21: note: expanded from macro 'isdigit'
+  192 | # define isdigit(c)     __isctype((c), _ISdigit)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:152:23: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+  152 |   while (ch != EOF && isspace(ch))
+      |                       ^~~~~~~~~~~
+/usr/include/ctype.h:197:21: note: expanded from macro 'isspace'
+  197 | # define isspace(c)     __isctype((c), _ISspace)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:56:12: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+   56 |   } while (isspace(ch));
+      |            ^~~~~~~~~~~
+/usr/include/ctype.h:197:21: note: expanded from macro 'isspace'
+  197 | # define isspace(c)     __isctype((c), _ISspace)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:65:10: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+   65 |     if (!isdigit(ch))
+      |          ^~~~~~~~~~~
+/usr/include/ctype.h:192:21: note: expanded from macro 'isdigit'
+  192 | # define isdigit(c)     __isctype((c), _ISdigit)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:152:23: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+  152 |   while (ch != EOF && isspace(ch))
+      |                       ^~~~~~~~~~~
+/usr/include/ctype.h:197:21: note: expanded from macro 'isspace'
+  197 | # define isspace(c)     __isctype((c), _ISspace)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+9 warnings generated.
+[ 84%] Building C object sharedlib/CMakeFiles/jcstest.dir/__/jcstest.c.o
+[ 85%] Linking C executable ../jcstest
+/home/socadmin/csa_work/src_ablation_noreturn/jpegtran.c:560:3: warning: Value stored to 'file_index' is never read [deadcode.DeadStores]
+  560 |   file_index = parse_switches(&dstinfo, argc, argv, 0, TRUE);
+      |   ^            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jpegtran.c:560:3: warning: Value stored to 'file_index' is never read [deadcode.DeadStores]
+  560 |   file_index = parse_switches(&dstinfo, argc, argv, 0, TRUE);
+      |   ^            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/jpegtran.c:560:3: warning: Value stored to 'file_index' is never read [deadcode.DeadStores]
+  560 |   file_index = parse_switches(&dstinfo, argc, argv, 0, TRUE);
+      |   ^            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+3 warnings generated.
+[ 86%] Building C object sharedlib/CMakeFiles/jpegtran.dir/__/cdjpeg.c.o
+[ 86%] Built target jcstest
+[ 86%] Building C object sharedlib/CMakeFiles/jpegtran.dir/__/rdswitch.c.o
+[ 87%] Building C object sharedlib/CMakeFiles/jpegtran.dir/__/transupp.c.o
+/home/socadmin/csa_work/src_ablation_noreturn/djpeg.c:638:3: warning: Value stored to 'file_index' is never read [deadcode.DeadStores]
+  638 |   file_index = parse_switches(&cinfo, argc, argv, 0, TRUE);
+      |   ^            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/djpeg.c:638:3: warning: Value stored to 'file_index' is never read [deadcode.DeadStores]
+  638 |   file_index = parse_switches(&cinfo, argc, argv, 0, TRUE);
+      |   ^            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/djpeg.c:638:3: warning: Value stored to 'file_index' is never read [deadcode.DeadStores]
+  638 |   file_index = parse_switches(&cinfo, argc, argv, 0, TRUE);
+      |   ^            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+3 warnings generated.
+[ 88%] Building C object sharedlib/CMakeFiles/djpeg.dir/__/wrgif.c.o
+[ 89%] Building C object sharedlib/CMakeFiles/djpeg.dir/__/wrppm.c.o
+[ 89%] Building C object sharedlib/CMakeFiles/djpeg.dir/__/wrbmp.c.o
+[ 90%] Building C object sharedlib/CMakeFiles/djpeg.dir/__/wrtarga.c.o
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:56:12: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+   56 |   } while (isspace(ch));
+      |            ^~~~~~~~~~~
+/usr/include/ctype.h:197:21: note: expanded from macro 'isspace'
+  197 | # define isspace(c)     __isctype((c), _ISspace)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:65:10: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+   65 |     if (!isdigit(ch))
+      |          ^~~~~~~~~~~
+/usr/include/ctype.h:192:21: note: expanded from macro 'isdigit'
+  192 | # define isdigit(c)     __isctype((c), _ISdigit)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:152:23: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+  152 |   while (ch != EOF && isspace(ch))
+      |                       ^~~~~~~~~~~
+/usr/include/ctype.h:197:21: note: expanded from macro 'isspace'
+  197 | # define isspace(c)     __isctype((c), _ISspace)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:56:12: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+   56 |   } while (isspace(ch));
+      |            ^~~~~~~~~~~
+/usr/include/ctype.h:197:21: note: expanded from macro 'isspace'
+  197 | # define isspace(c)     __isctype((c), _ISspace)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:65:10: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+   65 |     if (!isdigit(ch))
+      |          ^~~~~~~~~~~
+/usr/include/ctype.h:192:21: note: expanded from macro 'isdigit'
+  192 | # define isdigit(c)     __isctype((c), _ISdigit)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:152:23: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+  152 |   while (ch != EOF && isspace(ch))
+      |                       ^~~~~~~~~~~
+/usr/include/ctype.h:197:21: note: expanded from macro 'isspace'
+  197 | # define isspace(c)     __isctype((c), _ISspace)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:56:12: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+   56 |   } while (isspace(ch));
+      |            ^~~~~~~~~~~
+/usr/include/ctype.h:197:21: note: expanded from macro 'isspace'
+  197 | # define isspace(c)     __isctype((c), _ISspace)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:65:10: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+   65 |     if (!isdigit(ch))
+      |          ^~~~~~~~~~~
+/usr/include/ctype.h:192:21: note: expanded from macro 'isdigit'
+  192 | # define isdigit(c)     __isctype((c), _ISdigit)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/rdswitch.c:152:23: warning: Potential out of bound access to the region with tainted index [alpha.security.ArrayBoundV2]
+  152 |   while (ch != EOF && isspace(ch))
+      |                       ^~~~~~~~~~~
+/usr/include/ctype.h:197:21: note: expanded from macro 'isspace'
+  197 | # define isspace(c)     __isctype((c), _ISspace)
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~
+/usr/include/ctype.h:89:4: note: expanded from macro '__isctype'
+   89 |   ((*__ctype_b_loc ())[(int) (c)] & (unsigned short int) type)
+      |    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+9 warnings generated.
+[ 91%] Building C object CMakeFiles/tjunittest.dir/tjunittest.c.o
+[ 91%] Linking C executable ../djpeg
+[ 92%] Building C object sharedlib/CMakeFiles/cjpeg.dir/__/rdtarga.c.o
+[ 92%] Built target djpeg
+[ 93%] Building C object CMakeFiles/tjbench.dir/tjbench.c.o
+[ 94%] Linking C executable ../cjpeg
+[ 94%] Built target cjpeg
+[ 95%] Building C object CMakeFiles/tjunittest.dir/tjutil.c.o
+[ 96%] Building C object CMakeFiles/tjexample.dir/tjexample.c.o
+/home/socadmin/csa_work/src_ablation_noreturn/tjexample.c:259:8: warning: Null pointer passed to 1st parameter expecting 'nonnull' [core.NonNullParamChecker]
+  259 |   if (!strcasecmp(inFormat, "jpg")) {
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/tjexample.c:309:10: warning: Null pointer passed to 1st parameter expecting 'nonnull' [core.NonNullParamChecker]
+  309 |     if (!strcasecmp(outFormat, "jpg") && doTransform &&
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/tjexample.c:356:8: warning: Null pointer passed to 1st parameter expecting 'nonnull' [core.NonNullParamChecker]
+  356 |   if (!strcasecmp(outFormat, "jpg")) {
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/tjexample.c:259:8: warning: Null pointer passed to 1st parameter expecting 'nonnull' [core.NonNullParamChecker]
+  259 |   if (!strcasecmp(inFormat, "jpg")) {
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/tjexample.c:309:10: warning: Null pointer passed to 1st parameter expecting 'nonnull' [core.NonNullParamChecker]
+  309 |     if (!strcasecmp(outFormat, "jpg") && doTransform &&
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/tjexample.c:356:8: warning: Null pointer passed to 1st parameter expecting 'nonnull' [core.NonNullParamChecker]
+  356 |   if (!strcasecmp(outFormat, "jpg")) {
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/tjexample.c:259:8: warning: Null pointer passed to 1st parameter expecting 'nonnull' [core.NonNullParamChecker]
+  259 |   if (!strcasecmp(inFormat, "jpg")) {
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/tjexample.c:309:10: warning: Null pointer passed to 1st parameter expecting 'nonnull' [core.NonNullParamChecker]
+  309 |     if (!strcasecmp(outFormat, "jpg") && doTransform &&
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/socadmin/csa_work/src_ablation_noreturn/tjexample.c:356:8: warning: Null pointer passed to 1st parameter expecting 'nonnull' [core.NonNullParamChecker]
+  356 |   if (!strcasecmp(outFormat, "jpg")) {
+      |        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~
+9 warnings generated.
+[ 96%] Linking C executable tjexample
+[ 96%] Built target tjexample
+[ 96%] Building C object CMakeFiles/tjunittest.dir/md5/md5.c.o
+[ 97%] Building C object CMakeFiles/tjunittest.dir/md5/md5hl.c.o
+[ 97%] Building C object CMakeFiles/tjbench.dir/tjutil.c.o
+[ 98%] Linking C executable tjunittest
+[ 98%] Built target tjunittest
+[ 99%] Linking C executable ../jpegtran
+[ 99%] Built target jpegtran
+[100%] Linking C executable tjbench
+[100%] Built target tjbench
+scan-build: Analysis run complete.
+scan-build: Analysis results (plist files) deposited in '/home/socadmin/csa_work/results/static/ablation/ablation_noc11_noreturn/reports/2026-12-06-160120-13297-1'
+scan-build: 44 bugs found.
+scan-build: Run 'scan-view /home/socadmin/csa_work/results/static/ablation/ablation_noc11_noreturn/reports/2026-12-06-160120-13297-1' to examine bug reports.
+Build/Analyze Exit Code: 0
+End: 2026-12-06T16:02:40+00:00

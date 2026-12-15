@@ -1,0 +1,33 @@
+--- /home/socadmin/csa_work/tmp_poc_unpatched/turbojpeg.c	2018-11-12 19:20:28.000000000 +0000
++++ /home/socadmin/csa_work/tmp_poc_patched/turbojpeg.c	2026-12-12 12:16:21.168988896 +0000
+@@ -647,8 +647,10 @@
+     alloc = 0;  *jpegSize = tjBufSize(width, height, jpegSubsamp);
+   }
+   jpeg_mem_dest_tj(cinfo, jpegBuf, jpegSize, alloc);
+-  if (setCompDefaults(cinfo, pixelFormat, jpegSubsamp, jpegQual, flags) == -1)
+-    return -1;
++  if (setCompDefaults(cinfo, pixelFormat, jpegSubsamp, jpegQual, flags) == -1) {
++    retval = -1;
++    goto bailout;
++  }
+ 
+   jpeg_start_compress(cinfo, TRUE);
+   for (i = 0; i < height; i++) {
+@@ -676,7 +678,7 @@
+                          int jpegSubsamp, int jpegQual, int flags)
+ {
+   int retval = 0;
+-  unsigned long size;
++  unsigned long size = 0;
+ 
+   if (flags & TJ_YUV) {
+     size = tjBufSizeYUV(width, height, jpegSubsamp);
+@@ -688,7 +690,7 @@
+                          getPixelFormat(pixelSize, flags), &jpegBuf, &size,
+                          jpegSubsamp, jpegQual, flags | TJFLAG_NOREALLOC);
+   }
+-  *jpegSize = size;
++  if (retval == 0) *jpegSize = size;
+   return retval;
+ }
+ 

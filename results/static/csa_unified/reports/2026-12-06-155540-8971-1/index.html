@@ -1,0 +1,1499 @@
+<html>
+<head>
+<title>socadmin - scan-build results</title>
+<link type="text/css" rel="stylesheet" href="scanview.css"/>
+<script src="sorttable.js"></script>
+<script language='javascript' type="text/javascript">
+function SetDisplay(RowClass, DisplayVal)
+{
+  var Rows = document.getElementsByTagName("tr");
+  for ( var i = 0 ; i < Rows.length; ++i ) {
+    if (Rows[i].className == RowClass) {
+      Rows[i].style.display = DisplayVal;
+    }
+  }
+}
+
+function CopyCheckedStateToCheckButtons(SummaryCheckButton) {
+  var Inputs = document.getElementsByTagName("input");
+  for ( var i = 0 ; i < Inputs.length; ++i ) {
+    if (Inputs[i].type == "checkbox") {
+      if(Inputs[i] != SummaryCheckButton) {
+        Inputs[i].checked = SummaryCheckButton.checked;
+        Inputs[i].onclick();
+      }
+    }
+  }
+}
+
+function returnObjById( id ) {
+    if (document.getElementById)
+        var returnVar = document.getElementById(id);
+    else if (document.all)
+        var returnVar = document.all[id];
+    else if (document.layers)
+        var returnVar = document.layers[id];
+    return returnVar;
+}
+
+var NumUnchecked = 0;
+
+function ToggleDisplay(CheckButton, ClassName) {
+  if (CheckButton.checked) {
+    SetDisplay(ClassName, "");
+    if (--NumUnchecked == 0) {
+      returnObjById("AllBugsCheck").checked = true;
+    }
+  }
+  else {
+    SetDisplay(ClassName, "none");
+    NumUnchecked++;
+    returnObjById("AllBugsCheck").checked = false;
+  }
+}
+</script>
+<!-- SUMMARYENDHEAD -->
+</head>
+<body>
+<h1>socadmin - scan-build results</h1>
+
+<table>
+<tr><th>User:</th><td>socadmin@Ubuntu-Wazuh-SOC</td></tr>
+<tr><th>Working Directory:</th><td>/home/socadmin</td></tr>
+<tr><th>Command Line:</th><td>cmake --build /home/socadmin/csa_work/build_unified --parallel 4</td></tr>
+<tr><th>Clang Version:</th><td>Ubuntu clang version 18.1.3 (1ubuntu1)
+</td></tr>
+<tr><th>Date:</th><td>Sun Dec  6 15:55:40 2026</td></tr>
+</table>
+<h2>Bug Summary</h2><table>
+<thead><tr><td>Bug Type</td><td>Quantity</td><td class="sorttable_nosort">Display?</td></tr></thead>
+<tr style="font-weight:bold"><td class="SUMM_DESC">All Bugs</td><td class="Q">459</td><td><center><input type="checkbox" id="AllBugsCheck" onClick="CopyCheckedStateToCheckButtons(this);" checked/></center></td></tr>
+<tr><th>API</th><th colspan=2></th></tr>
+<tr><td class="SUMM_DESC">Argument with 'nonnull' attribute passed null</td><td class="Q">4</td><td><center><input type="checkbox" onClick="ToggleDisplay(this,'bt_api_argument_with_nonnull_attribute_passed_null');" checked/></center></td></tr>
+<tr><th>Logic error</th><th colspan=2></th></tr>
+<tr><td class="SUMM_DESC">Assigned value is garbage or undefined</td><td class="Q">1</td><td><center><input type="checkbox" onClick="ToggleDisplay(this,'bt_logic_error_assigned_value_is_garbage_or_undefined');" checked/></center></td></tr>
+<tr><td class="SUMM_DESC">Branch condition evaluates to a garbage value</td><td class="Q">1</td><td><center><input type="checkbox" onClick="ToggleDisplay(this,'bt_logic_error_branch_condition_evaluates_to_a_garbage_value');" checked/></center></td></tr>
+<tr><td class="SUMM_DESC">Dereference of null pointer</td><td class="Q">23</td><td><center><input type="checkbox" onClick="ToggleDisplay(this,'bt_logic_error_dereference_of_null_pointer');" checked/></center></td></tr>
+<tr><td class="SUMM_DESC">Dereference of undefined pointer value</td><td class="Q">3</td><td><center><input type="checkbox" onClick="ToggleDisplay(this,'bt_logic_error_dereference_of_undefined_pointer_value');" checked/></center></td></tr>
+<tr><td class="SUMM_DESC">Division by zero</td><td class="Q">3</td><td><center><input type="checkbox" onClick="ToggleDisplay(this,'bt_logic_error_division_by_zero');" checked/></center></td></tr>
+<tr><td class="SUMM_DESC">Function call with invalid argument</td><td class="Q">1</td><td><center><input type="checkbox" onClick="ToggleDisplay(this,'bt_logic_error_function_call_with_invalid_argument');" checked/></center></td></tr>
+<tr><td class="SUMM_DESC">Out-of-bound access</td><td class="Q">19</td><td><center><input type="checkbox" onClick="ToggleDisplay(this,'bt_logic_error_out-of-bound_access');" checked/></center></td></tr>
+<tr><td class="SUMM_DESC">Result of operation is garbage or undefined</td><td class="Q">2</td><td><center><input type="checkbox" onClick="ToggleDisplay(this,'bt_logic_error_result_of_operation_is_garbage_or_undefined');" checked/></center></td></tr>
+<tr><th>Memory error</th><th colspan=2></th></tr>
+<tr><td class="SUMM_DESC">Memory leak</td><td class="Q">1</td><td><center><input type="checkbox" onClick="ToggleDisplay(this,'bt_memory_error_memory_leak');" checked/></center></td></tr>
+<tr><th>Security</th><th colspan=2></th></tr>
+<tr><td class="SUMM_DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td class="Q">155</td><td><center><input type="checkbox" onClick="ToggleDisplay(this,'bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_');" checked/></center></td></tr>
+<tr><td class="SUMM_DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td class="Q">32</td><td><center><input type="checkbox" onClick="ToggleDisplay(this,'bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_');" checked/></center></td></tr>
+<tr><td class="SUMM_DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td class="Q">54</td><td><center><input type="checkbox" onClick="ToggleDisplay(this,'bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_');" checked/></center></td></tr>
+<tr><td class="SUMM_DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td class="Q">99</td><td><center><input type="checkbox" onClick="ToggleDisplay(this,'bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_');" checked/></center></td></tr>
+<tr><td class="SUMM_DESC">Potential insecure memory buffer bounds restriction in call 'sprintf'</td><td class="Q">2</td><td><center><input type="checkbox" onClick="ToggleDisplay(this,'bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_sprintf_');" checked/></center></td></tr>
+<tr><td class="SUMM_DESC">Potential insecure memory buffer bounds restriction in call 'sscanf'</td><td class="Q">16</td><td><center><input type="checkbox" onClick="ToggleDisplay(this,'bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_sscanf_');" checked/></center></td></tr>
+<tr><td class="SUMM_DESC">Potential insecure memory buffer bounds restriction in call 'strcat'</td><td class="Q">2</td><td><center><input type="checkbox" onClick="ToggleDisplay(this,'bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_strcat_');" checked/></center></td></tr>
+<tr><td class="SUMM_DESC">Potential insecure memory buffer bounds restriction in call 'strcpy'</td><td class="Q">1</td><td><center><input type="checkbox" onClick="ToggleDisplay(this,'bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_strcpy_');" checked/></center></td></tr>
+<tr><td class="SUMM_DESC">Potential insecure memory buffer bounds restriction in call 'strncpy'</td><td class="Q">13</td><td><center><input type="checkbox" onClick="ToggleDisplay(this,'bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_strncpy_');" checked/></center></td></tr>
+<tr><th>Suspicious operation</th><th colspan=2></th></tr>
+<tr><td class="SUMM_DESC">Bitwise shift</td><td class="Q">2</td><td><center><input type="checkbox" onClick="ToggleDisplay(this,'bt_suspicious_operation_bitwise_shift');" checked/></center></td></tr>
+<tr><th>Tainted data used</th><th colspan=2></th></tr>
+<tr><td class="SUMM_DESC">Out-of-bound access</td><td class="Q">4</td><td><center><input type="checkbox" onClick="ToggleDisplay(this,'bt_tainted_data_used_out-of-bound_access');" checked/></center></td></tr>
+<tr><th>Unix API</th><th colspan=2></th></tr>
+<tr><td class="SUMM_DESC">malloc() size overflow</td><td class="Q">9</td><td><center><input type="checkbox" onClick="ToggleDisplay(this,'bt_unix_api_malloc_size_overflow');" checked/></center></td></tr>
+<tr><th>Unused code</th><th colspan=2></th></tr>
+<tr><td class="SUMM_DESC">Dead assignment</td><td class="Q">8</td><td><center><input type="checkbox" onClick="ToggleDisplay(this,'bt_unused_code_dead_assignment');" checked/></center></td></tr>
+<tr><td class="SUMM_DESC">Dead increment</td><td class="Q">1</td><td><center><input type="checkbox" onClick="ToggleDisplay(this,'bt_unused_code_dead_increment');" checked/></center></td></tr>
+<tr><td class="SUMM_DESC">Dead nested assignment</td><td class="Q">3</td><td><center><input type="checkbox" onClick="ToggleDisplay(this,'bt_unused_code_dead_nested_assignment');" checked/></center></td></tr>
+</table>
+<h2>Reports</h2>
+
+<table class="sortable" style="table-layout:automatic">
+<thead><tr>
+  <td>Bug Group</td>
+  <td class="sorttable_sorted">Bug Type<span id="sorttable_sortfwdind">&nbsp;&#x25BE;</span></td>
+  <td>File</td>
+  <td>Function/Method</td>
+  <td class="Q">Line</td>
+  <td class="Q">Path Length</td>
+  <td class="sorttable_nosort"></td>
+  <!-- REPORTBUGCOL -->
+</tr></thead>
+<tbody>
+<tr class="bt_api_argument_with_nonnull_attribute_passed_null"><td class="DESC">API</td><td class="DESC">Argument with 'nonnull' attribute passed null</td><td>tjexample.c</td><td class="DESC">main</td><td class="Q">356</td><td class="Q">19</td><td><a href="report-786b8e.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-786b8e.html" -->
+</tr>
+<tr class="bt_api_argument_with_nonnull_attribute_passed_null"><td class="DESC">API</td><td class="DESC">Argument with 'nonnull' attribute passed null</td><td>jdatadst.c</td><td class="DESC">empty_mem_output_buffer</td><td class="Q">144</td><td class="Q">4</td><td><a href="report-82bb4d.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-82bb4d.html" -->
+</tr>
+<tr class="bt_api_argument_with_nonnull_attribute_passed_null"><td class="DESC">API</td><td class="DESC">Argument with 'nonnull' attribute passed null</td><td>tjexample.c</td><td class="DESC">main</td><td class="Q">309</td><td class="Q">32</td><td><a href="report-abf252.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-abf252.html" -->
+</tr>
+<tr class="bt_api_argument_with_nonnull_attribute_passed_null"><td class="DESC">API</td><td class="DESC">Argument with 'nonnull' attribute passed null</td><td>tjexample.c</td><td class="DESC">main</td><td class="Q">259</td><td class="Q">10</td><td><a href="report-cd9a6c.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-cd9a6c.html" -->
+</tr>
+<tr class="bt_logic_error_assigned_value_is_garbage_or_undefined"><td class="DESC">Logic error</td><td class="DESC">Assigned value is garbage or undefined</td><td>turbojpeg.c</td><td class="DESC">tjCompress</td><td class="Q">691</td><td class="Q">9</td><td><a href="report-1e9279.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-1e9279.html" -->
+</tr>
+<tr class="bt_suspicious_operation_bitwise_shift"><td class="DESC">Suspicious operation</td><td class="DESC">Bitwise shift</td><td>jdhuff.c</td><td class="DESC">jpeg_huff_decode</td><td class="Q">462</td><td class="Q">33</td><td><a href="report-2cb403.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-2cb403.html" -->
+</tr>
+<tr class="bt_suspicious_operation_bitwise_shift"><td class="DESC">Suspicious operation</td><td class="DESC">Bitwise shift</td><td>jdhuff.c</td><td class="DESC">decode_mcu_slow</td><td class="Q">585</td><td class="Q">32</td><td><a href="report-3fce48.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-3fce48.html" -->
+</tr>
+<tr class="bt_logic_error_branch_condition_evaluates_to_a_garbage_value"><td class="DESC">Logic error</td><td class="DESC">Branch condition evaluates to a garbage value</td><td>jcmaster.c</td><td class="DESC">validate_script</td><td class="Q">306</td><td class="Q">22</td><td><a href="report-e2c5ba.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e2c5ba.html" -->
+</tr>
+<tr class="bt_unused_code_dead_assignment"><td class="DESC">Unused code</td><td class="DESC">Dead assignment</td><td>turbojpeg.c</td><td class="DESC">tjDecompress2</td><td class="Q">1261</td><td class="Q">1</td><td><a href="report-0a4d0a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-0a4d0a.html" -->
+</tr>
+<tr class="bt_unused_code_dead_assignment"><td class="DESC">Unused code</td><td class="DESC">Dead assignment</td><td>turbojpeg.c</td><td class="DESC">tjDecompressToYUVPlanes</td><td class="Q">1606</td><td class="Q">1</td><td><a href="report-78454a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-78454a.html" -->
+</tr>
+<tr class="bt_unused_code_dead_assignment"><td class="DESC">Unused code</td><td class="DESC">Dead assignment</td><td>jpegtran.c</td><td class="DESC">main</td><td class="Q">560</td><td class="Q">1</td><td><a href="report-a17050.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-a17050.html" -->
+</tr>
+<tr class="bt_unused_code_dead_assignment"><td class="DESC">Unused code</td><td class="DESC">Dead assignment</td><td>turbojpeg.c</td><td class="DESC">tjDecompress2</td><td class="Q">1261</td><td class="Q">1</td><td><a href="report-ba3ea5.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-ba3ea5.html" -->
+</tr>
+<tr class="bt_unused_code_dead_assignment"><td class="DESC">Unused code</td><td class="DESC">Dead assignment</td><td>jcparam.c</td><td class="DESC">jpeg_simple_progression</td><td class="Q">537</td><td class="Q">1</td><td><a href="report-ba8cc5.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-ba8cc5.html" -->
+</tr>
+<tr class="bt_unused_code_dead_assignment"><td class="DESC">Unused code</td><td class="DESC">Dead assignment</td><td>turbojpeg.c</td><td class="DESC">tjDecompressToYUVPlanes</td><td class="Q">1606</td><td class="Q">1</td><td><a href="report-e16339.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e16339.html" -->
+</tr>
+<tr class="bt_unused_code_dead_assignment"><td class="DESC">Unused code</td><td class="DESC">Dead assignment</td><td>jcparam.c</td><td class="DESC">jpeg_simple_progression</td><td class="Q">526</td><td class="Q">1</td><td><a href="report-f469be.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-f469be.html" -->
+</tr>
+<tr class="bt_unused_code_dead_assignment"><td class="DESC">Unused code</td><td class="DESC">Dead assignment</td><td>cjpeg.c</td><td class="DESC">main</td><td class="Q">646</td><td class="Q">1</td><td><a href="report-fc2290.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-fc2290.html" -->
+</tr>
+<tr class="bt_unused_code_dead_increment"><td class="DESC">Unused code</td><td class="DESC">Dead increment</td><td>jcdctmgr.c</td><td class="DESC">flss</td><td class="Q">106</td><td class="Q">1</td><td><a href="report-f8075f.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-f8075f.html" -->
+</tr>
+<tr class="bt_unused_code_dead_nested_assignment"><td class="DESC">Unused code</td><td class="DESC">Dead nested assignment</td><td>jcarith.c</td><td class="DESC">encode_mcu_AC_refine</td><td class="Q">634</td><td class="Q">1</td><td><a href="report-1d67d2.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-1d67d2.html" -->
+</tr>
+<tr class="bt_unused_code_dead_nested_assignment"><td class="DESC">Unused code</td><td class="DESC">Dead nested assignment</td><td>jcarith.c</td><td class="DESC">encode_mcu_AC_refine</td><td class="Q">625</td><td class="Q">1</td><td><a href="report-1f3490.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-1f3490.html" -->
+</tr>
+<tr class="bt_unused_code_dead_nested_assignment"><td class="DESC">Unused code</td><td class="DESC">Dead nested assignment</td><td>jcarith.c</td><td class="DESC">encode_mcu_AC_first</td><td class="Q">491</td><td class="Q">1</td><td><a href="report-254845.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-254845.html" -->
+</tr>
+<tr class="bt_logic_error_dereference_of_null_pointer"><td class="DESC">Logic error</td><td class="DESC">Dereference of null pointer</td><td>jdatadst-tj.c</td><td class="DESC">jpeg_mem_dest_tj</td><td class="Q">192</td><td class="Q">14</td><td><a href="report-0a9fb6.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-0a9fb6.html" -->
+</tr>
+<tr class="bt_logic_error_dereference_of_null_pointer"><td class="DESC">Logic error</td><td class="DESC">Dereference of null pointer</td><td>jmemmgr.c</td><td class="DESC">access_virt_sarray</td><td class="Q">886</td><td class="Q">18</td><td><a href="report-0ac018.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-0ac018.html" -->
+</tr>
+<tr class="bt_logic_error_dereference_of_null_pointer"><td class="DESC">Logic error</td><td class="DESC">Dereference of null pointer</td><td>jdatadst.c</td><td class="DESC">jpeg_mem_dest</td><td class="Q">282</td><td class="Q">6</td><td><a href="report-186654.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-186654.html" -->
+</tr>
+<tr class="bt_logic_error_dereference_of_null_pointer"><td class="DESC">Logic error</td><td class="DESC">Dereference of null pointer</td><td>jcmarker.c</td><td class="DESC">emit_dht</td><td class="Q">205</td><td class="Q">15</td><td><a href="report-1c3eb3.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-1c3eb3.html" -->
+</tr>
+<tr class="bt_logic_error_dereference_of_null_pointer"><td class="DESC">Logic error</td><td class="DESC">Dereference of null pointer</td><td>jmemmgr.c</td><td class="DESC">alloc_large</td><td class="Q">400</td><td class="Q">43</td><td><a href="report-350e00.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-350e00.html" -->
+</tr>
+<tr class="bt_logic_error_dereference_of_null_pointer"><td class="DESC">Logic error</td><td class="DESC">Dereference of null pointer</td><td>jdatadst-tj.c</td><td class="DESC">jpeg_mem_dest_tj</td><td class="Q">199</td><td class="Q">14</td><td><a href="report-3b3169.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-3b3169.html" -->
+</tr>
+<tr class="bt_logic_error_dereference_of_null_pointer"><td class="DESC">Logic error</td><td class="DESC">Dereference of null pointer</td><td>jdhuff.c</td><td class="DESC">jpeg_make_d_derived_tbl</td><td class="Q">193</td><td class="Q">22</td><td><a href="report-3dde89.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-3dde89.html" -->
+</tr>
+<tr class="bt_logic_error_dereference_of_null_pointer"><td class="DESC">Logic error</td><td class="DESC">Dereference of null pointer</td><td>jmemmgr.c</td><td class="DESC">do_sarray_io</td><td class="Q">774</td><td class="Q">23</td><td><a href="report-41bcae.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-41bcae.html" -->
+</tr>
+<tr class="bt_logic_error_dereference_of_null_pointer"><td class="DESC">Logic error</td><td class="DESC">Dereference of null pointer</td><td>jdapistd.c</td><td class="DESC">jpeg_crop_scanline</td><td class="Q">168</td><td class="Q">5</td><td><a href="report-4a7363.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-4a7363.html" -->
+</tr>
+<tr class="bt_logic_error_dereference_of_null_pointer"><td class="DESC">Logic error</td><td class="DESC">Dereference of null pointer</td><td>jdatadst-tj.c</td><td class="DESC">jpeg_mem_dest_tj</td><td class="Q">180</td><td class="Q">6</td><td><a href="report-4c435b.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-4c435b.html" -->
+</tr>
+<tr class="bt_logic_error_dereference_of_null_pointer"><td class="DESC">Logic error</td><td class="DESC">Dereference of null pointer</td><td>djpeg.c</td><td class="DESC">main</td><td class="Q">676</td><td class="Q">15</td><td><a href="report-4f50b0.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-4f50b0.html" -->
+</tr>
+<tr class="bt_logic_error_dereference_of_null_pointer"><td class="DESC">Logic error</td><td class="DESC">Dereference of null pointer</td><td>jdicc.c</td><td class="DESC">jpeg_read_icc_profile</td><td class="Q">93</td><td class="Q">6</td><td><a href="report-64770e.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-64770e.html" -->
+</tr>
+<tr class="bt_logic_error_dereference_of_null_pointer"><td class="DESC">Logic error</td><td class="DESC">Dereference of null pointer</td><td>jdapistd.c</td><td class="DESC">jpeg_crop_scanline</td><td class="Q">199</td><td class="Q">7</td><td><a href="report-674c60.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-674c60.html" -->
+</tr>
+<tr class="bt_logic_error_dereference_of_null_pointer"><td class="DESC">Logic error</td><td class="DESC">Dereference of null pointer</td><td>jchuff.c</td><td class="DESC">jpeg_make_c_derived_tbl</td><td class="Q">254</td><td class="Q">21</td><td><a href="report-97a3ed.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-97a3ed.html" -->
+</tr>
+<tr class="bt_logic_error_dereference_of_null_pointer"><td class="DESC">Logic error</td><td class="DESC">Dereference of null pointer</td><td>jdapistd.c</td><td class="DESC">jpeg_crop_scanline</td><td class="Q">168</td><td class="Q">6</td><td><a href="report-c3bff6.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-c3bff6.html" -->
+</tr>
+<tr class="bt_logic_error_dereference_of_null_pointer"><td class="DESC">Logic error</td><td class="DESC">Dereference of null pointer</td><td>jdatadst.c</td><td class="DESC">jpeg_mem_dest</td><td class="Q">282</td><td class="Q">9</td><td><a href="report-ce4a14.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-ce4a14.html" -->
+</tr>
+<tr class="bt_logic_error_dereference_of_null_pointer"><td class="DESC">Logic error</td><td class="DESC">Dereference of null pointer</td><td>jmemmgr.c</td><td class="DESC">jinit_memory_mgr</td><td class="Q">1127</td><td class="Q">7</td><td><a href="report-da776a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-da776a.html" -->
+</tr>
+<tr class="bt_logic_error_dereference_of_null_pointer"><td class="DESC">Logic error</td><td class="DESC">Dereference of null pointer</td><td>jdatadst-tj.c</td><td class="DESC">jpeg_mem_dest_tj</td><td class="Q">186</td><td class="Q">10</td><td><a href="report-e1743b.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e1743b.html" -->
+</tr>
+<tr class="bt_logic_error_dereference_of_null_pointer"><td class="DESC">Logic error</td><td class="DESC">Dereference of null pointer</td><td>jdicc.c</td><td class="DESC">jpeg_read_icc_profile</td><td class="Q">92</td><td class="Q">4</td><td><a href="report-f255ce.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-f255ce.html" -->
+</tr>
+<tr class="bt_logic_error_dereference_of_null_pointer"><td class="DESC">Logic error</td><td class="DESC">Dereference of null pointer</td><td>jmemmgr.c</td><td class="DESC">do_barray_io</td><td class="Q">807</td><td class="Q">23</td><td><a href="report-f25a2e.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-f25a2e.html" -->
+</tr>
+<tr class="bt_logic_error_dereference_of_null_pointer"><td class="DESC">Logic error</td><td class="DESC">Dereference of null pointer</td><td>jcicc.c</td><td class="DESC">jpeg_write_icc_profile</td><td class="Q">100</td><td class="Q">11</td><td><a href="report-f4de06.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-f4de06.html" -->
+</tr>
+<tr class="bt_logic_error_dereference_of_null_pointer"><td class="DESC">Logic error</td><td class="DESC">Dereference of null pointer</td><td>jdatadst.c</td><td class="DESC">jpeg_mem_dest</td><td class="Q">287</td><td class="Q">11</td><td><a href="report-f7e4c4.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-f7e4c4.html" -->
+</tr>
+<tr class="bt_logic_error_dereference_of_null_pointer"><td class="DESC">Logic error</td><td class="DESC">Dereference of null pointer</td><td>jmemmgr.c</td><td class="DESC">access_virt_barray</td><td class="Q">970</td><td class="Q">18</td><td><a href="report-f96240.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-f96240.html" -->
+</tr>
+<tr class="bt_logic_error_dereference_of_undefined_pointer_value"><td class="DESC">Logic error</td><td class="DESC">Dereference of undefined pointer value</td><td>jctrans.c</td><td class="DESC">compress_output</td><td class="Q">328</td><td class="Q">20</td><td><a href="report-460f7b.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-460f7b.html" -->
+</tr>
+<tr class="bt_logic_error_dereference_of_undefined_pointer_value"><td class="DESC">Logic error</td><td class="DESC">Dereference of undefined pointer value</td><td>jccoefct.c</td><td class="DESC">compress_output</td><td class="Q">374</td><td class="Q">21</td><td><a href="report-7ec7f0.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-7ec7f0.html" -->
+</tr>
+<tr class="bt_logic_error_dereference_of_undefined_pointer_value"><td class="DESC">Logic error</td><td class="DESC">Dereference of undefined pointer value</td><td>jdcoefct.c</td><td class="DESC">consume_data</td><td class="Q">224</td><td class="Q">18</td><td><a href="report-c4af02.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-c4af02.html" -->
+</tr>
+<tr class="bt_logic_error_division_by_zero"><td class="DESC">Logic error</td><td class="DESC">Division by zero</td><td>jquant1.c</td><td class="DESC">output_value</td><td class="Q">258</td><td class="Q">13</td><td><a href="report-2c7438.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-2c7438.html" -->
+</tr>
+<tr class="bt_logic_error_division_by_zero"><td class="DESC">Logic error</td><td class="DESC">Division by zero</td><td>rdppm.c</td><td class="DESC">start_input_ppm</td><td class="Q">728</td><td class="Q">22</td><td><a href="report-b0883a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-b0883a.html" -->
+</tr>
+<tr class="bt_logic_error_division_by_zero"><td class="DESC">Logic error</td><td class="DESC">Division by zero</td><td>jquant2.c</td><td class="DESC">compute_color</td><td class="Q">511</td><td class="Q">7</td><td><a href="report-f7c862.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-f7c862.html" -->
+</tr>
+<tr class="bt_logic_error_function_call_with_invalid_argument"><td class="DESC">Logic error</td><td class="DESC">Function call with invalid argument</td><td>rdbmp.c</td><td class="DESC">start_input_bmp</td><td class="Q">467</td><td class="Q">9</td><td><a href="report-64ebf0.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-64ebf0.html" -->
+</tr>
+<tr class="bt_memory_error_memory_leak"><td class="DESC">Memory error</td><td class="DESC">Memory leak</td><td>turbojpeg.c</td><td class="DESC">tjCompress2</td><td class="Q">651</td><td class="Q">35</td><td><a href="report-e53631.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e53631.html" -->
+</tr>
+<tr class="bt_logic_error_out-of-bound_access"><td class="DESC">Logic error</td><td class="DESC">Out-of-bound access</td><td>jdarith.c</td><td class="DESC">start_pass</td><td class="Q">719</td><td class="Q">13</td><td><a href="report-014354.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-014354.html" -->
+</tr>
+<tr class="bt_tainted_data_used_out-of-bound_access"><td class="DESC">Tainted data used</td><td class="DESC">Out-of-bound access</td><td>rdswitch.c</td><td class="DESC">read_text_integer</td><td class="Q">65</td><td class="Q">18</td><td><a href="report-15e14f.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-15e14f.html" -->
+</tr>
+<tr class="bt_logic_error_out-of-bound_access"><td class="DESC">Logic error</td><td class="DESC">Out-of-bound access</td><td>jcphuff.c</td><td class="DESC">start_pass_phuff</td><td class="Q">265</td><td class="Q">18</td><td><a href="report-233551.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-233551.html" -->
+</tr>
+<tr class="bt_logic_error_out-of-bound_access"><td class="DESC">Logic error</td><td class="DESC">Out-of-bound access</td><td>jdhuff.c</td><td class="DESC">jpeg_make_d_derived_tbl</td><td class="Q">177</td><td class="Q">14</td><td><a href="report-2e56bb.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-2e56bb.html" -->
+</tr>
+<tr class="bt_tainted_data_used_out-of-bound_access"><td class="DESC">Tainted data used</td><td class="DESC">Out-of-bound access</td><td>rdswitch.c</td><td class="DESC">read_scan_integer</td><td class="Q">152</td><td class="Q">14</td><td><a href="report-3c74b8.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-3c74b8.html" -->
+</tr>
+<tr class="bt_logic_error_out-of-bound_access"><td class="DESC">Logic error</td><td class="DESC">Out-of-bound access</td><td>jcarith.c</td><td class="DESC">start_pass</td><td class="Q">880</td><td class="Q">19</td><td><a href="report-3efb08.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-3efb08.html" -->
+</tr>
+<tr class="bt_logic_error_out-of-bound_access"><td class="DESC">Logic error</td><td class="DESC">Out-of-bound access</td><td>jdarith.c</td><td class="DESC">start_pass</td><td class="Q">707</td><td class="Q">12</td><td><a href="report-42e365.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-42e365.html" -->
+</tr>
+<tr class="bt_tainted_data_used_out-of-bound_access"><td class="DESC">Tainted data used</td><td class="DESC">Out-of-bound access</td><td>rdjpgcom.c</td><td class="DESC">process_COM</td><td class="Q">254</td><td class="Q">32</td><td><a href="report-4d1c98.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-4d1c98.html" -->
+</tr>
+<tr class="bt_logic_error_out-of-bound_access"><td class="DESC">Logic error</td><td class="DESC">Out-of-bound access</td><td>jctrans.c</td><td class="DESC">compress_output</td><td class="Q">343</td><td class="Q">23</td><td><a href="report-5a46f6.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-5a46f6.html" -->
+</tr>
+<tr class="bt_logic_error_out-of-bound_access"><td class="DESC">Logic error</td><td class="DESC">Out-of-bound access</td><td>jquant2.c</td><td class="DESC">pass2_fs_dither</td><td class="Q">1018</td><td class="Q">9</td><td><a href="report-66d120.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-66d120.html" -->
+</tr>
+<tr class="bt_logic_error_out-of-bound_access"><td class="DESC">Logic error</td><td class="DESC">Out-of-bound access</td><td>jdmarker.c</td><td class="DESC">get_dac</td><td class="Q">409</td><td class="Q">24</td><td><a href="report-688c11.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-688c11.html" -->
+</tr>
+<tr class="bt_logic_error_out-of-bound_access"><td class="DESC">Logic error</td><td class="DESC">Out-of-bound access</td><td>jcdctmgr.c</td><td class="DESC">start_pass_fdctmgr</td><td class="Q">251</td><td class="Q">5</td><td><a href="report-7a72ab.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-7a72ab.html" -->
+</tr>
+<tr class="bt_logic_error_out-of-bound_access"><td class="DESC">Logic error</td><td class="DESC">Out-of-bound access</td><td>jchuff.c</td><td class="DESC">start_pass_huff</td><td class="Q">185</td><td class="Q">13</td><td><a href="report-849286.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-849286.html" -->
+</tr>
+<tr class="bt_logic_error_out-of-bound_access"><td class="DESC">Logic error</td><td class="DESC">Out-of-bound access</td><td>jdmarker.c</td><td class="DESC">get_dqt</td><td class="Q">529</td><td class="Q">18</td><td><a href="report-8607b5.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-8607b5.html" -->
+</tr>
+<tr class="bt_logic_error_out-of-bound_access"><td class="DESC">Logic error</td><td class="DESC">Out-of-bound access</td><td>jcarith.c</td><td class="DESC">start_pass</td><td class="Q">867</td><td class="Q">11</td><td><a href="report-875a27.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-875a27.html" -->
+</tr>
+<tr class="bt_logic_error_out-of-bound_access"><td class="DESC">Logic error</td><td class="DESC">Out-of-bound access</td><td>jccoefct.c</td><td class="DESC">compress_data</td><td class="Q">194</td><td class="Q">15</td><td><a href="report-920c6b.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-920c6b.html" -->
+</tr>
+<tr class="bt_logic_error_out-of-bound_access"><td class="DESC">Logic error</td><td class="DESC">Out-of-bound access</td><td>jccoefct.c</td><td class="DESC">compress_data</td><td class="Q">184</td><td class="Q">37</td><td><a href="report-939d8e.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-939d8e.html" -->
+</tr>
+<tr class="bt_logic_error_out-of-bound_access"><td class="DESC">Logic error</td><td class="DESC">Out-of-bound access</td><td>jcmaster.c</td><td class="DESC">validate_script</td><td class="Q">284</td><td class="Q">28</td><td><a href="report-b2bbaf.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-b2bbaf.html" -->
+</tr>
+<tr class="bt_tainted_data_used_out-of-bound_access"><td class="DESC">Tainted data used</td><td class="DESC">Out-of-bound access</td><td>rdswitch.c</td><td class="DESC">read_text_integer</td><td class="Q">56</td><td class="Q">14</td><td><a href="report-c69c2d.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-c69c2d.html" -->
+</tr>
+<tr class="bt_logic_error_out-of-bound_access"><td class="DESC">Logic error</td><td class="DESC">Out-of-bound access</td><td>jccoefct.c</td><td class="DESC">compress_data</td><td class="Q">185</td><td class="Q">23</td><td><a href="report-db4852.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-db4852.html" -->
+</tr>
+<tr class="bt_logic_error_out-of-bound_access"><td class="DESC">Logic error</td><td class="DESC">Out-of-bound access</td><td>jchuff.c</td><td class="DESC">start_pass_huff</td><td class="Q">180</td><td class="Q">12</td><td><a href="report-dd629a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-dd629a.html" -->
+</tr>
+<tr class="bt_logic_error_out-of-bound_access"><td class="DESC">Logic error</td><td class="DESC">Out-of-bound access</td><td>jcmaster.c</td><td class="DESC">validate_script</td><td class="Q">260</td><td class="Q">35</td><td><a href="report-e6206a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e6206a.html" -->
+</tr>
+<tr class="bt_logic_error_out-of-bound_access"><td class="DESC">Logic error</td><td class="DESC">Out-of-bound access</td><td>jdinput.c</td><td class="DESC">latch_quant_tables</td><td class="Q">267</td><td class="Q">15</td><td><a href="report-e73491.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e73491.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdjpgcom.c</td><td class="DESC">next_marker</td><td class="Q">156</td><td class="Q">1</td><td><a href="report-006378.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-006378.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">print_text_marker</td><td class="Q">480</td><td class="Q">1</td><td><a href="report-041d75.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-041d75.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">usage</td><td class="Q">117</td><td class="Q">1</td><td><a href="report-07f38f.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-07f38f.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>wrjpgcom.c</td><td class="DESC">usage</td><td class="Q">351</td><td class="Q">1</td><td><a href="report-0bbb07.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-0bbb07.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>wrjpgcom.c</td><td class="DESC">main</td><td class="Q">463</td><td class="Q">1</td><td><a href="report-122109.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-122109.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">parse_switches</td><td class="Q">296</td><td class="Q">1</td><td><a href="report-147cec.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-147cec.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">156</td><td class="Q">1</td><td><a href="report-14c7ce.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-14c7ce.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>jpegtran.c</td><td class="DESC">usage</td><td class="Q">81</td><td class="Q">1</td><td><a href="report-1aa947.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-1aa947.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">parse_switches</td><td class="Q">299</td><td class="Q">1</td><td><a href="report-1b736a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-1b736a.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>jpegtran.c</td><td class="DESC">usage</td><td class="Q">61</td><td class="Q">1</td><td><a href="report-1d7cf3.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-1d7cf3.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">usage</td><td class="Q">179</td><td class="Q">1</td><td><a href="report-1d9843.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-1d9843.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdjpgcom.c</td><td class="DESC">skip_variable</td><td class="Q">203</td><td class="Q">1</td><td><a href="report-1ece98.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-1ece98.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>jpegtran.c</td><td class="DESC">usage</td><td class="Q">70</td><td class="Q">1</td><td><a href="report-248d05.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-248d05.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">main</td><td class="Q">690</td><td class="Q">1</td><td><a href="report-26ab98.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-26ab98.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">main</td><td class="Q">585</td><td class="Q">1</td><td><a href="report-274141.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-274141.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">print_text_marker</td><td class="Q">489</td><td class="Q">1</td><td><a href="report-28e22f.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-28e22f.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">usage</td><td class="Q">169</td><td class="Q">1</td><td><a href="report-2d398e.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-2d398e.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>wrjpgcom.c</td><td class="DESC">scan_JPEG_header</td><td class="Q">315</td><td class="Q">1</td><td><a href="report-2ea5d0.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-2ea5d0.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">165</td><td class="Q">1</td><td><a href="report-33cd75.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-33cd75.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">parse_switches</td><td class="Q">276</td><td class="Q">1</td><td><a href="report-364323.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-364323.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>wrjpgcom.c</td><td class="DESC">main</td><td class="Q">551</td><td class="Q">1</td><td><a href="report-36a89d.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-36a89d.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdjpgcom.c</td><td class="DESC">process_SOFn</td><td class="Q">315</td><td class="Q">1</td><td><a href="report-3706a9.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-3706a9.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">201</td><td class="Q">1</td><td><a href="report-3b8e0b.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-3b8e0b.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">usage</td><td class="Q">134</td><td class="Q">1</td><td><a href="report-3c2c68.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-3c2c68.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>wrjpgcom.c</td><td class="DESC">usage</td><td class="Q">361</td><td class="Q">1</td><td><a href="report-3db3cc.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-3db3cc.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">main</td><td class="Q">606</td><td class="Q">1</td><td><a href="report-3e7e5c.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-3e7e5c.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">usage</td><td class="Q">181</td><td class="Q">1</td><td><a href="report-403401.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-403401.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">206</td><td class="Q">1</td><td><a href="report-418d4a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-418d4a.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>jpegtran.c</td><td class="DESC">main</td><td class="Q">550</td><td class="Q">1</td><td><a href="report-419ea4.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-419ea4.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">print_text_marker</td><td class="Q">483</td><td class="Q">1</td><td><a href="report-42ca70.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-42ca70.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>wrjpgcom.c</td><td class="DESC">usage</td><td class="Q">365</td><td class="Q">1</td><td><a href="report-46a249.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-46a249.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdgif.c</td><td class="DESC">jinit_read_gif</td><td class="Q">34</td><td class="Q">1</td><td><a href="report-46b2cd.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-46b2cd.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">usage</td><td class="Q">180</td><td class="Q">1</td><td><a href="report-4b1c84.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-4b1c84.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdjpgcom.c</td><td class="DESC">usage</td><td class="Q">410</td><td class="Q">1</td><td><a href="report-4c020a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-4c020a.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdjpgcom.c</td><td class="DESC">usage</td><td class="Q">414</td><td class="Q">1</td><td><a href="report-4dc67e.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-4dc67e.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>wrjpgcom.c</td><td class="DESC">usage</td><td class="Q">370</td><td class="Q">1</td><td><a href="report-4e7cbe.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-4e7cbe.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">182</td><td class="Q">1</td><td><a href="report-51966c.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-51966c.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">190</td><td class="Q">1</td><td><a href="report-51cf14.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-51cf14.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdswitch.c</td><td class="DESC">read_quant_tables</td><td class="Q">105</td><td class="Q">1</td><td><a href="report-522463.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-522463.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>wrjpgcom.c</td><td class="DESC">main</td><td class="Q">449</td><td class="Q">1</td><td><a href="report-53357c.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-53357c.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>jpegtran.c</td><td class="DESC">select_transform</td><td class="Q">112</td><td class="Q">1</td><td><a href="report-57303f.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-57303f.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>jpegtran.c</td><td class="DESC">usage</td><td class="Q">74</td><td class="Q">1</td><td><a href="report-59121b.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-59121b.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>jpegtran.c</td><td class="DESC">usage</td><td class="Q">72</td><td class="Q">1</td><td><a href="report-59621e.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-59621e.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">179</td><td class="Q">1</td><td><a href="report-5a3ff5.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-5a3ff5.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>wrjpgcom.c</td><td class="DESC">usage</td><td class="Q">362</td><td class="Q">1</td><td><a href="report-5b32b6.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-5b32b6.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">usage</td><td class="Q">165</td><td class="Q">1</td><td><a href="report-5bc3c2.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-5bc3c2.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">usage</td><td class="Q">163</td><td class="Q">1</td><td><a href="report-5c0d59.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-5c0d59.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">205</td><td class="Q">1</td><td><a href="report-5c1a7a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-5c1a7a.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">parse_switches</td><td class="Q">306</td><td class="Q">1</td><td><a href="report-5e70bf.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-5e70bf.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>wrjpgcom.c</td><td class="DESC">scan_JPEG_header</td><td class="Q">289</td><td class="Q">1</td><td><a href="report-6187bd.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-6187bd.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdswitch.c</td><td class="DESC">set_quant_slots</td><td class="Q">376</td><td class="Q">1</td><td><a href="report-62e101.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-62e101.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">196</td><td class="Q">1</td><td><a href="report-63a069.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-63a069.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>jpegtran.c</td><td class="DESC">usage</td><td class="Q">75</td><td class="Q">1</td><td><a href="report-63de59.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-63de59.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">print_text_marker</td><td class="Q">465</td><td class="Q">1</td><td><a href="report-6405ba.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-6405ba.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">211</td><td class="Q">1</td><td><a href="report-644efe.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-644efe.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">204</td><td class="Q">1</td><td><a href="report-65dfc3.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-65dfc3.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">parse_switches</td><td class="Q">274</td><td class="Q">1</td><td><a href="report-67125b.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-67125b.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdswitch.c</td><td class="DESC">read_quant_tables</td><td class="Q">129</td><td class="Q">1</td><td><a href="report-6b1905.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-6b1905.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdjpgcom.c</td><td class="DESC">usage</td><td class="Q">413</td><td class="Q">1</td><td><a href="report-6f5ef5.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-6f5ef5.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">usage</td><td class="Q">162</td><td class="Q">1</td><td><a href="report-70601e.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-70601e.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>wrjpgcom.c</td><td class="DESC">main</td><td class="Q">474</td><td class="Q">1</td><td><a href="report-710a6a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-710a6a.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">print_text_marker</td><td class="Q">467</td><td class="Q">1</td><td><a href="report-726aea.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-726aea.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">175</td><td class="Q">1</td><td><a href="report-74f5d2.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-74f5d2.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>wrjpgcom.c</td><td class="DESC">usage</td><td class="Q">363</td><td class="Q">1</td><td><a href="report-760bc7.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-760bc7.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>wrppm.c</td><td class="DESC">start_output_ppm</td><td class="Q">260</td><td class="Q">1</td><td><a href="report-77266f.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-77266f.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">usage</td><td class="Q">118</td><td class="Q">1</td><td><a href="report-7aa1b2.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-7aa1b2.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">194</td><td class="Q">1</td><td><a href="report-7c8ac7.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-7c8ac7.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">usage</td><td class="Q">119</td><td class="Q">1</td><td><a href="report-7e69b5.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-7e69b5.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdswitch.c</td><td class="DESC">set_sample_factors</td><td class="Q">410</td><td class="Q">1</td><td><a href="report-7ee8af.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-7ee8af.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">usage</td><td class="Q">123</td><td class="Q">1</td><td><a href="report-7f052b.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-7f052b.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">print_text_marker</td><td class="Q">496</td><td class="Q">1</td><td><a href="report-7f30ed.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-7f30ed.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>wrjpgcom.c</td><td class="DESC">usage</td><td class="Q">364</td><td class="Q">1</td><td><a href="report-7f8798.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-7f8798.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>jpegtran.c</td><td class="DESC">usage</td><td class="Q">80</td><td class="Q">1</td><td><a href="report-80bdf8.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-80bdf8.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">main</td><td class="Q">596</td><td class="Q">1</td><td><a href="report-81f774.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-81f774.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">main</td><td class="Q">621</td><td class="Q">1</td><td><a href="report-8272ba.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-8272ba.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdswitch.c</td><td class="DESC">read_quant_tables</td><td class="Q">98</td><td class="Q">1</td><td><a href="report-849101.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-849101.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>jpegtran.c</td><td class="DESC">main</td><td class="Q">515</td><td class="Q">1</td><td><a href="report-878762.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-878762.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>md5/md5cmp.c</td><td class="DESC">main</td><td class="Q">39</td><td class="Q">1</td><td><a href="report-885092.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-885092.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">207</td><td class="Q">1</td><td><a href="report-8a13a1.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-8a13a1.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>wrjpgcom.c</td><td class="DESC">usage</td><td class="Q">366</td><td class="Q">1</td><td><a href="report-8a3ca6.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-8a3ca6.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">172</td><td class="Q">1</td><td><a href="report-8b1654.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-8b1654.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>wrjpgcom.c</td><td class="DESC">usage</td><td class="Q">369</td><td class="Q">1</td><td><a href="report-8b1be4.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-8b1be4.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">166</td><td class="Q">1</td><td><a href="report-8e7c9d.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-8e7c9d.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">177</td><td class="Q">1</td><td><a href="report-8f9400.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-8f9400.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">usage</td><td class="Q">126</td><td class="Q">1</td><td><a href="report-909134.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-909134.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdswitch.c</td><td class="DESC">read_scan_script</td><td class="Q">253</td><td class="Q">1</td><td><a href="report-9173d9.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-9173d9.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">print_text_marker</td><td class="Q">485</td><td class="Q">1</td><td><a href="report-91bdc4.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-91bdc4.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">parse_switches</td><td class="Q">330</td><td class="Q">1</td><td><a href="report-92acad.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-92acad.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdjpgcom.c</td><td class="DESC">read_2_bytes</td><td class="Q">91</td><td class="Q">1</td><td><a href="report-943c75.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-943c75.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdjpgcom.c</td><td class="DESC">read_1_byte</td><td class="Q">78</td><td class="Q">1</td><td><a href="report-94e01a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-94e01a.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdswitch.c</td><td class="DESC">read_scan_script</td><td class="Q">204</td><td class="Q">1</td><td><a href="report-9604f4.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-9604f4.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">186</td><td class="Q">1</td><td><a href="report-96213e.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-96213e.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">usage</td><td class="Q">138</td><td class="Q">1</td><td><a href="report-98385f.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-98385f.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">usage</td><td class="Q">167</td><td class="Q">1</td><td><a href="report-98bdcb.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-98bdcb.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">usage</td><td class="Q">171</td><td class="Q">1</td><td><a href="report-990c0c.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-990c0c.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>wrjpgcom.c</td><td class="DESC">usage</td><td class="Q">348</td><td class="Q">1</td><td><a href="report-99c7af.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-99c7af.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">209</td><td class="Q">1</td><td><a href="report-9a63ea.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-9a63ea.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>jerror.c</td><td class="DESC">output_message</td><td class="Q">110</td><td class="Q">1</td><td><a href="report-9a72f3.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-9a72f3.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">main</td><td class="Q">784</td><td class="Q">1</td><td><a href="report-9b320f.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-9b320f.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdswitch.c</td><td class="DESC">read_scan_script</td><td class="Q">212</td><td class="Q">1</td><td><a href="report-9c61f2.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-9c61f2.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">main</td><td class="Q">725</td><td class="Q">1</td><td><a href="report-9dbb16.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-9dbb16.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">169</td><td class="Q">1</td><td><a href="report-9e0457.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-9e0457.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">parse_switches</td><td class="Q">277</td><td class="Q">1</td><td><a href="report-9e3f75.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-9e3f75.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdswitch.c</td><td class="DESC">read_quant_tables</td><td class="Q">112</td><td class="Q">1</td><td><a href="report-9e7762.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-9e7762.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdjpgcom.c</td><td class="DESC">main</td><td class="Q">487</td><td class="Q">1</td><td><a href="report-9fdf13.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-9fdf13.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdjpgcom.c</td><td class="DESC">main</td><td class="Q">482</td><td class="Q">1</td><td><a href="report-a48984.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-a48984.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">198</td><td class="Q">1</td><td><a href="report-a648df.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-a648df.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>wrjpgcom.c</td><td class="DESC">usage</td><td class="Q">349</td><td class="Q">1</td><td><a href="report-a6525e.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-a6525e.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">main</td><td class="Q">793</td><td class="Q">1</td><td><a href="report-a9b21e.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-a9b21e.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">usage</td><td class="Q">121</td><td class="Q">1</td><td><a href="report-aaf1e0.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-aaf1e0.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdjpgcom.c</td><td class="DESC">process_COM</td><td class="Q">235</td><td class="Q">1</td><td><a href="report-ab98b9.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-ab98b9.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>jpegtran.c</td><td class="DESC">usage</td><td class="Q">73</td><td class="Q">1</td><td><a href="report-ac7fde.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-ac7fde.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">main</td><td class="Q">622</td><td class="Q">1</td><td><a href="report-af76b0.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-af76b0.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>wrjpgcom.c</td><td class="DESC">main</td><td class="Q">451</td><td class="Q">1</td><td><a href="report-b5f758.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-b5f758.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">usage</td><td class="Q">176</td><td class="Q">1</td><td><a href="report-b70a00.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-b70a00.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdjpgcom.c</td><td class="DESC">first_marker</td><td class="Q">179</td><td class="Q">1</td><td><a href="report-b76e10.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-b76e10.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">167</td><td class="Q">1</td><td><a href="report-be4854.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-be4854.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">193</td><td class="Q">1</td><td><a href="report-bf5f0e.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-bf5f0e.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">main</td><td class="Q">624</td><td class="Q">1</td><td><a href="report-c1be35.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-c1be35.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdswitch.c</td><td class="DESC">read_scan_script</td><td class="Q">245</td><td class="Q">1</td><td><a href="report-c38341.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-c38341.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>wrjpgcom.c</td><td class="DESC">usage</td><td class="Q">360</td><td class="Q">1</td><td><a href="report-c6bd87.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-c6bd87.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>jpegtran.c</td><td class="DESC">parse_switches</td><td class="Q">197</td><td class="Q">1</td><td><a href="report-c7963c.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-c7963c.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">usage</td><td class="Q">164</td><td class="Q">1</td><td><a href="report-c8459f.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-c8459f.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">main</td><td class="Q">684</td><td class="Q">1</td><td><a href="report-ca1f2d.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-ca1f2d.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">203</td><td class="Q">1</td><td><a href="report-cb9cc1.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-cb9cc1.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">main</td><td class="Q">628</td><td class="Q">1</td><td><a href="report-cbd48e.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-cbd48e.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>wrjpgcom.c</td><td class="DESC">usage</td><td class="Q">355</td><td class="Q">1</td><td><a href="report-ccba76.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-ccba76.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">parse_switches</td><td class="Q">298</td><td class="Q">1</td><td><a href="report-cddd1c.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-cddd1c.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>md5/md5cmp.c</td><td class="DESC">main</td><td class="Q">56</td><td class="Q">1</td><td><a href="report-d69e9c.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-d69e9c.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>jpegtran.c</td><td class="DESC">usage</td><td class="Q">63</td><td class="Q">1</td><td><a href="report-d85b38.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-d85b38.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>wrjpgcom.c</td><td class="DESC">main</td><td class="Q">466</td><td class="Q">1</td><td><a href="report-d955af.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-d955af.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">usage</td><td class="Q">120</td><td class="Q">1</td><td><a href="report-dca09a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-dca09a.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">main</td><td class="Q">617</td><td class="Q">1</td><td><a href="report-ddb146.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-ddb146.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>wrjpgcom.c</td><td class="DESC">usage</td><td class="Q">359</td><td class="Q">1</td><td><a href="report-e0d941.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e0d941.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">usage</td><td class="Q">146</td><td class="Q">1</td><td><a href="report-e14c2c.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e14c2c.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">208</td><td class="Q">1</td><td><a href="report-e1da1c.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e1da1c.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdjpgcom.c</td><td class="DESC">usage</td><td class="Q">412</td><td class="Q">1</td><td><a href="report-e262d2.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e262d2.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>jpegtran.c</td><td class="DESC">usage</td><td class="Q">62</td><td class="Q">1</td><td><a href="report-e32181.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e32181.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>md5/md5cmp.c</td><td class="DESC">main</td><td class="Q">44</td><td class="Q">1</td><td><a href="report-e36a39.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e36a39.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>jpegtran.c</td><td class="DESC">main</td><td class="Q">457</td><td class="Q">1</td><td><a href="report-e5a61d.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e5a61d.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>wrjpgcom.c</td><td class="DESC">copy_variable</td><td class="Q">248</td><td class="Q">1</td><td><a href="report-e6124f.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e6124f.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdjpgcom.c</td><td class="DESC">usage</td><td class="Q">408</td><td class="Q">1</td><td><a href="report-e6b652.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e6b652.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">199</td><td class="Q">1</td><td><a href="report-e737d8.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e737d8.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>jpegtran.c</td><td class="DESC">usage</td><td class="Q">76</td><td class="Q">1</td><td><a href="report-e7961d.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e7961d.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">main</td><td class="Q">612</td><td class="Q">1</td><td><a href="report-e91592.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e91592.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>wrppm.c</td><td class="DESC">start_output_ppm</td><td class="Q">244</td><td class="Q">1</td><td><a href="report-eb25dd.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-eb25dd.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>cjpeg.c</td><td class="DESC">usage</td><td class="Q">164</td><td class="Q">1</td><td><a href="report-ec0308.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-ec0308.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdswitch.c</td><td class="DESC">read_scan_script</td><td class="Q">196</td><td class="Q">1</td><td><a href="report-ec7e9f.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-ec7e9f.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">main</td><td class="Q">615</td><td class="Q">1</td><td><a href="report-ed0d26.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-ed0d26.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">parse_switches</td><td class="Q">284</td><td class="Q">1</td><td><a href="report-f2b95d.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-f2b95d.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>rdjpgcom.c</td><td class="DESC">scan_JPEG_header</td><td class="Q">342</td><td class="Q">1</td><td><a href="report-f39b3f.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-f39b3f.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>jpegtran.c</td><td class="DESC">usage</td><td class="Q">79</td><td class="Q">1</td><td><a href="report-f42620.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-f42620.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>djpeg.c</td><td class="DESC">usage</td><td class="Q">130</td><td class="Q">1</td><td><a href="report-f9bb92.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-f9bb92.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>md5/md5cmp.c</td><td class="DESC">main</td><td class="Q">53</td><td class="Q">1</td><td><a href="report-fa652f.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-fa652f.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_fprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'fprintf'</td><td>wrjpgcom.c</td><td class="DESC">main</td><td class="Q">437</td><td class="Q">1</td><td><a href="report-fbbc1e.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-fbbc1e.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>jchuff.c</td><td class="DESC">encode_one_block</td><td class="Q">607</td><td class="Q">1</td><td><a href="report-077e94.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-077e94.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>rdbmp.c</td><td class="DESC">get_24bit_row</td><td class="Q">258</td><td class="Q">1</td><td><a href="report-19c9f0.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-19c9f0.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>jctrans.c</td><td class="DESC">jpeg_copy_critical_parameters</td><td class="Q">102</td><td class="Q">1</td><td><a href="report-26324a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-26324a.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>wrppm.c</td><td class="DESC">copy_pixel_rows</td><td class="Q">118</td><td class="Q">1</td><td><a href="report-298047.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-298047.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>jdmaster.c</td><td class="DESC">prepare_range_limit_table</td><td class="Q">443</td><td class="Q">1</td><td><a href="report-375150.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-375150.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>turbojpeg.c</td><td class="DESC">tjSaveImage</td><td class="Q">2108</td><td class="Q">1</td><td><a href="report-39b40b.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-39b40b.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>jstdhuff.c</td><td class="DESC">add_huff_table</td><td class="Q">32</td><td class="Q">1</td><td><a href="report-430290.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-430290.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>jchuff.c</td><td class="DESC">encode_one_block_simd</td><td class="Q">499</td><td class="Q">1</td><td><a href="report-48874f.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-48874f.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>jutils.c</td><td class="DESC">jcopy_block_row</td><td class="Q">123</td><td class="Q">1</td><td><a href="report-4c8b83.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-4c8b83.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>wrbmp.c</td><td class="DESC">put_pixel_rows</td><td class="Q">124</td><td class="Q">1</td><td><a href="report-4ffdae.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-4ffdae.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>jdatadst.c</td><td class="DESC">empty_mem_output_buffer</td><td class="Q">144</td><td class="Q">1</td><td><a href="report-54700d.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-54700d.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>jchuff.c</td><td class="DESC">jpeg_gen_optimal_table</td><td class="Q">1002</td><td class="Q">1</td><td><a href="report-5565b8.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-5565b8.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>jcprepct.c</td><td class="DESC">create_context_buffer</td><td class="Q">292</td><td class="Q">1</td><td><a href="report-6f3936.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-6f3936.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>turbojpeg.c</td><td class="DESC">tjCompressFromYUVPlanes</td><td class="Q">1018</td><td class="Q">1</td><td><a href="report-91750a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-91750a.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>md5/md5.c</td><td class="DESC">MD5Update</td><td class="Q">127</td><td class="Q">1</td><td><a href="report-a3a9a4.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-a3a9a4.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>md5/md5.c</td><td class="DESC">MD5Update</td><td class="Q">106</td><td class="Q">1</td><td><a href="report-a42a2a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-a42a2a.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>rdswitch.c</td><td class="DESC">read_scan_script</td><td class="Q">266</td><td class="Q">1</td><td><a href="report-a51902.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-a51902.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>jdmarker.c</td><td class="DESC">get_dht</td><td class="Q">495</td><td class="Q">1</td><td><a href="report-abdb24.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-abdb24.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>turbojpeg.c</td><td class="DESC">tjCompressFromYUVPlanes</td><td class="Q">1025</td><td class="Q">1</td><td><a href="report-adf5f3.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-adf5f3.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>tjbench.c</td><td class="DESC">fullTest</td><td class="Q">359</td><td class="Q">1</td><td><a href="report-b3947a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-b3947a.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>turbojpeg.c</td><td class="DESC">tjDecompressToYUVPlanes</td><td class="Q">1695</td><td class="Q">1</td><td><a href="report-b5be9b.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-b5be9b.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>wrbmp.c</td><td class="DESC">put_gray_rows</td><td class="Q">196</td><td class="Q">1</td><td><a href="report-b61cb3.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-b61cb3.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>jutils.c</td><td class="DESC">jcopy_sample_rows</td><td class="Q">113</td><td class="Q">1</td><td><a href="report-be1bb3.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-be1bb3.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>md5/md5.c</td><td class="DESC">MD5Update</td><td class="Q">109</td><td class="Q">1</td><td><a href="report-c0964a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-c0964a.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>md5/md5.c</td><td class="DESC">MD5Update</td><td class="Q">118</td><td class="Q">1</td><td><a href="report-cb7ebc.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-cb7ebc.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>turbojpeg.c</td><td class="DESC">tjLoadImage</td><td class="Q">2034</td><td class="Q">1</td><td><a href="report-d608b1.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-d608b1.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>md5/md5.c</td><td class="DESC">MD5Final</td><td class="Q">172</td><td class="Q">1</td><td><a href="report-df510a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-df510a.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>jdinput.c</td><td class="DESC">latch_quant_tables</td><td class="Q">267</td><td class="Q">1</td><td><a href="report-e19251.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e19251.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>jstdhuff.c</td><td class="DESC">add_huff_table</td><td class="Q">44</td><td class="Q">1</td><td><a href="report-eb85b3.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-eb85b3.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>jdmarker.c</td><td class="DESC">get_dht</td><td class="Q">494</td><td class="Q">1</td><td><a href="report-f6801a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-f6801a.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>jchuff.c</td><td class="DESC">flush_bits</td><td class="Q">479</td><td class="Q">1</td><td><a href="report-fa0fd1.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-fa0fd1.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memcpy'</td><td>rdbmp.c</td><td class="DESC">get_32bit_row</td><td class="Q">323</td><td class="Q">1</td><td><a href="report-fddac4.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-fddac4.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>jdarith.c</td><td class="DESC">process_restart</td><td class="Q">219</td><td class="Q">1</td><td><a href="report-02d526.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-02d526.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>jcarith.c</td><td class="DESC">start_pass</td><td class="Q">883</td><td class="Q">1</td><td><a href="report-02f77e.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-02f77e.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>wrbmp.c</td><td class="DESC">write_os2_header</td><td class="Q">333</td><td class="Q">1</td><td><a href="report-0a2b00.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-0a2b00.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>jstdhuff.c</td><td class="DESC">add_huff_table</td><td class="Q">45</td><td class="Q">1</td><td><a href="report-0dd6a9.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-0dd6a9.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>jdapimin.c</td><td class="DESC">jpeg_CreateDecompress</td><td class="Q">94</td><td class="Q">1</td><td><a href="report-101d2a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-101d2a.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>jutils.c</td><td class="DESC">jzero_far</td><td class="Q">132</td><td class="Q">1</td><td><a href="report-13fc3e.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-13fc3e.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>tjunittest.c</td><td class="DESC">initBitmap</td><td class="Q">653</td><td class="Q">1</td><td><a href="report-1919f1.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-1919f1.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>jcarith.c</td><td class="DESC">start_pass</td><td class="Q">870</td><td class="Q">1</td><td><a href="report-1c7c5a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-1c7c5a.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>md5/md5.c</td><td class="DESC">MD5Final</td><td class="Q">162</td><td class="Q">1</td><td><a href="report-1d5e03.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-1d5e03.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>tjunittest.c</td><td class="DESC">initBuf</td><td class="Q">108</td><td class="Q">1</td><td><a href="report-1fc5aa.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-1fc5aa.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>jdmarker.c</td><td class="DESC">get_dht</td><td class="Q">476</td><td class="Q">1</td><td><a href="report-2700f9.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-2700f9.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>tjbench.c</td><td class="DESC">fullTest</td><td class="Q">367</td><td class="Q">1</td><td><a href="report-44118f.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-44118f.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>jdapimin.c</td><td class="DESC">jpeg_CreateDecompress</td><td class="Q">55</td><td class="Q">1</td><td><a href="report-4c1c8a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-4c1c8a.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>jdmaster.c</td><td class="DESC">prepare_range_limit_table</td><td class="Q">432</td><td class="Q">1</td><td><a href="report-4ed648.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-4ed648.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>jdarith.c</td><td class="DESC">process_restart</td><td class="Q">213</td><td class="Q">1</td><td><a href="report-533587.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-533587.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>jchuff.c</td><td class="DESC">jpeg_gen_optimal_table</td><td class="Q">899</td><td class="Q">1</td><td><a href="report-58cb84.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-58cb84.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>turbojpeg.c</td><td class="DESC">tjInitDecompress</td><td class="Q">1126</td><td class="Q">1</td><td><a href="report-5aa7e2.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-5aa7e2.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>jcapimin.c</td><td class="DESC">jpeg_CreateCompress</td><td class="Q">55</td><td class="Q">1</td><td><a href="report-6184f5.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-6184f5.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>tjexample.c</td><td class="DESC">main</td><td class="Q">176</td><td class="Q">1</td><td><a href="report-64cb71.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-64cb71.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>jchuff.c</td><td class="DESC">jpeg_gen_optimal_table</td><td class="Q">900</td><td class="Q">1</td><td><a href="report-67d563.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-67d563.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>tjunittest.c</td><td class="DESC">compTest</td><td class="Q">374</td><td class="Q">1</td><td><a href="report-698172.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-698172.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>tjbench.c</td><td class="DESC">decomp</td><td class="Q">178</td><td class="Q">1</td><td><a href="report-698177.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-698177.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>jchuff.c</td><td class="DESC">start_pass_huff</td><td class="Q">189</td><td class="Q">1</td><td><a href="report-724464.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-724464.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>jcphuff.c</td><td class="DESC">finish_pass_gather_phuff</td><td class="Q">1056</td><td class="Q">1</td><td><a href="report-75bca4.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-75bca4.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>tjbench.c</td><td class="DESC">fullTest</td><td class="Q">344</td><td class="Q">1</td><td><a href="report-7bec25.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-7bec25.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>jcarith.c</td><td class="DESC">emit_restart</td><td class="Q">341</td><td class="Q">1</td><td><a href="report-80523e.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-80523e.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>wrbmp.c</td><td class="DESC">write_bmp_header</td><td class="Q">261</td><td class="Q">1</td><td><a href="report-80b72c.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-80b72c.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>jcarith.c</td><td class="DESC">emit_restart</td><td class="Q">348</td><td class="Q">1</td><td><a href="report-822a4c.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-822a4c.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>turbojpeg.c</td><td class="DESC">tjInitCompress</td><td class="Q">467</td><td class="Q">1</td><td><a href="report-84a584.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-84a584.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>jchuff.c</td><td class="DESC">finish_pass_gather</td><td class="Q">1042</td><td class="Q">1</td><td><a href="report-899406.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-899406.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>md5/md5.c</td><td class="DESC">MD5Final</td><td class="Q">173</td><td class="Q">1</td><td><a href="report-9cea58.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-9cea58.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>jchuff.c</td><td class="DESC">jpeg_make_c_derived_tbl</td><td class="Q">290</td><td class="Q">1</td><td><a href="report-9fa2f6.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-9fa2f6.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>wrtarga.c</td><td class="DESC">write_header</td><td class="Q">54</td><td class="Q">1</td><td><a href="report-a74c3b.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-a74c3b.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>tjbench.c</td><td class="DESC">decomp</td><td class="Q">169</td><td class="Q">1</td><td><a href="report-ad4c7a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-ad4c7a.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>turbojpeg.c</td><td class="DESC">tjTransform</td><td class="Q">1834</td><td class="Q">1</td><td><a href="report-ada922.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-ada922.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>tjunittest.c</td><td class="DESC">compTest</td><td class="Q">386</td><td class="Q">1</td><td><a href="report-aead82.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-aead82.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>tjbench.c</td><td class="DESC">fullTest</td><td class="Q">340</td><td class="Q">1</td><td><a href="report-aff12d.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-aff12d.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>jchuff.c</td><td class="DESC">start_pass_huff</td><td class="Q">184</td><td class="Q">1</td><td><a href="report-b0bebb.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-b0bebb.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>tjunittest.c</td><td class="DESC">_decompTest</td><td class="Q">446</td><td class="Q">1</td><td><a href="report-b4ef17.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-b4ef17.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>tjbench.c</td><td class="DESC">decompTest</td><td class="Q">572</td><td class="Q">1</td><td><a href="report-c30303.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-c30303.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>tjbench.c</td><td class="DESC">decompTest</td><td class="Q">576</td><td class="Q">1</td><td><a href="report-c3d979.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-c3d979.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>tjunittest.c</td><td class="DESC">_decompTest</td><td class="Q">435</td><td class="Q">1</td><td><a href="report-c9667c.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-c9667c.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>md5/md5.c</td><td class="DESC">MD5Final</td><td class="Q">159</td><td class="Q">1</td><td><a href="report-ca9f2b.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-ca9f2b.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>jdarith.c</td><td class="DESC">start_pass</td><td class="Q">722</td><td class="Q">1</td><td><a href="report-d24755.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-d24755.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>turbojpeg.c</td><td class="DESC">tjInitTransform</td><td class="Q">1798</td><td class="Q">1</td><td><a href="report-d5e745.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-d5e745.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>jdmaster.c</td><td class="DESC">prepare_range_limit_table</td><td class="Q">441</td><td class="Q">1</td><td><a href="report-d638f9.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-d638f9.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>md5/md5.c</td><td class="DESC">MD5Final</td><td class="Q">154</td><td class="Q">1</td><td><a href="report-d6f8fa.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-d6f8fa.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>wrbmp.c</td><td class="DESC">write_bmp_header</td><td class="Q">262</td><td class="Q">1</td><td><a href="report-d9ceb4.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-d9ceb4.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>jchuff.c</td><td class="DESC">finish_pass_gather</td><td class="Q">1041</td><td class="Q">1</td><td><a href="report-ecdce6.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-ecdce6.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>jdarith.c</td><td class="DESC">start_pass</td><td class="Q">710</td><td class="Q">1</td><td><a href="report-f10870.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-f10870.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>jddctmgr.c</td><td class="DESC">jinit_inverse_dct</td><td class="Q">348</td><td class="Q">1</td><td><a href="report-f19b79.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-f19b79.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>jcphuff.c</td><td class="DESC">start_pass_phuff</td><td class="Q">269</td><td class="Q">1</td><td><a href="report-fbfb56.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-fbfb56.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>wrbmp.c</td><td class="DESC">write_os2_header</td><td class="Q">332</td><td class="Q">1</td><td><a href="report-fefc3c.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-fefc3c.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_memset_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'memset'</td><td>tjunittest.c</td><td class="DESC">initBuf</td><td class="Q">119</td><td class="Q">1</td><td><a href="report-ffffb9.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-ffffb9.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecompressHeader3</td><td class="Q">1146</td><td class="Q">1</td><td><a href="report-01f5c3.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-01f5c3.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecompressToYUV2</td><td class="Q">1727</td><td class="Q">1</td><td><a href="report-04c55e.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-04c55e.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>tjunittest.c</td><td class="DESC">compTest</td><td class="Q">406</td><td class="Q">1</td><td><a href="report-0559dd.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-0559dd.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjTransform</td><td class="Q">1823</td><td class="Q">1</td><td><a href="report-088171.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-088171.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecodeYUVPlanes</td><td class="Q">1431</td><td class="Q">1</td><td><a href="report-0a2bda.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-0a2bda.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjEncodeYUVPlanes</td><td class="Q">728</td><td class="Q">1</td><td><a href="report-0b6794.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-0b6794.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjCompress2</td><td class="Q">619</td><td class="Q">1</td><td><a href="report-0dee82.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-0dee82.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>tjbench.c</td><td class="DESC">fullTest</td><td class="Q">460</td><td class="Q">1</td><td><a href="report-0ec3d9.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-0ec3d9.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjEncodeYUVPlanes</td><td class="Q">753</td><td class="Q">1</td><td><a href="report-1001ba.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-1001ba.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecompressToYUV2</td><td class="Q">1722</td><td class="Q">1</td><td><a href="report-10ff3a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-10ff3a.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>tjbench.c</td><td class="DESC">sigfig</td><td class="Q">119</td><td class="Q">1</td><td><a href="report-112c8e.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-112c8e.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>tjbench.c</td><td class="DESC">decomp</td><td class="Q">155</td><td class="Q">1</td><td><a href="report-144831.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-144831.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjEncodeYUVPlanes</td><td class="Q">723</td><td class="Q">1</td><td><a href="report-16e383.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-16e383.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjCompressFromYUV</td><td class="Q">1061</td><td class="Q">1</td><td><a href="report-1a4a5a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-1a4a5a.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecompressHeader3</td><td class="Q">1173</td><td class="Q">1</td><td><a href="report-1cd66f.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-1cd66f.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecompressHeader3</td><td class="Q">1175</td><td class="Q">1</td><td><a href="report-1f1894.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-1f1894.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>tjbench.c</td><td class="DESC">sigfig</td><td class="Q">118</td><td class="Q">1</td><td><a href="report-1f4bd7.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-1f4bd7.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>tjbench.c</td><td class="DESC">decomp</td><td class="Q">257</td><td class="Q">1</td><td><a href="report-216359.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-216359.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjCompressFromYUVPlanes</td><td class="Q">938</td><td class="Q">1</td><td><a href="report-25b1a9.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-25b1a9.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>tjbench.c</td><td class="DESC">decomp</td><td class="Q">259</td><td class="Q">1</td><td><a href="report-26e285.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-26e285.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjBufSizeYUV2</td><td class="Q">516</td><td class="Q">1</td><td><a href="report-296049.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-296049.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjEncodeYUVPlanes</td><td class="Q">781</td><td class="Q">1</td><td><a href="report-2b5386.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-2b5386.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjInitDecompress</td><td class="Q">1122</td><td class="Q">1</td><td><a href="report-2d3020.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-2d3020.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecompress2</td><td class="Q">1231</td><td class="Q">1</td><td><a href="report-2f636c.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-2f636c.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">TJBUFSIZE</td><td class="Q">498</td><td class="Q">1</td><td><a href="report-30c0a7.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-30c0a7.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjTransform</td><td class="Q">1871</td><td class="Q">1</td><td><a href="report-31b9d0.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-31b9d0.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecompressToYUVPlanes</td><td class="Q">1602</td><td class="Q">1</td><td><a href="report-33f40f.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-33f40f.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjLoadImage</td><td class="Q">2006</td><td class="Q">1</td><td><a href="report-3948de.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-3948de.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDestroy</td><td class="Q">399</td><td class="Q">1</td><td><a href="report-40f9b3.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-40f9b3.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecompress2</td><td class="Q">1270</td><td class="Q">1</td><td><a href="report-410029.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-410029.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecompressHeader3</td><td class="Q">1140</td><td class="Q">1</td><td><a href="report-42b4f1.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-42b4f1.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjEncodeYUV3</td><td class="Q">863</td><td class="Q">1</td><td><a href="report-452025.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-452025.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjLoadImage</td><td class="Q">1976</td><td class="Q">1</td><td><a href="report-4a907f.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-4a907f.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecodeYUVPlanes</td><td class="Q">1395</td><td class="Q">1</td><td><a href="report-4c5a1c.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-4c5a1c.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecompressToYUVPlanes</td><td class="Q">1641</td><td class="Q">1</td><td><a href="report-4d038e.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-4d038e.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjCompressFromYUV</td><td class="Q">1056</td><td class="Q">1</td><td><a href="report-4d303a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-4d303a.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjSaveImage</td><td class="Q">2064</td><td class="Q">1</td><td><a href="report-4f283a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-4f283a.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecodeYUVPlanes</td><td class="Q">1447</td><td class="Q">1</td><td><a href="report-50a671.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-50a671.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjTransform</td><td class="Q">1880</td><td class="Q">1</td><td><a href="report-55c312.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-55c312.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecompressToYUVPlanes</td><td class="Q">1567</td><td class="Q">1</td><td><a href="report-59b090.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-59b090.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjGetScalingFactors</td><td class="Q">1206</td><td class="Q">1</td><td><a href="report-59c0c1.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-59c0c1.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecompressToYUVPlanes</td><td class="Q">1628</td><td class="Q">1</td><td><a href="report-62cd4b.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-62cd4b.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjLoadImage</td><td class="Q">1983</td><td class="Q">1</td><td><a href="report-6460fc.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-6460fc.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjSaveImage</td><td class="Q">2087</td><td class="Q">1</td><td><a href="report-661050.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-661050.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecodeYUVPlanes</td><td class="Q">1385</td><td class="Q">1</td><td><a href="report-66634b.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-66634b.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjPlaneSizeYUV</td><td class="Q">592</td><td class="Q">1</td><td><a href="report-67b65f.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-67b65f.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjInitDecompress</td><td class="Q">1127</td><td class="Q">1</td><td><a href="report-6dc83e.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-6dc83e.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjInitCompress</td><td class="Q">468</td><td class="Q">1</td><td><a href="report-705b49.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-705b49.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjLoadImage</td><td class="Q">1988</td><td class="Q">1</td><td><a href="report-7262aa.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-7262aa.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjInitTransform</td><td class="Q">1799</td><td class="Q">1</td><td><a href="report-7321b9.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-7321b9.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjCompress2</td><td class="Q">616</td><td class="Q">1</td><td><a href="report-73b999.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-73b999.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecompressToYUVPlanes</td><td class="Q">1563</td><td class="Q">1</td><td><a href="report-7ebebb.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-7ebebb.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecompressToYUV2</td><td class="Q">1751</td><td class="Q">1</td><td><a href="report-8942fe.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-8942fe.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjBufSize</td><td class="Q">479</td><td class="Q">1</td><td><a href="report-8977f0.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-8977f0.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjLoadImage</td><td class="Q">1986</td><td class="Q">1</td><td><a href="report-8a858b.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-8a858b.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjEncodeYUVPlanes</td><td class="Q">764</td><td class="Q">1</td><td><a href="report-8c802b.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-8c802b.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjPlaneHeight</td><td class="Q">569</td><td class="Q">1</td><td><a href="report-8fc2a7.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-8fc2a7.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>tjbench.c</td><td class="DESC">decomp</td><td class="Q">252</td><td class="Q">1</td><td><a href="report-96f1ee.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-96f1ee.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>tjbench.c</td><td class="DESC">decomp</td><td class="Q">265</td><td class="Q">1</td><td><a href="report-989797.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-989797.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjLoadImage</td><td class="Q">1974</td><td class="Q">1</td><td><a href="report-a5b54e.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-a5b54e.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>tjbench.c</td><td class="DESC">formatName</td><td class="Q">103</td><td class="Q">1</td><td><a href="report-a673ab.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-a673ab.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjCompressFromYUVPlanes</td><td class="Q">933</td><td class="Q">1</td><td><a href="report-ad920e.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-ad920e.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjLoadImage</td><td class="Q">2017</td><td class="Q">1</td><td><a href="report-b17d4a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-b17d4a.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecodeYUV</td><td class="Q">1516</td><td class="Q">1</td><td><a href="report-b387de.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-b387de.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjEncodeYUVPlanes</td><td class="Q">718</td><td class="Q">1</td><td><a href="report-b580d2.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-b580d2.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjTransform</td><td class="Q">1938</td><td class="Q">1</td><td><a href="report-b829d5.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-b829d5.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecompressToYUVPlanes</td><td class="Q">1587</td><td class="Q">1</td><td><a href="report-b8d682.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-b8d682.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjCompress2</td><td class="Q">630</td><td class="Q">1</td><td><a href="report-bc29b1.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-bc29b1.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecompress2</td><td class="Q">1227</td><td class="Q">1</td><td><a href="report-bd7854.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-bd7854.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjTransform</td><td class="Q">1816</td><td class="Q">1</td><td><a href="report-bf9adc.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-bf9adc.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>tjbench.c</td><td class="DESC">decomp</td><td class="Q">255</td><td class="Q">1</td><td><a href="report-c17caf.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-c17caf.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjTransform</td><td class="Q">1833</td><td class="Q">1</td><td><a href="report-c2406a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-c2406a.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>tjunittest.c</td><td class="DESC">doBmpTest</td><td class="Q">742</td><td class="Q">1</td><td><a href="report-c43c97.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-c43c97.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecompressToYUVPlanes</td><td class="Q">1555</td><td class="Q">1</td><td><a href="report-c8e32d.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-c8e32d.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecompressToYUVPlanes</td><td class="Q">1604</td><td class="Q">1</td><td><a href="report-cc21f0.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-cc21f0.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjEncodeYUVPlanes</td><td class="Q">709</td><td class="Q">1</td><td><a href="report-cdc2d8.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-cdc2d8.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecompressHeader3</td><td class="Q">1142</td><td class="Q">1</td><td><a href="report-ce0b70.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-ce0b70.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjCompressFromYUVPlanes</td><td class="Q">925</td><td class="Q">1</td><td><a href="report-d13f2f.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-d13f2f.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecodeYUV</td><td class="Q">1511</td><td class="Q">1</td><td><a href="report-d9038b.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-d9038b.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjInitTransform</td><td class="Q">1794</td><td class="Q">1</td><td><a href="report-d91925.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-d91925.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjEncodeYUV3</td><td class="Q">868</td><td class="Q">1</td><td><a href="report-dadb49.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-dadb49.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecompress2</td><td class="Q">1224</td><td class="Q">1</td><td><a href="report-ddc7b7.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-ddc7b7.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecompress2</td><td class="Q">1260</td><td class="Q">1</td><td><a href="report-e29c2e.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e29c2e.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjLoadImage</td><td class="Q">1999</td><td class="Q">1</td><td><a href="report-e2e7b6.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e2e7b6.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjPlaneWidth</td><td class="Q">548</td><td class="Q">1</td><td><a href="report-e4f8ce.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e4f8ce.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjCompressFromYUVPlanes</td><td class="Q">992</td><td class="Q">1</td><td><a href="report-e638b3.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e638b3.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjCompressFromYUVPlanes</td><td class="Q">979</td><td class="Q">1</td><td><a href="report-e67345.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e67345.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecompressHeader3</td><td class="Q">1171</td><td class="Q">1</td><td><a href="report-ea46ca.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-ea46ca.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjSaveImage</td><td class="Q">2072</td><td class="Q">1</td><td><a href="report-ea6c0c.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-ea6c0c.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecodeYUVPlanes</td><td class="Q">1380</td><td class="Q">1</td><td><a href="report-ebb962.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-ebb962.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjSaveImage</td><td class="Q">2091</td><td class="Q">1</td><td><a href="report-ef55d9.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-ef55d9.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjCompress2</td><td class="Q">625</td><td class="Q">1</td><td><a href="report-f25527.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-f25527.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>tjbench.c</td><td class="DESC">sigfig</td><td class="Q">116</td><td class="Q">1</td><td><a href="report-f2c899.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-f2c899.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>tjbench.c</td><td class="DESC">decomp</td><td class="Q">254</td><td class="Q">1</td><td><a href="report-f6733b.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-f6733b.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecompressToYUV2</td><td class="Q">1738</td><td class="Q">1</td><td><a href="report-fa6442.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-fa6442.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjTransform</td><td class="Q">1875</td><td class="Q">1</td><td><a href="report-fbbb52.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-fbbb52.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjDecodeYUVPlanes</td><td class="Q">1372</td><td class="Q">1</td><td><a href="report-fc0f50.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-fc0f50.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjInitCompress</td><td class="Q">463</td><td class="Q">1</td><td><a href="report-fd085e.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-fd085e.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_snprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'snprintf'</td><td>turbojpeg.c</td><td class="DESC">tjTransform</td><td class="Q">1819</td><td class="Q">1</td><td><a href="report-fe2422.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-fe2422.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_sprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'sprintf'</td><td>jerror.c</td><td class="DESC">format_message</td><td class="Q">194</td><td class="Q">1</td><td><a href="report-cb1c60.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-cb1c60.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_sprintf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'sprintf'</td><td>jerror.c</td><td class="DESC">format_message</td><td class="Q">192</td><td class="Q">1</td><td><a href="report-d1919c.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-d1919c.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_sscanf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'sscanf'</td><td>tjbench.c</td><td class="DESC">main</td><td class="Q">825</td><td class="Q">1</td><td><a href="report-070ce3.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-070ce3.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_sscanf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'sscanf'</td><td>djpeg.c</td><td class="DESC">parse_switches</td><td class="Q">401</td><td class="Q">1</td><td><a href="report-4f8b4b.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-4f8b4b.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_sscanf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'sscanf'</td><td>rdswitch.c</td><td class="DESC">set_quality_ratings</td><td class="Q">331</td><td class="Q">1</td><td><a href="report-547fc3.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-547fc3.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_sscanf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'sscanf'</td><td>turbojpeg.c</td><td class="DESC">setCompDefaults</td><td class="Q">257</td><td class="Q">1</td><td><a href="report-558eb4.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-558eb4.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_sscanf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'sscanf'</td><td>tjbench.c</td><td class="DESC">main</td><td class="Q">869</td><td class="Q">1</td><td><a href="report-5d88a8.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-5d88a8.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_sscanf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'sscanf'</td><td>cjpeg.c</td><td class="DESC">parse_switches</td><td class="Q">446</td><td class="Q">1</td><td><a href="report-7a51c1.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-7a51c1.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_sscanf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'sscanf'</td><td>djpeg.c</td><td class="DESC">parse_switches</td><td class="Q">410</td><td class="Q">1</td><td><a href="report-846ef0.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-846ef0.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_sscanf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'sscanf'</td><td>djpeg.c</td><td class="DESC">parse_switches</td><td class="Q">237</td><td class="Q">1</td><td><a href="report-8695ee.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-8695ee.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_sscanf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'sscanf'</td><td>cjpeg.c</td><td class="DESC">parse_switches</td><td class="Q">332</td><td class="Q">1</td><td><a href="report-87b200.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-87b200.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_sscanf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'sscanf'</td><td>djpeg.c</td><td class="DESC">parse_switches</td><td class="Q">394</td><td class="Q">1</td><td><a href="report-8e58c5.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-8e58c5.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_sscanf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'sscanf'</td><td>rdswitch.c</td><td class="DESC">set_sample_factors</td><td class="Q">405</td><td class="Q">1</td><td><a href="report-bd13c8.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-bd13c8.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_sscanf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'sscanf'</td><td>tjexample.c</td><td class="DESC">main</td><td class="Q">186</td><td class="Q">1</td><td><a href="report-cb5e93.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-cb5e93.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_sscanf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'sscanf'</td><td>tjexample.c</td><td class="DESC">main</td><td class="Q">233</td><td class="Q">1</td><td><a href="report-db3484.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-db3484.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_sscanf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'sscanf'</td><td>rdswitch.c</td><td class="DESC">set_quant_slots</td><td class="Q">371</td><td class="Q">1</td><td><a href="report-e2b8b1.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e2b8b1.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_sscanf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'sscanf'</td><td>jmemmgr.c</td><td class="DESC">jinit_memory_mgr</td><td class="Q">1170</td><td class="Q">1</td><td><a href="report-e9ed57.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e9ed57.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_sscanf_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'sscanf'</td><td>djpeg.c</td><td class="DESC">parse_switches</td><td class="Q">348</td><td class="Q">1</td><td><a href="report-f75444.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-f75444.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_strcat_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'strcat'</td><td>wrjpgcom.c</td><td class="DESC">main</td><td class="Q">471</td><td class="Q">1</td><td><a href="report-4d2f46.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-4d2f46.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_strcat_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'strcat'</td><td>wrjpgcom.c</td><td class="DESC">main</td><td class="Q">470</td><td class="Q">1</td><td><a href="report-a98ec7.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-a98ec7.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_strcpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'strcpy'</td><td>wrjpgcom.c</td><td class="DESC">main</td><td class="Q">455</td><td class="Q">1</td><td><a href="report-cb7af6.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-cb7af6.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_strncpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'strncpy'</td><td>tjbench.c</td><td class="DESC">decomp</td><td class="Q">160</td><td class="Q">1</td><td><a href="report-1d5617.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-1d5617.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_strncpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'strncpy'</td><td>tjbench.c</td><td class="DESC">decompTest</td><td class="Q">540</td><td class="Q">1</td><td><a href="report-37f1d8.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-37f1d8.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_strncpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'strncpy'</td><td>tjbench.c</td><td class="DESC">decomp</td><td class="Q">209</td><td class="Q">1</td><td><a href="report-5b4bd3.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-5b4bd3.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_strncpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'strncpy'</td><td>tjbench.c</td><td class="DESC">decompTest</td><td class="Q">543</td><td class="Q">1</td><td><a href="report-70a211.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-70a211.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_strncpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'strncpy'</td><td>tjbench.c</td><td class="DESC">fullTest</td><td class="Q">395</td><td class="Q">1</td><td><a href="report-a0ccb6.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-a0ccb6.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_strncpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'strncpy'</td><td>tjbench.c</td><td class="DESC">decomp</td><td class="Q">223</td><td class="Q">1</td><td><a href="report-a40d58.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-a40d58.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_strncpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'strncpy'</td><td>tjbench.c</td><td class="DESC">decomp</td><td class="Q">200</td><td class="Q">1</td><td><a href="report-addfab.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-addfab.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_strncpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'strncpy'</td><td>tjbench.c</td><td class="DESC">decompTest</td><td class="Q">648</td><td class="Q">1</td><td><a href="report-cfc4ca.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-cfc4ca.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_strncpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'strncpy'</td><td>tjbench.c</td><td class="DESC">fullTest</td><td class="Q">361</td><td class="Q">1</td><td><a href="report-d13225.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-d13225.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_strncpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'strncpy'</td><td>tjbench.c</td><td class="DESC">decomp</td><td class="Q">204</td><td class="Q">1</td><td><a href="report-ddfd21.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-ddfd21.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_strncpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'strncpy'</td><td>tjbench.c</td><td class="DESC">fullTest</td><td class="Q">416</td><td class="Q">1</td><td><a href="report-e471cd.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e471cd.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_strncpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'strncpy'</td><td>tjbench.c</td><td class="DESC">fullTest</td><td class="Q">400</td><td class="Q">1</td><td><a href="report-f602d3.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-f602d3.html" -->
+</tr>
+<tr class="bt_security_potential_insecure_memory_buffer_bounds_restriction_in_call_strncpy_"><td class="DESC">Security</td><td class="DESC">Potential insecure memory buffer bounds restriction in call 'strncpy'</td><td>tjbench.c</td><td class="DESC">fullTest</td><td class="Q">390</td><td class="Q">1</td><td><a href="report-fc05ac.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-fc05ac.html" -->
+</tr>
+<tr class="bt_logic_error_result_of_operation_is_garbage_or_undefined"><td class="DESC">Logic error</td><td class="DESC">Result of operation is garbage or undefined</td><td>jcmaster.c</td><td class="DESC">validate_script</td><td class="Q">300</td><td class="Q">24</td><td><a href="report-04239f.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-04239f.html" -->
+</tr>
+<tr class="bt_logic_error_result_of_operation_is_garbage_or_undefined"><td class="DESC">Logic error</td><td class="DESC">Result of operation is garbage or undefined</td><td>jcmaster.c</td><td class="DESC">validate_script</td><td class="Q">264</td><td class="Q">48</td><td><a href="report-96ad04.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-96ad04.html" -->
+</tr>
+<tr class="bt_unix_api_malloc_size_overflow"><td class="DESC">Unix API</td><td class="DESC">malloc() size overflow</td><td>turbojpeg.c</td><td class="DESC">tjCompressFromYUVPlanes</td><td class="Q">987</td><td class="Q">1</td><td><a href="report-0602ae.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-0602ae.html" -->
+</tr>
+<tr class="bt_unix_api_malloc_size_overflow"><td class="DESC">Unix API</td><td class="DESC">malloc() size overflow</td><td>turbojpeg.c</td><td class="DESC">tjEncodeYUVPlanes</td><td class="Q">799</td><td class="Q">1</td><td><a href="report-1cff70.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-1cff70.html" -->
+</tr>
+<tr class="bt_unix_api_malloc_size_overflow"><td class="DESC">Unix API</td><td class="DESC">malloc() size overflow</td><td>turbojpeg.c</td><td class="DESC">tjEncodeYUVPlanes</td><td class="Q">783</td><td class="Q">1</td><td><a href="report-3827a7.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-3827a7.html" -->
+</tr>
+<tr class="bt_unix_api_malloc_size_overflow"><td class="DESC">Unix API</td><td class="DESC">malloc() size overflow</td><td>turbojpeg.c</td><td class="DESC">tjDecompress2</td><td class="Q">1269</td><td class="Q">1</td><td><a href="report-800208.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-800208.html" -->
+</tr>
+<tr class="bt_unix_api_malloc_size_overflow"><td class="DESC">Unix API</td><td class="DESC">malloc() size overflow</td><td>turbojpeg.c</td><td class="DESC">tjDecodeYUVPlanes</td><td class="Q">1448</td><td class="Q">1</td><td><a href="report-80b21a.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-80b21a.html" -->
+</tr>
+<tr class="bt_unix_api_malloc_size_overflow"><td class="DESC">Unix API</td><td class="DESC">malloc() size overflow</td><td>turbojpeg.c</td><td class="DESC">tjCompress2</td><td class="Q">629</td><td class="Q">1</td><td><a href="report-a92944.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-a92944.html" -->
+</tr>
+<tr class="bt_unix_api_malloc_size_overflow"><td class="DESC">Unix API</td><td class="DESC">malloc() size overflow</td><td>turbojpeg.c</td><td class="DESC">tjDecodeYUVPlanes</td><td class="Q">1430</td><td class="Q">1</td><td><a href="report-b9e031.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-b9e031.html" -->
+</tr>
+<tr class="bt_unix_api_malloc_size_overflow"><td class="DESC">Unix API</td><td class="DESC">malloc() size overflow</td><td>turbojpeg.c</td><td class="DESC">tjEncodeYUVPlanes</td><td class="Q">763</td><td class="Q">1</td><td><a href="report-ce2a06.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-ce2a06.html" -->
+</tr>
+<tr class="bt_unix_api_malloc_size_overflow"><td class="DESC">Unix API</td><td class="DESC">malloc() size overflow</td><td>turbojpeg.c</td><td class="DESC">tjDecompressToYUVPlanes</td><td class="Q">1636</td><td class="Q">1</td><td><a href="report-e67221.html#EndPath">View Report</a></td>
+<!-- REPORTBUG id="report-e67221.html" -->
+</tr>
+</tbody>
+</table>
+
+</body></html>
